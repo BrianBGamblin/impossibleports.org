@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PortCard from '../../components/PortCard.astro';
-import { LINKS } from '../../consts';
+import { LINKS, TARGETS } from '../../consts';
 import { getPorts } from '../../lib';
 import { buildIndex } from '../../search';
 
@@ -10,14 +10,14 @@ const platforms = [...new Set(ports.flatMap((port) => port.data.platform ?? []))
 const index = ({ data, body }: (typeof ports)[number]) =>
   JSON.stringify(
     buildIndex(
-      [data.title, data.game, data.platform ?? ''],
+      [data.title, data.game, data.platform ?? '', TARGETS[data.target]],
       [data.description, data.status, data.basedOn ?? '', ...data.authors, body ?? ''],
     ),
   );
 ---
 
-<Base title="Dreamcast Ports" description="Impossible homebrew ports for the Sega Dreamcast, released and upcoming.">
-  <h1>Dreamcast Ports</h1>
+<Base title="Ports" description="Impossible homebrew ports to the Sega Dreamcast and Saturn, released and upcoming.">
+  <h1>Ports</h1>
   <form id="filters" role="search" hidden>
     <label class="wide">
       Search
@@ -29,6 +29,13 @@ const index = ({ data, body }: (typeof ports)[number]) =>
         <option value="">All ports</option>
         <option value="released">Released</option>
         <option value="upcoming">Upcoming</option>
+      </select>
+    </label>
+    <label>
+      Ported to
+      <select name="target">
+        <option value="">Any console</option>
+        {Object.entries(TARGETS).map(([value, name]) => <option value={value}>{name}</option>)}
       </select>
     </label>
     <label>
@@ -56,6 +63,7 @@ const index = ({ data, body }: (typeof ports)[number]) =>
           showStage
           data-name={port.data.title}
           data-stage={port.data.stage}
+          data-target={port.data.target}
           data-platform={port.data.platform}
           data-index={index(port)}
         />
@@ -74,14 +82,14 @@ const index = ({ data, body }: (typeof ports)[number]) =>
   const form = document.querySelector<HTMLFormElement>('#filters')!;
   const list = document.querySelector<HTMLUListElement>('#ports')!;
   const count = document.querySelector('#count')!;
-  const fields = ['q', 'stage', 'platform', 'sort'] as const;
+  const fields = ['q', 'stage', 'target', 'platform', 'sort'] as const;
   const field = (name: string) =>
     form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
 
   // The page is built with the most recently updated port first.
   const cards = [...list.children].map((element, position) => {
-    const { name = '', stage, platform, index } = (element as HTMLElement).dataset;
-    return { element: element as HTMLElement, position, name, stage, platform, index: JSON.parse(index!) as Index };
+    const { name = '', stage, target, platform, index } = (element as HTMLElement).dataset;
+    return { element: element as HTMLElement, position, name, stage, target, platform, index: JSON.parse(index!) as Index };
   });
 
   const orders: Record<string, (a: (typeof cards)[number], b: (typeof cards)[number]) => number> = {
@@ -91,11 +99,12 @@ const index = ({ data, body }: (typeof ports)[number]) =>
   };
 
   function update() {
-    const [q, stage, platform, sort] = fields.map((name) => field(name).value);
+    const [q, stage, target, platform, sort] = fields.map((name) => field(name).value);
     let shown = 0;
     for (const card of cards) {
       const visible =
         (!stage || card.stage === stage) &&
+        (!target || card.target === target) &&
         (!platform || card.platform === platform) &&
         matches(q, card.index);
       card.element.hidden = !visible;

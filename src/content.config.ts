@@ -23,6 +23,8 @@ const ports = defineCollection({
     game: z.string(),
     /** Platform of the version the port is based on. Leave out if the author has not said. */
     platform: z.string().optional(),
+    /** Console the port runs on. */
+    target: z.enum(['dreamcast', 'saturn']).default('dreamcast'),
     authors: z.array(z.string()).min(1),
     /** upcoming = announced, or still early in development. */
     stage: z.enum(['released', 'upcoming']),

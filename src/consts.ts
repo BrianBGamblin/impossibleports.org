@@ -1,7 +1,9 @@
 export const SITE_TITLE = 'Impossible Ports Inc';
-export const SITE_TAGLINE = "So you think Dreamcast can't run what?";
-export const SITE_DESCRIPTION =
-  'We are a community supporting quality ports to the Sega Dreamcast';
+export const SITE_TAGLINE = "So you think what can't run where?";
+export const SITE_DESCRIPTION = 'We are a community supporting quality ports to retro hardware';
+
+/** Consoles we list ports to, in the order they appear on the home page. */
+export const TARGETS = { dreamcast: 'Dreamcast', saturn: 'Saturn' } as const;
 
 export const HOME_NEWS_COUNT = 3;
 export const HOME_RELEASED_COUNT = 5;
