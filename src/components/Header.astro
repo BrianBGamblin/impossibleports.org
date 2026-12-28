@@ -3,7 +3,7 @@ import Logo from './Logo.astro';
 const nav = [
   ['Home', '/'],
   ['News', '/news/'],
-  ['Dreamcast Ports', '/ports/'],
+  ['Ports', '/ports/'],
 ];
 const path = Astro.url.pathname;
 const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));

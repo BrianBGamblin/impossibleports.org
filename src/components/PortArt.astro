@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { TARGETS } from '../consts';
 interface Props {
   port: CollectionEntry<'ports'>;
 }
@@ -24,7 +25,7 @@ const [dark, light] = colors[[...id].reduce((h, c) => (h * 31 + c.charCodeAt(0))
   {data.image && <img src={data.image} alt="" loading="lazy" />}
   {data.platform && <span class="from">{data.platform}</span>}
   {!data.image && <strong>{data.title}</strong>}
-  <span class="to">Dreamcast</span>
+  <span class="to">{TARGETS[data.target]}</span>
 </div>
 
 <style>

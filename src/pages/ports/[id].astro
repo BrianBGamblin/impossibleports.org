@@ -3,6 +3,7 @@ import { render, type CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import FormattedDate from '../../components/FormattedDate.astro';
 import { getPorts } from '../../lib';
+import { TARGETS } from '../../consts';
 
 export const getStaticPaths = async () =>
   (await getPorts()).map((port) => ({ params: { id: port.id }, props: { port } }));
@@ -37,6 +38,8 @@ const { Content } = await render(port);
       <dt>Game</dt>
       <dd>{p.game}</dd>
       {p.platform && <><dt>Ported from</dt><dd>{p.platform}</dd></>}
+      <dt>Ported to</dt>
+      <dd>{TARGETS[p.target]}</dd>
       <dt>By</dt>
       <dd>{p.authors.join(', ')}</dd>
       {p.basedOn && <><dt>Based on</dt><dd>{p.basedOn}</dd></>}
