@@ -4,6 +4,7 @@ const nav = [
   ['Home', '/'],
   ['News', '/news/'],
   ['Catalogue', '/catalogue/'],
+  ['Leaderboard', '/leaderboard/'],
 ];
 const path = Astro.url.pathname;
 const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
