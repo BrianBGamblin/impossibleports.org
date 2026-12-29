@@ -107,7 +107,7 @@ runs:
   except: [some-emulator]  # optional, ports and emulators that do not work this way
 ```
 
-The community at the centre of each console is in `src/content/communities/`, with a one line note as the text. A console has one community. Leave out `consoles` for a general one, which only shows on author pages. The others are shown on the leaderboard, and on every port and emulator page.
+The community at the centre of each console is in `src/content/communities/`, with a one line note as the text. A console has one community. Leave out `consoles` for a general one, which only shows on author pages. The others are shown on `/central/`, and on every port and emulator page.
 
 ```md
 ---

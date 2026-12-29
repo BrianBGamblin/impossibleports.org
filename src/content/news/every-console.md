@@ -26,6 +26,6 @@ MiSTer, Analogue Pocket and friends count too. See [Animal Crossing](/ports/anim
 
 Which console does the impossible best? The new [leaderboard](/leaderboard/) keeps the score, and lets you put any two [head to head](/leaderboard/#head-to-head). As we write this, the Dreamcast leads the Saturn 81 to 72.
 
-None of this happens without the people who gather around each console. [Community central](/leaderboard/#community-central) links to where they meet, and every port and emulator page now links to the community of its console.
+None of this happens without the people who gather around each console. [Community central](/central/) links to where they meet, and every port and emulator page now links to the community of its console.
 
 Is your favourite port missing? [Tell us on Discord](https://discord.gg/q4VMkcNJ39), or [open a Pull Request](https://github.com/Impossible-Ports-Inc/impossible-ports-inc.github.io).
