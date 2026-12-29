@@ -12,8 +12,29 @@ export const origins = (project: Project): string[] =>
       ? [project.data.platform]
       : [];
 
+/** The consoles and arcade boards it was made for, the main one first. */
+export const madeFor = ({ data }: Project): string[] => [...new Set([data.target, ...data.alsoOn])];
+
+/** Consoles that run the releases of another one. */
+export const loaders = (await getCollection('consoles'))
+  .sort((a, b) => a.data.order - b.data.order)
+  .flatMap(({ id, data }) => (data.runs ? [{ key: id, name: data.name, ...data.runs }] : []));
+
+/** The consoles that run it too, through a program that loads the releases of another console. */
+export const loadedOn = (project: Project) =>
+  loaders.filter(
+    ({ key, console, except }) =>
+      project.data.stage === 'released' &&
+      project.data.target === console &&
+      !except.includes(project.id) &&
+      !madeFor(project).includes(key),
+  );
+
 /** Every console and arcade board it runs on, the main one first. */
-export const hosts = ({ data }: Project): string[] => [...new Set([data.target, ...data.alsoOn])];
+export const hosts = (project: Project): string[] => [
+  ...madeFor(project),
+  ...loadedOn(project).map(({ key }) => key),
+];
 
 export interface Emulation {
   port: CollectionEntry<'ports'>;
@@ -31,7 +52,7 @@ async function emulate() {
   return (await getEmulators()).flatMap((emulator) => {
     const { emulates, plays, playsNot } = emulator.data;
     const systems = emulates.map((name) => keys.get(name));
-    const fits = (port: Project) => hosts(port).some((key) => systems.includes(key));
+    const fits = (port: Project) => madeFor(port).some((key) => systems.includes(key));
     const wrong = plays !== 'all' && ports.find((port) => plays.includes(port.id) && !fits(port));
     if (wrong) throw new Error(`emulators/${emulator.id}.md: ${wrong.id} is not for a system it emulates.`);
     return ports
@@ -132,7 +153,7 @@ async function relate() {
       const own = works.get(author.id)!;
       const members = authors.filter(({ data }) => data.teams.includes(author.id));
       const theirs = new Set(members.flatMap(({ id }) => works.get(id)!));
-      const targets = new Set(own.flatMap(hosts));
+      const targets = new Set(own.flatMap(madeFor));
       return [
         author.id,
         {
@@ -162,5 +183,5 @@ export const entryOf = (project: Project) => ({
 /** The consoles by how much they run, best first. */
 export const getRanking = async () => {
   const names = await getConsoleNames();
-  return rank(score(await getProjects(), await getEmulations())).map((r) => ({ ...r, name: names[r.target] }));
+  return rank(score(await getProjects(), await getEmulations(), hosts)).map((r) => ({ ...r, name: names[r.target] }));
 };

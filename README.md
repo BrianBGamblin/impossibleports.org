@@ -97,6 +97,16 @@ name: Saturn
 order: 20                  # place in lists, lowest first
 ```
 
+If a console runs the releases of another one through some program, say so with `runs`, and they all count for it:
+
+```yaml
+runs:
+  console: dreamcast
+  via: DreamShell
+  url: https://github.com/DC-SWAT/DreamShell
+  except: [some-emulator]  # optional, ports and emulators that do not work this way
+```
+
 The community at the centre of each console is in `src/content/communities/`, with a one line note as the text. A console has one community. Leave out `consoles` for a general one, which only shows on author pages. The others are shown on the leaderboard, and on every port and emulator page.
 
 ```md

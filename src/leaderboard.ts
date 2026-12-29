@@ -18,13 +18,14 @@ interface Counted {
   collection: string;
   data: { target: string; alsoOn: string[]; stage: string };
 }
-const on = ({ data }: Counted) => new Set([data.target, ...data.alsoOn]);
 
 /** Counts ports and emulators for each console they run on. Consoles with neither are left out. */
-export function score(
-  projects: Counted[],
-  emulations: { port: Counted; emulator: Counted }[] = [],
+export function score<T extends Counted>(
+  projects: T[],
+  emulations: { port: T; emulator: T }[] = [],
+  hosts: (project: T) => string[] = ({ data }) => [data.target, ...data.alsoOn],
 ): Score[] {
+  const on = (project: T) => new Set(hosts(project));
   const scores = new Map<string, Score>();
   for (const project of projects) {
     const { collection, data } = project;
