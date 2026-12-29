@@ -52,4 +52,6 @@ export const LINKS = {
   discord: 'https://discord.gg/q4VMkcNJ39',
   x: 'https://x.com/impossibleports',
   github: 'https://github.com/Impossible-Ports-Inc',
+  /** This website. */
+  repo: 'https://github.com/Impossible-Ports-Inc/impossible-ports-inc.github.io',
 };
