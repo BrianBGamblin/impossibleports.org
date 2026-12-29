@@ -1,13 +1,13 @@
 ---
 title: "DreamSTer"
-description: "A hybrid Dreamcast emulator for MiSTer that emulates the console on the ARM chip and draws its graphics in the FPGA."
+description: "A hybrid Dreamcast emulator for MiSTer that recompiles the console's code on the ARM chip and draws its graphics in the FPGA."
 updated: 2026-10-24
 emulates: ["Dreamcast"]
 target: "mister"
 authors: ["skmp"]
 stage: released
 status: "Release r6b, experimental"
-technique: "Console emulated on the ARM, PowerVR2 graphics in the FPGA"
+technique: "Dynamic recompiler (JIT) on the ARM, PowerVR2 graphics in the FPGA"
 basedOn: "minicast (a reicast fork) and polly2-rtl"
 bios: required
 source: "https://github.com/skmp/DreamSTer"
