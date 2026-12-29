@@ -1,0 +1,50 @@
+---
+import { render } from 'astro:content';
+import Heading from '../components/Heading.astro';
+import Base from '../layouts/Base.astro';
+import { LINKS } from '../consts';
+import { getCommunities, getConsoleNames } from '../lib';
+
+const consoles = await getConsoleNames();
+const communities = await Promise.all(
+  (await getCommunities()).map(async (community) => ({ ...community.data, Note: (await render(community)).Content })),
+);
+---
+
+<Base title="Community Central" description="Where the people who make impossible ports and emulators meet, for every console.">
+  <Heading level={1} text="Community Central" />
+  <p class="section-sub">Where the people who make all this meet</p>
+  <ul class="grid">
+    {
+      communities.map(({ name, url, consoles: covers, Note }) => (
+        <li class="community">
+          <Heading level={2} text={name} href={url}><a href={url}>{name}</a></Heading>
+          <p class="muted">{covers.map((key) => consoles[key]).join(', ')}</p>
+          <Note />
+        </li>
+      ))
+    }
+  </ul>
+  <p class="muted small">
+    These communities are independent, and not run by Impossible Ports Inc. Is there a better home for a console?{' '}
+    <a href={LINKS.discord}>Tell us on Discord</a>, or <a href={LINKS.repo}>open a Pull Request</a>.
+  </p>
+</Base>
+
+<style>
+  .community {
+    padding: 0.8rem 1rem 1rem;
+    background: var(--panel);
+    border: 1px solid var(--panel-edge);
+    font-size: 0.85rem;
+  }
+  .community :global(p) {
+    margin: 0.25rem 0 0;
+  }
+  .community :global(h2) {
+    font-size: 1.17rem;
+  }
+  .small {
+    font-size: 0.85rem;
+  }
+</style>
