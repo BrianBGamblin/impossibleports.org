@@ -1,0 +1,4 @@
+---
+name: "MindRec"
+kind: team
+---
