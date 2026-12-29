@@ -3,7 +3,7 @@ title: "Virtua Racing Deluxe"
 description: "Longer draw distance, better car models and analogue controls."
 updated: 2026-12-04
 game: "Virtua Racing Deluxe"
-platform: "Sega 32X"
+platform: "32X"
 authors: ["carnagegod"]
 stage: "upcoming"
 status: "First beta shown, not released yet"

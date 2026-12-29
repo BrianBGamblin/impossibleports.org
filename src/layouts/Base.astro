@@ -11,15 +11,18 @@ interface Props {
   /** Publication date; marks the page as an article. */
   published?: Date;
   header?: boolean;
+  /** Path of the page that stands for this one, if it is another. */
+  canonical?: string;
 }
 const {
   title,
   description = SITE_DESCRIPTION,
   published,
   header = true,
+  canonical,
 } = Astro.props;
 const fullTitle = title ? `${title} | ${SITE_TITLE}` : SITE_TITLE;
-const path = Astro.url.pathname;
+const path = canonical ?? Astro.url.pathname;
 const url = new URL(path, Astro.site);
 // Rendered from the page itself by scripts/previews.mjs.
 const preview = new URL(`/og/${path === '/' ? 'home' : path.slice(1, -1)}.jpg`, Astro.site);
@@ -56,6 +59,7 @@ const previewAlt = `Preview of the page "${title ?? SITE_TITLE}"`;
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={preview} />
     <meta name="twitter:image:alt" content={previewAlt} />
+    <slot name="head" />
   </head>
   <body>
     {header && <Header />}

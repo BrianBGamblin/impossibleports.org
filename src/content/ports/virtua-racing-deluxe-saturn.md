@@ -3,7 +3,7 @@ title: "Virtua Racing Deluxe"
 description: "The 32X racer on the Saturn at 320x240 and 30fps, with saves and analogue controls."
 updated: 2026-12-05
 game: "Virtua Racing Deluxe"
-platform: "Sega 32X"
+platform: "32X"
 target: saturn
 authors: ["Ardiloso"]
 stage: "released"

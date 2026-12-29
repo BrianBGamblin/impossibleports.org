@@ -4,5 +4,8 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://impossibleports.org',
   trailingSlash: 'always',
-  integrations: [sitemap()],
+  integrations: [
+    // /ports/ and /emulators/ only forward to the catalogue.
+    sitemap({ filter: (page) => !/\/(ports|emulators)\/$/.test(page) }),
+  ],
 });
