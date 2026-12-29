@@ -1,0 +1,14 @@
+---
+/** A heading with a chain on its left that copies a link to it. */
+interface Props {
+  level: 1 | 2 | 3;
+  text: string;
+  /** What the chain links to. A page title links to the page itself, other headings to themselves. */
+  href?: string;
+}
+const { level, text, href } = Astro.props;
+const Tag = `h${level}` as 'h1' | 'h2' | 'h3';
+const id = level === 1 || href ? undefined : text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+---
+
+<Tag id={id} class="linked"><a class="chain" href={href ?? (id ? `#${id}` : '')} aria-label={`Copy link to ${text}`} title="Copy link"></a><span><slot>{text}</slot></span></Tag>

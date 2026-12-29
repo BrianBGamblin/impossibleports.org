@@ -1,4 +1,5 @@
 ---
+import Heading from '../components/Heading.astro';
 import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
 import NewsCard from '../components/NewsCard.astro';
@@ -29,7 +30,7 @@ const others = (Object.keys(TARGETS) as Target[])
 <Base header={false}>
   <section class="hero">
     <Logo size={160} />
-    <h1><span>Impossible</span> Ports Inc</h1>
+    <Heading level={1} text="Impossible Ports Inc" href="/"><span>Impossible</span> Ports Inc</Heading>
     <p class="tagline">{SITE_TAGLINE}</p>
     <p>{SITE_DESCRIPTION}</p>
     <p class="social">
@@ -38,7 +39,7 @@ const others = (Object.keys(TARGETS) as Target[])
   </section>
 
   <section>
-    <h2>News</h2>
+    <Heading level={2} text="News" />
     <p class="section-sub">What the community has been up to</p>
     {news.length === 0 && <p>Nothing here yet.</p>}
     <ul class="grid">{news.map((post) => <NewsCard post={post} />)}</ul>
@@ -48,7 +49,7 @@ const others = (Object.keys(TARGETS) as Target[])
   {
     groups.map((group) => (
       <section>
-        <h2>{group.title}</h2>
+        <Heading level={2} text={group.title} />
         <p class="section-sub">Most recently updated first</p>
         <ul class="grid">
           {group.ports.slice(0, group.count).map((port) => (
@@ -69,7 +70,7 @@ const others = (Object.keys(TARGETS) as Target[])
   {
     others.length > 0 && (
       <section>
-        <h2>More consoles</h2>
+        <Heading level={2} text="More consoles" />
         <p class="section-sub">Impossible ports to everything else</p>
         <ul class="consoles">
           {others.map(({ target, count }) => (
@@ -89,7 +90,7 @@ const others = (Object.keys(TARGETS) as Target[])
   {
     emulators.length > 0 && (
       <section>
-        <h2>Emulators</h2>
+        <Heading level={2} text="Emulators" />
         <p class="section-sub">Consoles running other consoles, most recently updated first</p>
         <ul class="grid">
           {emulators.slice(0, HOME_EMULATORS_COUNT).map((emulator) => (
@@ -116,10 +117,10 @@ const others = (Object.keys(TARGETS) as Target[])
     align-items: center;
     text-align: center;
   }
-  .hero h1 {
+  .hero :global(h1) {
     margin-top: 1.25rem;
   }
-  .hero span {
+  .hero :global(.linked > span > span) {
     color: var(--orange);
   }
   .hero p {

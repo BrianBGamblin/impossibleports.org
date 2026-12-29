@@ -1,4 +1,5 @@
 ---
+import Heading from './Heading.astro';
 import type { HTMLAttributes } from 'astro/types';
 
 interface Props extends Omit<HTMLAttributes<'li'>, 'title'> {
@@ -11,7 +12,7 @@ const { href, title, ...attrs } = Astro.props;
 <li {...attrs}>
   <slot name="art" />
   <div class="body">
-    <h3><a href={href}>{title}</a></h3>
+    <Heading level={3} text={title} href={href}><a class="card" href={href}>{title}</a></Heading>
     <slot />
   </div>
 </li>
@@ -39,13 +40,13 @@ const { href, title, ...attrs } = Astro.props;
   .body :global(p) {
     margin: 0.25rem 0 0;
   }
-  a {
+  .card {
     color: var(--white);
     font-weight: 400;
     text-decoration: none;
   }
   /* The whole card is clickable, through one real link. */
-  a::after {
+  .card::after {
     content: '';
     position: absolute;
     inset: 0;

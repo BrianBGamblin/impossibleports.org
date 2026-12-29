@@ -67,6 +67,51 @@ h2 {
 h3 {
   font-size: 1.05rem;
 }
+/* A heading and the chain that copies a link to it. */
+.linked {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35em;
+}
+.chain {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  align-self: baseline;
+  width: 0.6em;
+  height: 0.6em;
+  min-width: 14px;
+  min-height: 14px;
+  background: currentColor;
+  color: #a8441a;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='square'%3E%3Cpath d='M10 14a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.linked:hover .chain {
+  color: var(--orange);
+}
+.linked .chain:hover,
+.chain:focus-visible {
+  color: var(--white);
+}
+.linked .chain.done {
+  color: var(--blue);
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='4'%3E%3Cpath d='M3 12l6 7L21 4'/%3E%3C/svg%3E");
+}
+#copied {
+  position: fixed;
+  bottom: 1rem;
+  left: 50%;
+  z-index: 2;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  transform: translateX(-50%);
+  background: var(--blue);
+  color: #000;
+  font-weight: bold;
+}
+#copied:empty {
+  display: none;
+}
 img {
   max-width: 100%;
   height: auto;

@@ -61,5 +61,40 @@ const previewAlt = `Preview of the page "${title ?? SITE_TITLE}"`;
     {header && <Header />}
     <main><slot /></main>
     <Footer />
+    <script>
+      // Headings written in Markdown have an id, but no chain yet.
+      for (const heading of document.querySelectorAll<HTMLElement>('main :is(h2, h3, h4)[id]:not(.linked)')) {
+        const text = document.createElement('span');
+        text.append(...heading.childNodes);
+        const chain = document.createElement('a');
+        chain.className = 'chain';
+        chain.href = `#${heading.id}`;
+        chain.title = 'Copy link';
+        chain.setAttribute('aria-label', `Copy link to ${text.textContent}`);
+        heading.classList.add('linked');
+        heading.append(chain, text);
+      }
+      document.addEventListener('click', async (event) => {
+        const chain = (event.target as Element).closest<HTMLAnchorElement>('a.chain');
+        // Opening it in a new tab still works, and without clipboard access it is a normal link.
+        if (!chain || event.ctrlKey || event.metaKey || event.shiftKey || !navigator.clipboard) return;
+        event.preventDefault();
+        // An empty href is this page, with its filters.
+        const url = new URL(chain.getAttribute('href')!, location.href.split('#')[0]).href;
+        try {
+          await navigator.clipboard.writeText(url);
+        } catch {
+          location.href = url;
+          return;
+        }
+        document.querySelector('#copied')!.textContent = 'Link copied';
+        chain.classList.add('done');
+        setTimeout(() => {
+          chain.classList.remove('done');
+          document.querySelector('#copied')!.textContent = '';
+        }, 1500);
+      });
+    </script>
+    <p id="copied" role="status"></p>
   </body>
 </html>
