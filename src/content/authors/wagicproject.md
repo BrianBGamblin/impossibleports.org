@@ -1,0 +1,4 @@
+---
+name: "WagicProject"
+github: "WagicProject"
+---
