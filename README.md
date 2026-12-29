@@ -25,7 +25,7 @@ description: One sentence for the card.
 updated: 2026-12-21        # latest release, not last commit; sets the order
 game: The Original Game
 platform: Nintendo 64      # optional, platform of the version it is ported from
-target: dreamcast          # optional, dreamcast (the default) or saturn
+target: saturn             # optional, the console it runs on; dreamcast if left out. Keys are in src/consts.ts
 authors: [someone]
 stage: released            # or upcoming: announced, or still early in development
 status: Playable

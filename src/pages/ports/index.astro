@@ -7,6 +7,7 @@ import { buildIndex } from '../../search';
 
 const ports = await getPorts();
 const platforms = [...new Set(ports.flatMap((port) => port.data.platform ?? []))].sort();
+const targets = Object.entries(TARGETS).filter(([key]) => ports.some((port) => port.data.target === key));
 const index = ({ data, body }: (typeof ports)[number]) =>
   JSON.stringify(
     buildIndex(
@@ -16,7 +17,7 @@ const index = ({ data, body }: (typeof ports)[number]) =>
   );
 ---
 
-<Base title="Ports" description="Impossible homebrew ports to the Sega Dreamcast and Saturn, released and upcoming.">
+<Base title="Ports" description="Impossible homebrew ports to retro consoles, released and upcoming.">
   <h1>Ports</h1>
   <form id="filters" role="search" hidden>
     <label class="wide">
@@ -35,7 +36,7 @@ const index = ({ data, body }: (typeof ports)[number]) =>
       Ported to
       <select name="target">
         <option value="">Any console</option>
-        {Object.entries(TARGETS).map(([value, name]) => <option value={value}>{name}</option>)}
+        {targets.map(([value, name]) => <option value={value}>{name}</option>)}
       </select>
     </label>
     <label>

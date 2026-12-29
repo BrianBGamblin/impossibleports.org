@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { TARGETS, type Target } from './consts';
 
 const news = defineCollection({
   loader: glob({ base: './src/content/news', pattern: '**/*.md' }),
@@ -24,7 +25,7 @@ const ports = defineCollection({
     /** Platform of the version the port is based on. Leave out if the author has not said. */
     platform: z.string().optional(),
     /** Console the port runs on. */
-    target: z.enum(['dreamcast', 'saturn']).default('dreamcast'),
+    target: z.enum(Object.keys(TARGETS) as [Target, ...Target[]]).default('dreamcast'),
     authors: z.array(z.string()).min(1),
     /** upcoming = announced, or still early in development. */
     stage: z.enum(['released', 'upcoming']),
