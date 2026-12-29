@@ -1,0 +1,20 @@
+---
+import Card from './Card.astro';
+import FormattedDate from './FormattedDate.astro';
+import ProjectArt from './ProjectArt.astro';
+import type { Project } from '../lib';
+import type { HTMLAttributes } from 'astro/types';
+
+interface Props extends Omit<HTMLAttributes<'li'>, 'title'> {
+  project: Project;
+  showStage?: boolean;
+}
+const { project, showStage = false, ...attrs } = Astro.props;
+---
+
+<Card href={`/${project.collection}/${project.id}/`} title={project.data.title} {...attrs}>
+  <ProjectArt slot="art" project={project} />
+  {showStage && project.data.stage === 'upcoming' && <span class="badge">Upcoming</span>}
+  <p class="muted">Updated <FormattedDate date={project.data.updated} /></p>
+  <p>{project.data.description}</p>
+</Card>

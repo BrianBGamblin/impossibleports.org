@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import ProjectList from '../../components/ProjectList.astro';
+import { LINKS } from '../../consts';
+import { getEmulators } from '../../lib';
+---
+
+<Base title="Emulators" description="Emulators that run on retro consoles, from the classics to the ones that should not be possible.">
+  <h1>Emulators</h1>
+  <p class="section-sub">Consoles running other consoles</p>
+  <ProjectList
+    projects={await getEmulators()}
+    noun="emulator"
+    hint="Name, system or text"
+    toLabel="Runs on"
+    fromLabel="Emulates"
+    anyFrom="Any system"
+  />
+  <p>
+    Listed emulators belong to their own authors; being listed here does not make them Impossible
+    Ports Inc projects. Missing one, or is something wrong?
+    <a href={LINKS.discord}>Tell us on Discord</a>.
+  </p>
+</Base>

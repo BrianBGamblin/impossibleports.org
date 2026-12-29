@@ -30,6 +30,11 @@ export const TARGETS = {
   atari2600: 'Atari 2600',
   atari7800: 'Atari 7800',
   colecovision: 'ColecoVision',
+  mister: 'MiSTer',
+  analoguepocket: 'Analogue Pocket',
+  m64: 'ModRetro M64',
+  analogue3d: 'Analogue 3D',
+  chromatic: 'ModRetro Chromatic',
 } as const;
 
 export type Target = keyof typeof TARGETS;
@@ -40,6 +45,7 @@ export const HOME_TARGETS: Target[] = ['dreamcast', 'saturn'];
 export const HOME_NEWS_COUNT = 3;
 export const HOME_RELEASED_COUNT = 5;
 export const HOME_UPCOMING_COUNT = 2;
+export const HOME_EMULATORS_COUNT = 5;
 
 export const LINKS = {
   discord: 'https://discord.gg/q4VMkcNJ39',
