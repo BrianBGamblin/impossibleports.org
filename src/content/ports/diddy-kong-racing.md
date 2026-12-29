@@ -5,6 +5,7 @@ updated: 2026-07-17
 game: "Diddy Kong Racing"
 platform: "Nintendo 64"
 authors: [bruceleeto, dfchil, falco-girgis]
+alsoOn: [naomi2]
 stage: "released"
 status: "In active development; build it from source"
 ownFiles: true
@@ -27,3 +28,5 @@ imageCredit:
 ---
 
 Built from the Nintendo 64 decompilation. It targets 60 fps with anti-aliasing, which is left off on a few heavy maps. The build converts the assets from your own ROM.
+
+0skarzer0's [NAOMI build](https://github.com/0skarzer0/dkr-naomi) shows the demo with sound on a NAOMI 2 arcade board. Playing it there has not been tested yet.
