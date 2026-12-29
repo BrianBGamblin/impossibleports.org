@@ -5,7 +5,7 @@ updated: 2025-11-22
 game: "Super Mario 64 (Nintendo, 1996)"
 platform: "Nintendo 64"
 target: "ps1"
-authors: ["Malucard (malucart)", "Eyepatch Entertainment"]
+authors: [malucard, eyepatch-entertainment]
 stage: released
 status: "Early alpha (WIP)"
 basedOn: "n64decomp/sm64 decompilation"

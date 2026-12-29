@@ -4,7 +4,7 @@ description: "A Super Nintendo emulator that draws with the DS's own 2D hardware
 updated: 2026-12-22
 emulates: ["Super Nintendo"]
 target: "nds"
-authors: ["archeide", "Coto"]
+authors: [archeide, coto]
 stage: released
 status: "Released, active"
 technique: "Interpreter with an assembly 65816 core; SNES layers mapped to the DS 2D hardware; SuperFX core is a C interpreter"

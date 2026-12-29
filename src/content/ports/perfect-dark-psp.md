@@ -5,7 +5,7 @@ updated: 2026-09-29
 game: "Perfect Dark"
 platform: "Nintendo 64"
 target: "psp"
-authors: ["z2442"]
+authors: [z2442]
 stage: released
 status: "Playable (rolling build)"
 basedOn: "fgsfds perfect_dark PC port (n64decomp/perfect_dark)"

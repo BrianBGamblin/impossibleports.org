@@ -5,7 +5,7 @@ updated: 2021-12-20
 game: "Tomb Raider"
 platform: "PlayStation"
 target: "3do"
-authors: ["XProger (Timur Gagiev)"]
+authors: [xproger]
 stage: released
 status: "Playable early alpha"
 basedOn: "OpenLara (open-source Tomb Raider engine)"

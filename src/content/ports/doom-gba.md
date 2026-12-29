@@ -5,7 +5,7 @@ updated: 2026-10-22
 game: "Doom"
 platform: "PC"
 target: "gba"
-authors: ["doomhack", "Kippykip"]
+authors: [doomhack, kippykip]
 stage: released
 status: "v3.1"
 basedOn: "PrBoom (open-source Doom engine)"

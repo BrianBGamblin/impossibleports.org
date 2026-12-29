@@ -4,7 +4,7 @@ description: "A Master System and Game Gear emulator for the 3DO that recompiles
 updated: 2026-11-26
 emulates: ["Master System", "Game Gear"]
 target: "3do"
-authors: ["Arch Stanton (stanton0arch)"]
+authors: [arch-stanton]
 stage: released
 status: "v0.9, build from source"
 technique: "Dynamic recompiler (Z80 to ARM60) with an interpreter for cold code; CEL engine rendering"

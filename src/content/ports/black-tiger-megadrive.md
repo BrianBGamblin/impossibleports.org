@@ -5,7 +5,7 @@ updated: 2026-12-08
 game: "Black Tiger"
 platform: "Arcade"
 target: "megadrive"
-authors: ["rester159"]
+authors: [rester159]
 stage: released
 status: "v2.2"
 basedOn: "Native SGDK rewrite using data converted from the arcade ROM"

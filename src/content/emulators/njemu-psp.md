@@ -4,7 +4,7 @@ description: "A set of four arcade and Neo Geo emulators written for the PSP and
 updated: 2026-12-27
 emulates: ["Arcade", "Neo Geo", "Neo Geo CD"]
 target: "psp"
-authors: ["NJ", "phoe-nix", "fjtrujy"]
+authors: [nj, phoe-nix, francisco-javier-trujillo-mata]
 stage: released
 status: "Released, active (v3.2.0)"
 technique: "Streaming graphics cache, native PSP GU renderer, optional Media Engine audio"

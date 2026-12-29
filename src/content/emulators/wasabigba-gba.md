@@ -4,7 +4,7 @@ description: "Emulator of the Watara Supervision handheld for the GBA."
 updated: 2026-08-20
 emulates: ["Watara Supervision"]
 target: "gba"
-authors: ["Fredrik Ahlström (FluBBa)"]
+authors: [fredrik-ahlstrom]
 stage: released
 status: "v0.2.6, maintained"
 basedOn: "Builds on the PocketNES lineage; the README credits Loopy's PocketNES"

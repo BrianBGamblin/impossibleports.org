@@ -5,7 +5,7 @@ updated: 2026-12-13
 game: "Xevious"
 platform: "Arcade"
 target: "megadrive"
-authors: ["SirVH (Paulo Manrique)", "Mark McDougall (tcdev)", "Jean-François Fabre (jotd)"]
+authors: [sirvh, mark-mcdougall, jean-francois-fabre]
 stage: released
 status: "Alpha 0.05"
 basedOn: "Transcode of the arcade code via the Amiga port"

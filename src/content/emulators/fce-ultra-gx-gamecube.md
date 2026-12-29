@@ -4,7 +4,7 @@ description: "Long-running NES and Famicom emulator for GameCube and Wii."
 updated: 2026-12-24
 emulates: ["NES"]
 target: "gamecube"
-authors: ["Tantric (dborth)", "SoftDev", "askot", "dsbomb"]
+authors: [daryl-borth, softdev, askot, dsbomb]
 stage: released
 status: "Released, active (4.1.0)"
 basedOn: "FCEUX (originally FCE Ultra)"

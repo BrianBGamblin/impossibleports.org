@@ -5,7 +5,7 @@ updated: 2023-01-05
 game: "Star Fox (Nintendo, 1993)"
 platform: "Super Nintendo"
 target: "megadrive"
-authors: ["Gasega68k"]
+authors: [gasega68k]
 stage: upcoming
 status: "In development, no public build; last shown January 2023"
 basedOn: "Custom 68000 polygon engine"

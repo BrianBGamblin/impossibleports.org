@@ -4,7 +4,17 @@ description: "Four handheld emulators ported to the Saturn in 2005 and 2006."
 updated: 2006-03-23
 emulates: ["Game Boy", "Game Boy Color", "Atari Lynx", "WonderSwan", "WonderSwan Color", "Neo Geo Pocket Color"]
 target: "saturn"
-authors: ["Rockin'-B (Saturn ports)", "original authors of GNUBoy, Handy, Oswan and NeoPop"]
+authors:
+  - id: rockin-b
+    role: "Saturn ports"
+  - id: gnuboy-authors
+    role: "Original emulators"
+  - id: handy-authors
+    role: "Original emulators"
+  - id: oswan-authors
+    role: "Original emulators"
+  - id: neopop-authors
+    role: "Original emulators"
 stage: released
 status: "Released 2005-2006, no longer developed"
 basedOn: "GNUBoy (via its Dreamcast port), Handy, Oswan and NeoPop"

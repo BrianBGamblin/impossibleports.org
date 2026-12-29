@@ -5,7 +5,7 @@ updated: 2026-12-26
 game: "The Legend of Zelda: A Link to the Past (Nintendo, 1991)"
 platform: "Super Nintendo"
 target: "n64"
-authors: ["alretro"]
+authors: [alretro]
 stage: released
 status: "Playable"
 basedOn: "snesrev/zelda3 reimplementation, built with libdragon"

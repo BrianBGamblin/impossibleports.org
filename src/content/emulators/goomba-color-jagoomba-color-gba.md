@@ -4,7 +4,7 @@ description: "Runs Game Boy and Game Boy Color games from a Game Boy Advance fla
 updated: 2022-06-08
 emulates: ["Game Boy", "Game Boy Color"]
 target: "gba"
-authors: ["Fredrik Ahlström (FluBBa)", "Dan Weiss (Dwedit)", "Jaga (EvilJagaGenius)"]
+authors: [fredrik-ahlstrom, dan-weiss, jaga]
 stage: released
 status: "Jagoomba Color v0.5"
 technique: "ARM assembly interpreter; graphics mapped onto GBA tile hardware"

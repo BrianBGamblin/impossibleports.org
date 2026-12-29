@@ -4,7 +4,7 @@ description: "FPGA core for the 64-bit MIPS arcade board behind Killer Instinct 
 updated: 2026-12-16
 emulates: ["Arcade"]
 target: mister
-authors: ["kconger"]
+authors: [kconger]
 stage: released
 status: "Playable, with occasional slowdown reported"
 basedOn: "MiSTer N64 core (CPU) and blahm1d's Wolf Unit core (audio)"

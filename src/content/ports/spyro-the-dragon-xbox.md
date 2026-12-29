@@ -5,7 +5,7 @@ updated: 2026-12-23
 game: "Spyro the Dragon (1998)"
 platform: "PlayStation"
 target: "xbox"
-authors: ["SiameseDreaming"]
+authors: [siamesedreaming]
 stage: released
 status: "v0.2.0-alpha"
 basedOn: "open-spyro decompilation (theMagicalKarp and contributors)"

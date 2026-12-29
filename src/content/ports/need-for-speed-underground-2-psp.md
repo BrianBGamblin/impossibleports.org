@@ -5,7 +5,7 @@ updated: 2026-12-21
 game: "Need for Speed: Underground 2"
 platform: "PlayStation 2"
 target: "psp"
-authors: ["Jussimir Pasold (jussimir)"]
+authors: [jussimir-pasold]
 stage: released
 status: "Open beta v0.5.0"
 basedOn: "Own reimplementation, with physics from OpenUG2 (whoismept)"

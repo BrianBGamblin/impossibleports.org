@@ -5,7 +5,7 @@ updated: 2026-07-30
 game: "Heretic"
 platform: "PC"
 target: "gba"
-authors: ["Bazooka_Face"]
+authors: [bazooka-face]
 stage: released
 status: "Testing build (WIP)"
 basedOn: "GBADoom (PrBoom-based)"

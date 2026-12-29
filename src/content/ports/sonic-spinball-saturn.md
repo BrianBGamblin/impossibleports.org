@@ -5,7 +5,7 @@ updated: 2026-11-29
 game: "Sonic the Hedgehog Spinball (Sega Technical Institute, 1993)"
 platform: "Mega Drive / Genesis"
 target: saturn
-authors: ["jnmartin84"]
+authors: [jnmartin84]
 stage: "released"
 status: "Source release; build it yourself with Yaul and your own ROM"
 basedOn: "The author's matching C decompilation of the Mega Drive ROM (336 routines), translated for the SH-2"

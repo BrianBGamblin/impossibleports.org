@@ -4,7 +4,7 @@ description: "Two beta FPGA cores for Namco's System 22 and Super System 22 arca
 updated: 2026-10-29
 emulates: ["Arcade"]
 target: mister
-authors: ["XelaNotPu"]
+authors: [xelanotpu]
 stage: released
 status: "Beta"
 technique: "FPGA cores, split into two builds for the two board versions"

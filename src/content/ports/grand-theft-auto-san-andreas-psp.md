@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "Grand Theft Auto: San Andreas"
 platform: "PlayStation 2"
 target: "psp"
-authors: ["hobbo91"]
+authors: [hobbo91]
 stage: released
 status: "v1.1.0"
 basedOn: "Almamu's GTA San Andreas decompilation (gtasa-windows-matching / sa_modern), librw"

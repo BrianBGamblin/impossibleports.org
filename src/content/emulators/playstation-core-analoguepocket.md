@@ -4,7 +4,10 @@ description: "A PlayStation core for the Analogue Pocket, based on the MiSTer PS
 updated: 2026-12-25
 emulates: ["PlayStation"]
 target: analoguepocket
-authors: ["GuardianSoul", "Robert Peip (FPGAzumSpass, MiSTer PSX core)"]
+authors:
+  - guardiansoul
+  - id: robert-peip
+    role: "MiSTer PSX core"
 stage: released
 status: "v0.6.5, released"
 basedOn: "MiSTer PSX core by Robert Peip and contributors"

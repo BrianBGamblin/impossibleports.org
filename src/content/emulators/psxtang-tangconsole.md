@@ -4,7 +4,14 @@ description: "A PlayStation core for the Sipeed Tang Console 138K."
 updated: 2026-12-28
 emulates: ["PlayStation"]
 target: tangconsole
-authors: ["GyrocopterLLC", "Robert Peip and MiSTer PSX contributors (original core)", "akoaysigod (compact GTE)"]
+authors:
+  - gyrocopterllc
+  - id: robert-peip
+    role: "Original core"
+  - id: psx-mister-contributors
+    role: "Original core"
+  - id: akoaysigod
+    role: "Compact GTE"
 stage: released
 status: "Early release (v0.1)"
 basedOn: "PSX_MiSTer, pocket_psx_core and TangCore"

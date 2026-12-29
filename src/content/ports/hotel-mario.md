@@ -4,7 +4,7 @@ description: "You know what they say: all toasters toast the Dreamcast."
 updated: 2026-11-04
 game: "Hotel Mario"
 platform: "Philips CD-i"
-authors: ["MoneyShift64"]
+authors: [moneyshift64]
 stage: "released"
 status: "Version 1.0; build it from source"
 ownFiles: true

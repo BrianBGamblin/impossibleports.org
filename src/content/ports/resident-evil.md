@@ -4,7 +4,7 @@ description: "The first Resident Evil, with a heartbeat on the VMU."
 updated: 2026-11-29
 game: "Resident Evil"
 platform: "PC"
-authors: ["Brian Gamblin"]
+authors: [brian-gamblin]
 stage: "released"
 status: "Version 1.0"
 ownFiles: true

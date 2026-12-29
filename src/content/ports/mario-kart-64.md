@@ -4,7 +4,7 @@ description: "Four-player racing at 30 fps, with music."
 updated: 2025-08-07
 game: "Mario Kart 64"
 platform: "Nintendo 64"
-authors: ["jnmartin84"]
+authors: [jnmartin84]
 stage: "released"
 status: "Released; tested on real hardware, with known issues in emulators"
 ownFiles: true

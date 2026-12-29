@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "Hollow Knight (Team Cherry, 2017)"
 platform: "PC"
 target: "ps1"
-authors: ["Bonnie Studios (EBonura / izzy88izzy)"]
+authors: [bonnie-studios]
 stage: released
 status: "v0.5.0, WIP (King's Pass to Hornet)"
 basedOn: "Original Rust reimplementation against the game's Unity data"

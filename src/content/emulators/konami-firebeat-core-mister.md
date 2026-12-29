@@ -4,7 +4,7 @@ description: "A MiSTer core for Konami's Firebeat rhythm-game arcade board."
 updated: 2026-12-12
 emulates: ["Arcade"]
 target: mister
-authors: ["PsikyoFan (ppriest)"]
+authors: [paul-priest]
 stage: released
 status: "Released"
 basedOn: "Written from MAME's Firebeat emulation, reusing the PowerPC 403 CPU from the same author's Konami Hornet core"

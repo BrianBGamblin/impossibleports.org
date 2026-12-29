@@ -5,7 +5,7 @@ updated: 2026-11-22
 game: "Banjo-Kazooie"
 platform: "Nintendo 64"
 target: "xbox"
-authors: ["Team Resurgent"]
+authors: [team-resurgent]
 stage: released
 status: "Source release (build with own ROM)"
 basedOn: "Lighthouse (Banjo-Kazooie decompilation)"

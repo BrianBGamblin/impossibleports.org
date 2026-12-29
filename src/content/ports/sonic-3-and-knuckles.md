@@ -4,7 +4,7 @@ description: "No frills, no additions."
 updated: 2026-12-01
 game: "Sonic 3 & Knuckles"
 platform: "Mega Drive / Genesis"
-authors: ["DCRSDK"]
+authors: [dcrsdk]
 stage: "upcoming"
 status: "In development, no release date"
 website: "https://www.youtube.com/@DCRSDK"

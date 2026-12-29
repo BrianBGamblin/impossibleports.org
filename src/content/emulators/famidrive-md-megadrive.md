@@ -4,7 +4,7 @@ description: "A NES emulator for the Mega Drive that can recompile games to 6800
 updated: 2026-12-08
 emulates: ["NES"]
 target: "megadrive"
-authors: ["GamingFanboy365", "GenesisFan64", "Mairtrus"]
+authors: [gamingfanboy365, genesisfan64, mairtrus]
 stage: released
 status: "Source only, in active development"
 technique: "interpreter, with optional ahead-of-time 6502-to-68000 recompilation"

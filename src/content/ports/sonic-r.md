@@ -4,7 +4,7 @@ description: "Traveller's Tales' foot racer, rebuilt from the 1998 PC version."
 updated: 2026-11-10
 game: "Sonic R"
 platform: "PC"
-authors: ["jnmartin84"]
+authors: [jnmartin84]
 stage: "released"
 status: "Released"
 ownFiles: true

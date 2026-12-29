@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Ratchet & Clank"
 platform: "PlayStation 2"
 target: "psp"
-authors: ["psp-ports-lab"]
+authors: [psp-ports-lab]
 stage: released
 status: "Early version 0.1.3"
 basedOn: "Static recompilation of the PS2 executable"

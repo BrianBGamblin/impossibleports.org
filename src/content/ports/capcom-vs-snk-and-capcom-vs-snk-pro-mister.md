@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Capcom vs. SNK and Capcom vs. SNK Pro"
 platform: "Arcade"
 target: mister
-authors: ["gibletto"]
+authors: [gibletto]
 stage: released
 status: "Released, version 1.2.0"
 basedOn: "gibletto's byte-matching decompilation of the NAOMI and Dreamcast versions"

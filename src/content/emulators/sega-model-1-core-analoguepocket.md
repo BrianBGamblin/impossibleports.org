@@ -4,7 +4,7 @@ description: "Sega's Model 1 3D arcade board recreated as a core for the Analogu
 updated: 2026-12-06
 emulates: ["Arcade"]
 target: analoguepocket
-authors: ["Chainy (dennisbohn)"]
+authors: [chainy]
 stage: released
 status: "v1.0.0"
 basedOn: "alphanu1's Sega Model 1 core for MiSTer, with MAME as the reference"

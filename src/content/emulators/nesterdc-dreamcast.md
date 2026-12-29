@@ -4,7 +4,13 @@ description: "NES emulator with VMU saves, save states and four-player support."
 updated: 2002-12-02
 emulates: ["NES", "Famicom Disk System"]
 target: "dreamcast"
-authors: ["Ken Friece", "Takayama Fumihiko", "Darren Ranalli (Nester)", "Scherzo (Special Edition)"]
+authors:
+  - ken-friece
+  - takayama-fumihiko
+  - id: darren-ranalli
+    role: "Original Nester"
+  - id: scherzo
+    role: "NesterDC Special Edition"
 stage: released
 status: "7.1 (2002); Special Edition (2005)"
 basedOn: "Nester by Darren Ranalli"

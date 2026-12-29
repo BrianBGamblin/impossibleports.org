@@ -4,7 +4,7 @@ description: "Four FPGA cores covering Sega's Model 2 family of 3D arcade boards
 updated: 2026-11-25
 emulates: ["Arcade"]
 target: mister
-authors: ["alphanu1"]
+authors: [alphanu1]
 stage: released
 status: "Public beta"
 basedOn: "Shares parts with the author's Sega Model 1 core; uses fx68k, jt12 and meathax's MultiPCM"

@@ -5,7 +5,7 @@ updated: 2026-08-08
 game: "Sonic the Hedgehog (1991)"
 platform: "Mega Drive / Genesis"
 target: "gameboy"
-authors: ["Inpuca"]
+authors: [inpuca]
 stage: upcoming
 status: "Playable prototype"
 basedOn: "GB Studio recreation"

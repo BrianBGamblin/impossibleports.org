@@ -5,7 +5,7 @@ updated: 2026-10-31
 game: "Castlevania: Symphony of the Night (Konami, 1997)"
 platform: "PlayStation"
 target: "snes"
-authors: ["Kaffeeware"]
+authors: [kaffeeware]
 stage: released
 status: "Demo v0.1"
 basedOn: "From-scratch SNES code, with the SotN decompilation as reference"

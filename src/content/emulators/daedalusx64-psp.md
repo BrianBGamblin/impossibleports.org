@@ -4,7 +4,7 @@ description: "Nintendo 64 emulator for the PSP, developed from StrmnNrmn's Daeda
 updated: 2019-10-23
 emulates: ["Nintendo 64"]
 target: "psp"
-authors: ["StrmnNrmn", "DaedalusX64 Team"]
+authors: [strmnnrmn, daedalusx64-team]
 stage: released
 status: "Released; repository still active"
 technique: "MIPS dynarec with high-level emulation; audio can run on the Media Engine"

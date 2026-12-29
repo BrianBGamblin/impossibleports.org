@@ -4,7 +4,7 @@ description: "Blood Gulch with bots, and part of the campaign."
 updated: 2026-10-19
 game: "Halo: Combat Evolved"
 platform: "Xbox"
-authors: ["ZagTheWag-dev"]
+authors: [zagthewag-dev]
 stage: "upcoming"
 status: "Early development"
 ownFiles: true

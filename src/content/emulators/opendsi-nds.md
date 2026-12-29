@@ -4,7 +4,7 @@ description: "A Game Boy Advance emulator for the DSi that translates game code 
 updated: 2026-12-27
 emulates: ["Game Boy Advance"]
 target: "nds"
-authors: ["HorrorPills"]
+authors: [horrorpills]
 stage: released
 status: "Beta, 0.5.7"
 technique: "Dynarec (ARM7TDMI to ARM9) with an interpreter; GBA BIOS functions are high-level emulated"

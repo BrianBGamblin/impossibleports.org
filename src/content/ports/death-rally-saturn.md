@@ -5,7 +5,7 @@ updated: 2026-12-25
 game: "Death Rally (Remedy/Apogee, 1996)"
 platform: "PC"
 target: saturn
-authors: ["Stratoslava"]
+authors: [stratoslava]
 stage: "released"
 status: "Patch v0.3.2 (release 'Death Rally 1.0'). The author says it runs at a constant 60 fps and needs no RAM cart."
 basedOn: "New Saturn code (libyaul), rules studied from DreeRally"

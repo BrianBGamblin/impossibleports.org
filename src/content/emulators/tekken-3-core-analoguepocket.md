@@ -4,7 +4,7 @@ description: "A single-game Analogue Pocket core for the arcade version of Tekke
 updated: 2026-12-09
 emulates: ["Arcade"]
 target: analoguepocket
-authors: ["McNast13"]
+authors: [mcnast13]
 stage: released
 status: "v0.0.3 preview"
 basedOn: "The author's Namco System 11 Pocket core, itself from SYSTEM11_MiSTer and PSX_MiSTer"

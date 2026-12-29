@@ -5,7 +5,7 @@ updated: 2026-12-19
 game: "Metal Gear Solid (Konami, 1998)"
 platform: "PlayStation"
 target: saturn
-authors: ["Frogbull"]
+authors: [frogbull]
 stage: "upcoming"
 status: "In development; VR Training (all 10 stages) and the opening areas shown"
 basedOn: "FoxDie Team's mgs_reversing decompilation, built with Yaul"

@@ -4,7 +4,7 @@ description: "A WonderSwan and WonderSwan Color emulator for the DS."
 updated: 2026-12-08
 emulates: ["WonderSwan", "WonderSwan Color", "SwanCrystal", "Pocket Challenge V2"]
 target: "nds"
-authors: ["Fredrik Ahlström (FluBBa)"]
+authors: [fredrik-ahlstrom]
 stage: released
 status: "Released, active, v0.7.8"
 technique: "Interpreter written in ARM assembly"

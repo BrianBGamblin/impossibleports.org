@@ -5,7 +5,7 @@ updated: 2022-10-13
 game: "Cave Story (Doukutsu Monogatari, 2004 freeware)"
 platform: "PC"
 target: "ps1"
-authors: ["fgsfds (fgsfdsfgs)"]
+authors: [fgsfds]
 stage: released
 status: "v0.7 (WIP, completable)"
 basedOn: "CSE2 (Cave Story decompilation)"

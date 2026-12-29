@@ -4,7 +4,7 @@ description: "FPGA core for Sega's first polygon-based Model arcade board."
 updated: 2026-11-12
 emulates: ["Arcade"]
 target: mister
-authors: ["alphanu1"]
+authors: [alphanu1]
 stage: released
 status: "Playable"
 basedOn: "V60 CPU from meathax's s32 project; uses fx68k and jt12"

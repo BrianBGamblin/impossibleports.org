@@ -5,7 +5,7 @@ updated: 2026-11-01
 game: "Gran Turismo 3: A-Spec"
 platform: "PlayStation 2"
 target: "dreamcast"
-authors: ["jnmartin84"]
+authors: [jnmartin84]
 stage: upcoming
 status: "Work in progress, footage only"
 basedOn: "Reverse engineering of the PS2 game"

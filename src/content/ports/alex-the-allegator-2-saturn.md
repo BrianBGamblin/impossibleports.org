@@ -5,7 +5,7 @@ updated: 2026-10-03
 game: "Alex the Allegator 2 (Johan Peitz, 2001)"
 platform: "PC"
 target: saturn
-authors: ["Scott Harner (slimshaky)"]
+authors: [scott-harner]
 stage: "released"
 status: "v1.0.0, complete."
 basedOn: "Original GPL-2.0 source (Allegro)"

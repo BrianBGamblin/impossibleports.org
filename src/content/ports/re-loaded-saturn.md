@@ -4,7 +4,7 @@ description: "Gremlin's 1996 top-down shooter, the sequel to Loaded, ported to t
 updated: 2026-12-28
 game: "Re-Loaded (Gremlin Interactive, 1996)"
 target: "saturn"
-authors: ["kitchen34"]
+authors: [kitchen34]
 stage: released
 status: "Alpha 0.6"
 ownFiles: false

@@ -4,7 +4,7 @@ description: "An early core for the PowerPC-based Apple and Bandai Pippin consol
 updated: 2026-10-24
 emulates: ["Pippin"]
 target: mister
-authors: ["danifunker"]
+authors: [danifunker]
 stage: released
 status: "Early release"
 technique: "FPGA recreation of the PowerPC 603 and the Pippin's support chips"

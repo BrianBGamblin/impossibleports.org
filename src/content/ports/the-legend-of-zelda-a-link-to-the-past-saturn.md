@@ -5,7 +5,7 @@ updated: 2026-10-07
 game: "The Legend of Zelda: A Link to the Past (1991)"
 platform: "Super Nintendo"
 target: "saturn"
-authors: ["Nai Adventure (NaiSan)"]
+authors: [naisan]
 stage: upcoming
 status: "In development (Eastern Palace playable)"
 youtube:

@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "Tekken"
 platform: "PlayStation"
 target: "saturn"
-authors: ["FranMatsusaka", "ultrakupra-games"]
+authors: [franmatsusaka, ultrakupra-games]
 stage: released
 status: "Build 2026-12-27"
 ownFiles: false

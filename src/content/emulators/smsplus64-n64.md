@@ -4,7 +4,7 @@ description: "A Master System, Game Gear and SG-1000 emulator that runs from N64
 updated: 2026-11-28
 emulates: ["Master System", "Game Gear", "SG-1000"]
 target: "n64"
-authors: ["Frank Hoedemakers"]
+authors: [frank-hoedemakers]
 stage: released
 status: "Released, v0.14, actively maintained"
 basedOn: "SMS Plus"

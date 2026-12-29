@@ -4,7 +4,7 @@ description: "FPGA core for Sega's Dreamcast-derived Naomi arcade board."
 updated: 2026-12-29
 emulates: ["Arcade"]
 target: mister
-authors: ["Decoryah"]
+authors: [decoryah]
 stage: released
 status: "Work in progress"
 basedOn: "The author's Sammy Atomiswave core; HS3 by ika-musume"

@@ -5,7 +5,7 @@ updated: 2026-12-18
 game: "Half-Life"
 platform: "PC"
 target: "gamecube"
-authors: ["MattxDragon"]
+authors: [mattxdragon]
 stage: released
 status: "v1.0.0"
 basedOn: "Xash3D FWGS and hlsdk-portable"

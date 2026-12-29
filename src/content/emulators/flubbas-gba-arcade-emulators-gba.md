@@ -4,7 +4,7 @@ description: "A family of GBA emulators, each covering one 1980s arcade board."
 updated: 2026-01-17
 emulates: ["Arcade"]
 target: "gba"
-authors: ["Fredrik Ahlström (FluBBa)"]
+authors: [fredrik-ahlstrom]
 stage: released
 status: "Source updated January 2026; no binary releases on GitHub"
 basedOn: "Shared ARM CPU, video and sound cores by the author; MAME used for hardware information"

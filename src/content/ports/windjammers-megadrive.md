@@ -5,7 +5,7 @@ updated: 2023-11-03
 game: "Windjammers"
 platform: "Neo Geo"
 target: "megadrive"
-authors: ["Format_C", "Gabriel Pyron", "Lunoka", "Luke444"]
+authors: [format-c, gabriel-pyron, lunoka, luke444]
 stage: released
 status: "Alpha 8 demo + bonus level; full game in testing"
 basedOn: "SGDK homebrew port, informed by a decompilation of the Neo Geo code"

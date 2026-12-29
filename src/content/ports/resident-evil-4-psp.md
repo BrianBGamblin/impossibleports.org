@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Resident Evil 4"
 platform: "GameCube"
 target: "psp"
-authors: ["bruder-grimm"]
+authors: [bruder-grimm]
 stage: released
 status: "Alpha"
 basedOn: "The Resident Evil 4 GameCube decompilation (adonis-singh/re4)"

@@ -5,7 +5,7 @@ updated: 2026-12-24
 game: "Shadow of the Beast (Reflections / Psygnosis, 1989)"
 platform: "Amiga"
 target: "nes"
-authors: ["Diskover (RetroNES)"]
+authors: [diskover]
 stage: released
 status: "Demo 1.0 (3 areas)"
 basedOn: "New NES engine (cc65 + neslib) on MMC3"

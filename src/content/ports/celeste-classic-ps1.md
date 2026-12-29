@@ -5,7 +5,7 @@ updated: 2023-07-23
 game: "Celeste Classic (PICO-8, 2015)"
 platform: "PICO-8"
 target: "ps1"
-authors: ["wildmonkeydan (Midnight Mirage Softworks)"]
+authors: [wildmonkeydan]
 stage: released
 status: "v1.1"
 basedOn: "ccleste (C port of the PICO-8 original)"

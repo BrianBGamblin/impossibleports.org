@@ -4,7 +4,7 @@ description: "A PC emulator that runs DOS games on the Nintendo DS and DSi."
 updated: 2012-07-01
 emulates: ["DOS PC"]
 target: "nds"
-authors: ["Patrick Aalto"]
+authors: [patrick-aalto]
 stage: released
 status: "0.43 beta, development ended"
 basedOn: "Own code; the AdLib emulation is loosely based on DOSBox's fmopl.c, rewritten in assembly"

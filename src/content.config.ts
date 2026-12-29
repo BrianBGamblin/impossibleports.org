@@ -3,12 +3,15 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { readdirSync } from 'node:fs';
 
-/** A console, by the name of its file. A typo in one stops the build. */
-const consoleKey = z.enum(
-  readdirSync('./src/content/consoles')
+/** One of the files in a folder, by its name. A typo in one stops the build. */
+const keyOf = (folder: string) => {
+  const keys = readdirSync(`./src/content/${folder}`)
     .filter((file) => file.endsWith('.md'))
-    .map((file) => file.slice(0, -'.md'.length)) as [string, ...string[]],
-);
+    .map((file) => file.slice(0, -'.md'.length));
+  return z.enum(keys as [string, ...string[]], { error: ({ input }) => `There is no ${folder}/${input}.md` });
+};
+const consoleKey = keyOf('consoles');
+const authorKey = keyOf('authors');
 
 const consoles = defineCollection({
   loader: glob({ base: './src/content/consoles', pattern: '**/*.md' }),
@@ -26,8 +29,33 @@ const communities = defineCollection({
   schema: z.object({
     name: z.string(),
     url: z.url(),
-    /** Consoles it is the home of. A console has one community. */
-    consoles: z.array(consoleKey).min(1),
+    /** Consoles it is the home of. A console has one community. None for a general one. */
+    consoles: z.array(consoleKey).default([]),
+  }),
+});
+
+const authors = defineCollection({
+  loader: glob({ base: './src/content/authors', pattern: '**/*.md' }),
+  schema: z.object({
+    name: z.string(),
+    kind: z.enum(['person', 'team']).default('person'),
+    /** Other names they go by in public. Search finds them too. */
+    aliases: z.array(z.string()).default([]),
+    website: z.url().optional(),
+    blog: z.url().optional(),
+    /** GitHub user or organisation name. */
+    github: z.string().optional(),
+    /** Teams they are in. The team's page lists its members by itself. */
+    teams: z.array(authorKey).default([]),
+    /** Where they are active, with their own page there if it is public. */
+    communities: z
+      .array(
+        z.union([
+          keyOf('communities').transform((id) => ({ id, profile: undefined })),
+          z.object({ id: keyOf('communities'), profile: z.url().optional() }),
+        ]),
+      )
+      .default([]),
   }),
 });
 
@@ -50,7 +78,15 @@ const project = {
   updated: z.coerce.date(),
   /** Console it runs on. */
   target: consoleKey.default('dreamcast'),
-  authors: z.array(z.string()).min(1),
+  /** Files in src/content/authors, with what they did if it is not the whole thing. */
+  authors: z
+    .array(
+      z.union([
+        authorKey.transform((id) => ({ id, role: undefined })),
+        z.object({ id: authorKey, role: z.string().optional() }),
+      ]),
+    )
+    .min(1),
   /** upcoming = announced, or still early in development. */
   stage: z.enum(['released', 'upcoming']),
   status: z.string(),
@@ -101,4 +137,4 @@ const emulators = defineCollection({
   }),
 });
 
-export const collections = { consoles, communities, news, ports, emulators };
+export const collections = { authors, consoles, communities, news, ports, emulators };

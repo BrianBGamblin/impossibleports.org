@@ -5,7 +5,7 @@ updated: 2026-12-07
 game: "Noiz2sa (ABA Games / Kenta Cho, 2002)"
 platform: "PC"
 target: saturn
-authors: ["the.chojin (willll)"]
+authors: [the-chojin]
 stage: "released"
 status: "Released (v1.0)"
 basedOn: "The Noiz2sa 0.51 source from the GP32 version, on SaturnRingLib"

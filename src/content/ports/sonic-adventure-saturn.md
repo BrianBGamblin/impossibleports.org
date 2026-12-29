@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "Sonic Adventure (Sega, 1998)"
 platform: "Dreamcast"
 target: saturn
-authors: ["Nai Adventure"]
+authors: [naisan]
 stage: "upcoming"
 status: "In development. Seven of Sonic's ten action stages, both acts of Sky Chase and the Chaos 0 boss fight are playable."
 youtube:

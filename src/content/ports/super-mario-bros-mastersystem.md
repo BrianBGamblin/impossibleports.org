@@ -5,7 +5,7 @@ updated: 2026-10-01
 game: "Super Mario Bros."
 platform: "NES"
 target: "mastersystem"
-authors: ["LackofTrack"]
+authors: [lackoftrack]
 stage: released
 status: "v1.10 (2026-10-01), complete game"
 basedOn: "Rewrite using the Super Mario Bros. 6502 disassembly as a reference"

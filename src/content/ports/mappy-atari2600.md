@@ -5,7 +5,7 @@ updated: 2018-10-20
 game: "Mappy"
 platform: "Arcade"
 target: "atari2600"
-authors: ["John Champeau", "Nathan Strum", "Mike Haas"]
+authors: [john-champeau, nathan-strum, mike-haas]
 stage: released
 status: "Released (cartridge and ROM)"
 basedOn: "New code"

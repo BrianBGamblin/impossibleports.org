@@ -5,7 +5,7 @@ updated: 2022-05-12
 game: "Lady Bug (Universal, 1981)"
 platform: "Arcade"
 target: "atari2600"
-authors: ["John Champeau", "Nathan Strum", "Bob DeCrescenzo"]
+authors: [john-champeau, nathan-strum, bob-decrescenzo]
 stage: released
 status: "Released (cartridge and ROM)"
 basedOn: "Original 6502 code written against the arcade game's design"

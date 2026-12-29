@@ -5,7 +5,13 @@ updated: 2026-12-20
 game: "Street Fighter III: 3rd Strike"
 platform: "PlayStation 2"
 target: mister
-authors: ["kimchiman52 (MiSTer port)", "gibletto (renderer)", "crowded-street / 3sx team (PS2 decompilation port)"]
+authors:
+  - id: kimchiman52
+    role: "MiSTer port"
+  - id: gibletto
+    role: "Renderer"
+  - id: crowded-street
+    role: "PS2 decompilation port"
 stage: released
 status: "Released, build v20261219"
 basedOn: "crowded-street/3sx, built from a decompilation of the PlayStation 2 version"

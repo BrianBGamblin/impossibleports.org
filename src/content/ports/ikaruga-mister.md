@@ -5,7 +5,7 @@ updated: 2026-12-23
 game: "Ikaruga"
 platform: "Arcade"
 target: mister
-authors: ["hust"]
+authors: [hust]
 stage: released
 status: "Released, version 0.5"
 basedOn: "hust's own decompilation of the arcade version"

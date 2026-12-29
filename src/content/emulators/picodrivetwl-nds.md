@@ -4,7 +4,7 @@ description: "A maintained Mega Drive emulator for DS and DSi, without sound."
 updated: 2026-10-11
 emulates: ["Mega Drive / Genesis"]
 target: "nds"
-authors: ["Ryan FB", "RocketRobz", "xonn83", "Pk11"]
+authors: [ryan-fb, rocketrobz, xonn83, pk11]
 stage: released
 status: "Released, v2.1.0, no sound"
 technique: "Interpreter with the assembly Cyclone 68000 core"

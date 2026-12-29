@@ -4,7 +4,7 @@ description: "FPGA recreation of the Silicon Graphics Indy workstation that boot
 updated: 2026-11-16
 emulates: ["SGI Indy"]
 target: mister
-authors: ["danifunker"]
+authors: [danifunker]
 stage: released
 status: "Working, slower than the real machine"
 basedOn: "MiSTer Killer Instinct and N64 cores (CPU)"

@@ -4,7 +4,10 @@ description: "Accuracy-focused Sega 8-bit and 16-bit emulator that began on Game
 updated: 2026-12-20
 emulates: ["Mega Drive / Genesis", "Sega CD", "Master System", "Game Gear", "SG-1000"]
 target: "gamecube"
-authors: ["Eke-Eke", "Charles MacDonald (original Genesis Plus)"]
+authors:
+  - eke-eke
+  - id: charles-macdonald
+    role: "Original Genesis Plus"
 stage: released
 status: "Released, active (1.7.5 release candidate)"
 basedOn: "Genesis Plus 1.2a by Charles MacDonald"

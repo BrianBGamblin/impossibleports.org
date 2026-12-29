@@ -4,7 +4,11 @@ description: "Sega's System 32 and Multi 32 arcade boards on the Analogue Pocket
 updated: 2026-12-26
 emulates: ["Arcade"]
 target: analoguepocket
-authors: ["mmnbass", "Meathax", "RndMnkIII (Analogizer version)"]
+authors:
+  - mmnbass
+  - meathax
+  - id: rndmnkiii
+    role: "Analogizer version"
 stage: released
 status: "v0.5.0"
 basedOn: "Meathax's Sega System 32 core for MiSTer"

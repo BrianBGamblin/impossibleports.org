@@ -4,7 +4,7 @@ description: "SNK's 3D arcade board on MiSTer, using the N64 core's processor."
 updated: 2026-12-12
 emulates: ["Arcade"]
 target: mister
-authors: ["Paul Priest (PsikyoFan)"]
+authors: [paul-priest]
 stage: released
 status: "In development, described by the author as just about playable"
 basedOn: "MiSTer N64 core (CPU), SpinalVoodoo (rasteriser parts), MAME"

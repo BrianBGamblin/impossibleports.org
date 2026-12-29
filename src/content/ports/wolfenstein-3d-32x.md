@@ -5,7 +5,7 @@ updated: 2012-02-23
 game: "Wolfenstein 3D"
 platform: "PC"
 target: "32x"
-authors: ["Chilly Willy (Joe Fenton)"]
+authors: [chilly-willy]
 stage: released
 status: "Alpha 4 + 2012 CD-music update"
 basedOn: "Wolfenstein 3D GPL source"

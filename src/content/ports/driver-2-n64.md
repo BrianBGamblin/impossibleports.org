@@ -5,7 +5,7 @@ updated: 2026-12-25
 game: "Driver 2"
 platform: "PlayStation"
 target: "n64"
-authors: ["Sunshinin11"]
+authors: [sunshinin11]
 stage: released
 status: "v1.0.0"
 basedOn: "REDRIVER2 decompilation and PsyCross, on libdragon and tiny3d"

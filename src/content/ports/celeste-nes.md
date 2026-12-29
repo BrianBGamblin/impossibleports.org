@@ -5,7 +5,7 @@ updated: 2025-01-25
 game: "Celeste (Maddy Makes Games, 2018)"
 platform: "PC"
 target: "nes"
-authors: ["iProgramInCpp (iProgramMC)", "livvy94", "zeta0134", "Persune", "Buttersoap"]
+authors: [iprogramincpp, livvy94, zeta0134, persune, buttersoap]
 stage: released
 status: "Demo 1.00 (Prologue, chapters 1-2)"
 basedOn: "New 6502 assembly engine; movement physics modelled on Celeste's officially released Player class code"

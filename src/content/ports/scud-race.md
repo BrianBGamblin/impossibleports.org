@@ -4,7 +4,7 @@ description: "Sega's Scud Race, aiming for 60 fps."
 updated: 2026-12-07
 game: "Scud Race (Sega Super GT)"
 platform: "Arcade"
-authors: ["PapaTechnik"]
+authors: [papatechnik]
 stage: "upcoming"
 status: "Work in progress, no release date"
 website: "https://www.youtube.com/@PapaTechnik"

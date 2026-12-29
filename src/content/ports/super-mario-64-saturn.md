@@ -5,7 +5,7 @@ updated: 2026-12-07
 game: "Super Mario 64 (Nintendo, 1996)"
 platform: "Nintendo 64"
 target: saturn
-authors: ["Berius129"]
+authors: [berius129]
 stage: "released"
 status: "v0.1.0 (2026-12-07). Castle Grounds, the castle, Bob-omb Battlefield and Whomp's Fortress (all acts) are playable in Mednafen with the 4 MB cart, at about 24 to 30 fps. Not tested on real hardware."
 basedOn: "n64decomp/sm64; libyaul"

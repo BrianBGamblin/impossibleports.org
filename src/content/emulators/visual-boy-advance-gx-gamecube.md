@@ -4,7 +4,7 @@ description: "Game Boy family emulator for GameCube and Wii, with a new GBA reco
 updated: 2026-12-25
 emulates: ["Game Boy Advance", "Game Boy", "Game Boy Color"]
 target: "gamecube"
-authors: ["Daryl Borth (dborth / Tantric)", "libertyernie", "Carl Kenner", "SoftDev", "emukidid"]
+authors: [daryl-borth, libertyernie, carl-kenner, softdev, emu-kidid]
 stage: released
 status: "Active (3.1.0); GameCube JIT is optional"
 technique: "Dynamic recompilation for GBA, with an interpreter fallback and ARAM/SD memory paging"

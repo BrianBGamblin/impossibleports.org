@@ -5,7 +5,7 @@ updated: 2025-12-24
 game: "Castlevania: Symphony of the Night (Konami, 1997)"
 platform: "PlayStation"
 target: "megadrive"
-authors: ["Pigsy (Pigsy's Retro Game Dev Tutorials)"]
+authors: [pigsy]
 stage: released
 status: "Christmas 2025 demo, in development"
 basedOn: "New Mega Drive engine (SGDK) with art converted from the PS1/Saturn game"

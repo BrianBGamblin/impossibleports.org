@@ -4,7 +4,7 @@ description: "Cycle-accurate NES emulator for Dreamcast, rewritten from scratch 
 updated: 2026-11-27
 emulates: ["NES", "Famicom Disk System", "Vs. System"]
 target: "dreamcast"
-authors: ["Matt Slevinsky"]
+authors: [matt-slevinsky]
 stage: released
 status: "1.0.0 released"
 technique: "Cycle-accurate interpreter in SH-4 assembly, MMU-based memory mapping"

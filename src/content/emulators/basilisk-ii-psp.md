@@ -4,7 +4,7 @@ description: "A port of the Basilisk II Macintosh emulator that runs Mac OS 7.0.
 updated: 2008-07-21
 emulates: ["Macintosh"]
 target: "psp"
-authors: ["Chilly Willy"]
+authors: [chilly-willy]
 stage: released
 status: "Released, last version 2008"
 basedOn: "Basilisk II (JIT version)"

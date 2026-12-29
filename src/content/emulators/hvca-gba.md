@@ -4,7 +4,7 @@ description: "Japanese NES and Famicom Disk System emulator for the GBA."
 updated: 2008-07-13
 emulates: ["NES", "Famicom Disk System"]
 target: "gba"
-authors: ["outside-agb"]
+authors: [outside-agb]
 stage: released
 status: "v1.40, no longer updated"
 basedOn: "Famicom Advance"

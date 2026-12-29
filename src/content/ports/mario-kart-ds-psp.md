@@ -5,7 +5,7 @@ updated: 2026-12-25
 game: "Mario Kart DS"
 platform: "Nintendo DS"
 target: "psp"
-authors: ["Memetrix"]
+authors: [memetrix]
 stage: released
 status: "v0.3"
 basedOn: "Static recompilation of the user's own dump (custom recompiler and PSP runtime)"

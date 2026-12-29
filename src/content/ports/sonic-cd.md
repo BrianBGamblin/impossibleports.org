@@ -4,7 +4,7 @@ description: "The 2011 version of Sonic CD, with both soundtracks."
 updated: 2026-08-27
 game: "Sonic CD (2011)"
 platform: "Mobile"
-authors: ["DCRSDK"]
+authors: [dcrsdk]
 stage: "released"
 status: "Full game working, except the leaderboards and achievements menus"
 ownFiles: true

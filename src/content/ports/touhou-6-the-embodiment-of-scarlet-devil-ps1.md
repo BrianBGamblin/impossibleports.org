@@ -5,7 +5,7 @@ updated: 2026-12-26
 game: "Touhou Koumakyou ~ the Embodiment of Scarlet Devil (2002)"
 platform: "PC"
 target: "ps1"
-authors: ["gage-marshall"]
+authors: [gage-marshall]
 stage: released
 status: "v0.1.0"
 basedOn: "GensokyoClub/th06 decompilation (CC0)"

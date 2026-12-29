@@ -5,7 +5,7 @@ updated: 2026-12-22
 game: "Sunset Riders (Konami, 1991)"
 platform: "Arcade"
 target: "neogeo"
-authors: ["BenDk97"]
+authors: [bendk97]
 stage: released
 status: "v2.0.3"
 basedOn: "Konami's original 68000 game code running natively on the Neo Geo, with the Konami video chips and sound rebuilt for Neo Geo hardware"

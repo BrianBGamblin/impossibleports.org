@@ -5,7 +5,7 @@ updated: 2022-06-11
 game: "Quake"
 platform: "PC"
 target: "gba"
-authors: ["Randy Linden"]
+authors: [randy-linden]
 stage: released
 status: "Unfinished 2002 prototype"
 basedOn: "Original engine by Randy Linden (later used for Cyboid)"

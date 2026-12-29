@@ -5,7 +5,7 @@ updated: 2026-12-15
 game: "Sonic CD (Sega, 1993)"
 platform: "Sega CD"
 target: saturn
-authors: ["t3chnaztea"]
+authors: [t3chnaztea]
 stage: "released"
 status: "Stable V0.083 (2026-11-26). Prerelease V0.086 (2026-12-15) is what the web patcher builds. All 7 zones, time travel, bosses, special stages and both endings are in."
 basedOn: "nfroggy/soniccddecompilation (CC0), checked against sonicretro/scddisasm; Yaul"

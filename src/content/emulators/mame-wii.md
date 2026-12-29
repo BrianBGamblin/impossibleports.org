@@ -4,7 +4,11 @@ description: "A Wii port of the MAME arcade emulator, based on SDLMAME 0.134u4."
 updated: 2026-12-24
 emulates: ["Arcade"]
 target: "wii"
-authors: ["Toad King", "saulfabreg (Wii VC Edition)", "MAME team"]
+authors:
+  - toad-king
+  - id: saulfabreg
+    role: "Unofficial continuation, Wii VC Edition"
+  - mame-team
 stage: released
 status: "Original 1.0 (2011); unofficial continuation at 2.0-RC1"
 basedOn: "SDLMAME 0.134u4"

@@ -4,7 +4,7 @@ description: "A new NES and Famicom Disk System emulator for the Saturn, distrib
 updated: 2026-12-27
 emulates: ["NES", "Famicom Disk System"]
 target: "saturn"
-authors: ["ben949"]
+authors: [ben949]
 stage: released
 status: "Source only, active"
 technique: "SH-2 assembly 6502 core, with sound and picture work shared with the second SH-2"

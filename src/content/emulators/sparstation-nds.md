@@ -4,7 +4,7 @@ description: "A PlayStation emulator that runs on a Nintendo DSi."
 updated: 2026-11-08
 emulates: ["PlayStation"]
 target: "nds"
-authors: ["Spar Retro"]
+authors: [spar-retro]
 stage: released
 status: "Released, v46"
 technique: "Dynarec (MIPS to ARM) with an interpreter; optional rendering through the DS 3D hardware"

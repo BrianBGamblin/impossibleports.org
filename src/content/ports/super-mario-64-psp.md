@@ -5,7 +5,7 @@ updated: 2026-12-04
 game: "Super Mario 64"
 platform: "Nintendo 64"
 target: "psp"
-authors: ["z2442", "HaydenKow (mrneo240)", "demmis98", "Edwintendo"]
+authors: [z2442, haydenkow, demmis98, edwintendo]
 stage: released
 status: "v1.3.3"
 basedOn: "The n64decomp/sm64 decompilation (via sm64-port)"

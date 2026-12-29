@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Rise of the Triad: Dark War (Apogee, 1994)"
 platform: "PC"
 target: saturn
-authors: ["Stratoslava"]
+authors: [stratoslava]
 stage: "released"
 status: "v1.0 (beta)"
 basedOn: "GPL ROTT source with a renderer adapted from the GPLv3 SlaveDriver engine"

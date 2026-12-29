@@ -5,7 +5,7 @@ updated: 2026-08-01
 game: "RoboCop"
 platform: "Arcade"
 target: "megadrive"
-authors: ["Boca's Retro Stuff", "LukeMcQueen", "Chev"]
+authors: [bocas-retro-stuff, lukemcqueen, chev]
 stage: released
 status: "Playable demo"
 basedOn: "SGDK rewrite"

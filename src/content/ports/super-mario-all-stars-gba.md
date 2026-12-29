@@ -5,7 +5,7 @@ updated: 2026-11-26
 game: "Super Mario All-Stars"
 platform: "Super Nintendo"
 target: "gba"
-authors: ["GamingFanboy365 (Krem Quay)"]
+authors: [gamingfanboy365]
 stage: released
 status: "Playable, build from own ROM"
 basedOn: "snesrev reverse-engineered C code (smw repo)"

@@ -5,7 +5,7 @@ updated: 2026-10-11
 game: "Pilotwings 64 (Nintendo/Paradigm, 1996)"
 platform: "Nintendo 64"
 target: "dreamcast"
-authors: ["TechProGabe"]
+authors: [techprogabe]
 stage: released
 status: "WIP, playable"
 basedOn: "Pilotwings64Decomp (gcsmith) decompilation"

@@ -5,7 +5,7 @@ updated: 2026-08-30
 game: "Grand Theft Auto: Vice City"
 platform: "PC"
 target: "wii"
-authors: ["OptiJuegos", "vhoda"]
+authors: [optijuegos, vhoda]
 stage: released
 status: "v1.1.2"
 basedOn: "reVC with endian work from GaryOderNichts' Wii U port"

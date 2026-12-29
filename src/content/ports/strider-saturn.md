@@ -5,7 +5,7 @@ updated: 2026-12-19
 game: "Strider (Capcom, 1989)"
 platform: "PlayStation"
 target: saturn
-authors: ["wesker-the-ai"]
+authors: [wesker-the-ai]
 stage: "released"
 status: "v1.0.5"
 basedOn: "Static recompilation of the PS1 Strider (SLUS-01142) from the Strider 2 set"

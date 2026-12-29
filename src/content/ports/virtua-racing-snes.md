@@ -5,7 +5,7 @@ updated: 2026-12-18
 game: "Virtua Racing (Sega, 1992)"
 platform: "Mega Drive / Genesis"
 target: "snes"
-authors: ["Retro Lab Conversion"]
+authors: [retro-lab-conversion]
 stage: released
 status: "v1.1"
 basedOn: "Conversion of the Mega Drive / Genesis version to a Super FX 2 engine"

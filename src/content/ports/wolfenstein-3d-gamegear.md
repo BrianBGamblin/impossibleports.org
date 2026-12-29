@@ -5,7 +5,7 @@ updated: 2026-11-07
 game: "Wolfenstein 3D (id Software, 1992)"
 platform: "PC"
 target: "gamegear"
-authors: ["haroldo-ok"]
+authors: [haroldo-pinheiro]
 stage: released
 status: "v0.0.1 (experimental)"
 basedOn: "id's released Wolfenstein 3D source, through the author's wolf-3d-md and wolf-3d-sms ports"

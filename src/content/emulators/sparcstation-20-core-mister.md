@@ -4,7 +4,7 @@ description: "A dual-processor Sun SPARCstation 20 workstation core for MiSTer."
 updated: 2026-11-19
 emulates: ["SPARCstation"]
 target: mister
-authors: ["danifunker (Dani Sarfati)"]
+authors: [danifunker]
 stage: released
 status: "Released"
 basedOn: "Written from scratch according to the README, using OpenBIOS for the boot ROM and the Wish7990 Ethernet core"

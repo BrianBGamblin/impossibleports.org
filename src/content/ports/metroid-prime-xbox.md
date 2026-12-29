@@ -5,7 +5,7 @@ updated: 2026-11-03
 game: "Metroid Prime (GameCube, 2002)"
 platform: "GameCube"
 target: "xbox"
-authors: ["TechProGabe"]
+authors: [techprogabe]
 stage: released
 status: "v1.0 beta 4"
 basedOn: "PrimeDecomp / MetroidPrimePort, with Melee-X's GX-to-NV2A layer"

@@ -5,7 +5,7 @@ updated: 2007-10-27
 game: "Quake"
 platform: "PC"
 target: "nds"
-authors: ["Simon Hall (simonjhall)"]
+authors: [simon-hall]
 stage: released
 status: "Release 3"
 basedOn: "Quake engine (GPL source release)"

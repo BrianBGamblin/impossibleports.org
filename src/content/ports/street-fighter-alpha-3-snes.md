@@ -5,7 +5,7 @@ updated: 2026-10-13
 game: "Street Fighter Alpha 3 (Capcom, 1998)"
 platform: "Arcade"
 target: "snes"
-authors: ["Retro Lab Conversion"]
+authors: [retro-lab-conversion]
 stage: upcoming
 status: "Demo in development"
 basedOn: "Arcade graphics converted to SNES"

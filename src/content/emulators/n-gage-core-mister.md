@@ -4,7 +4,7 @@ description: "Runs the N-Gage's own phone firmware on MiSTer, with the FPGA stan
 updated: 2026-11-09
 emulates: ["N-Gage"]
 target: mister
-authors: ["Nortido"]
+authors: [nortido]
 stage: released
 status: "Released"
 technique: "Hybrid ARM and FPGA: native ARM execution under a small bare-metal supervisor"

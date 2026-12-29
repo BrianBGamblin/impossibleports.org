@@ -5,7 +5,7 @@ updated: 2026-11-22
 game: "Quake (1996)"
 platform: "PC"
 target: "ps2"
-authors: ["glampert"]
+authors: [glampert]
 stage: released
 status: "v1.2.0"
 basedOn: "QuakeSpasm 0.97.0 (id Software GPL source), PS2DEV SDK"

@@ -5,7 +5,7 @@ updated: 2026-10-31
 game: "Quake II"
 platform: "PC"
 target: saturn
-authors: ["Roper (roperman)"]
+authors: [roper]
 stage: "upcoming"
 status: "In development; all three demo levels playable from source, no release yet"
 basedOn: "Quake II's GPL game code, with a new Saturn renderer"

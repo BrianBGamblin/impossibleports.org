@@ -5,7 +5,7 @@ updated: 2026-12-18
 game: "Rampage: Total Destruction (2006)"
 platform: "PlayStation 2"
 target: "xbox"
-authors: ["GTTeancum", "jjmhalew"]
+authors: [gtteancum, jjmhalew]
 stage: released
 status: "Xbox v0.8.1"
 basedOn: "RampageRE (jjmhalew), PS2Recomp"

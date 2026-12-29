@@ -4,7 +4,7 @@ description: "FPGA core for Sammy's Dreamcast-derived Atomiswave arcade board."
 updated: 2026-12-29
 emulates: ["Arcade"]
 target: mister
-authors: ["Decoryah"]
+authors: [decoryah]
 stage: released
 status: "Work in progress"
 basedOn: "HS3 by ika-musume (CPU)"

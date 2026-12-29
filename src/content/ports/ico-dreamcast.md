@@ -5,7 +5,7 @@ updated: 2026-11-09
 game: "ICO (Team ICO / Sony, 2001)"
 platform: "PlayStation 2"
 target: "dreamcast"
-authors: ["Esppiral V"]
+authors: [esppiral-v]
 stage: upcoming
 status: "Very early alpha"
 website: "https://www.youtube.com/@esppiral"

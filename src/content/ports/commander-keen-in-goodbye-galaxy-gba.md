@@ -5,7 +5,7 @@ updated: 2024-02-10
 game: "Commander Keen 4-6 (Goodbye Galaxy / Aliens Ate My Babysitter)"
 platform: "PC"
 target: "gba"
-authors: ["John314 (john314thegeekygenius)"]
+authors: [john314]
 stage: released
 status: "v1.2.3"
 basedOn: "K1n9_Duk3's Keen 4-6 source reconstruction"

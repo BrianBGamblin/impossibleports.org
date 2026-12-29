@@ -4,7 +4,7 @@ description: "The original Nintendo 64 brawler, native on the Dreamcast."
 updated: 2026-10-06
 game: "Super Smash Bros."
 platform: "Nintendo 64"
-authors: ["beigeceleron"]
+authors: [beigeceleron]
 stage: "released"
 status: "Prerelease; described by its author as fully playable, with minor visual bugs"
 ownFiles: true

@@ -5,7 +5,7 @@ updated: 2026-12-26
 game: "Stunt Race FX (Nintendo/Argonaut, 1994)"
 platform: "Super Nintendo"
 target: saturn
-authors: ["Stratoslava"]
+authors: [stratoslava]
 stage: "released"
 status: "v1.0 patch (Dec 2026), with original and full-screen Saturn modes, near 60 fps most of the time."
 basedOn: "stuntracefx decompilation (CC0); Yaul"

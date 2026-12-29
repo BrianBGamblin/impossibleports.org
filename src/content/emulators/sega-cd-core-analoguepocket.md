@@ -4,7 +4,7 @@ description: "Sega CD and Mega Drive hardware combined in one Analogue Pocket co
 updated: 2026-11-05
 emulates: ["Sega CD", "Mega Drive / Genesis"]
 target: analoguepocket
-authors: ["neutralinsomniac", "ericlewis", "MegaCD_MiSTer contributors"]
+authors: [neutralinsomniac, ericlewis, megacd-mister-contributors]
 stage: released
 status: "0.3.8"
 basedOn: "openFPGA-Genesis by ericlewis and MegaCD_MiSTer, with Genesis Plus GX as the accuracy reference"

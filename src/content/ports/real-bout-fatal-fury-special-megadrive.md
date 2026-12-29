@@ -5,7 +5,7 @@ updated: 2024-07-23
 game: "Real Bout Fatal Fury Special"
 platform: "Neo Geo"
 target: "megadrive"
-authors: ["RheoGamer"]
+authors: [rheogamer]
 stage: released
 status: "Final release (project ended)"
 basedOn: "Homebrew conversion with converted arcade assets"

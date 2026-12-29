@@ -4,7 +4,11 @@ description: "A Saturn emulator for the Wii with its own SH-2 recompiler and GX 
 updated: 2026-10-09
 emulates: ["Saturn"]
 target: "wii"
-authors: ["fadedled (Evoca)", "Yabause team", "devmiyax (Yaba Sanshiro code)"]
+authors:
+  - fadedled
+  - yabause-team
+  - id: devmiyax
+    role: "Yaba Sanshiro code"
 stage: released
 status: "v0.4.1, experimental, active"
 technique: "dynarec (SH-2 to PowerPC), hardware-accelerated GX rendering"

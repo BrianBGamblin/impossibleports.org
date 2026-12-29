@@ -5,7 +5,7 @@ updated: 2023-07-03
 game: "The Legend of Zelda (Nintendo, 1986)"
 platform: "NES"
 target: "snes"
-authors: ["infidelity"]
+authors: [infidelity]
 stage: released
 status: "Released (with MSU-1 version)"
 basedOn: "Original NES game code, ported by hand"

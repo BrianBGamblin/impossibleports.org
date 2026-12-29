@@ -5,7 +5,7 @@ updated: 2026-11-19
 game: "California Speed (Atari Games/Midway, N64 1999)"
 platform: "Nintendo 64"
 target: "dreamcast"
-authors: ["rpf16rj"]
+authors: [rpf16rj]
 stage: released
 status: "Playable start to finish"
 basedOn: "N64Recomp static recompilation"

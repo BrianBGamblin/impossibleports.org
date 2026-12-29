@@ -5,7 +5,7 @@ updated: 2026-10-26
 game: "Super Smash Bros. Melee (GameCube, 2001)"
 platform: "GameCube"
 target: "xbox"
-authors: ["TechProGabe"]
+authors: [techprogabe]
 stage: released
 status: "v4.2"
 basedOn: "doldecomp/melee decompilation"

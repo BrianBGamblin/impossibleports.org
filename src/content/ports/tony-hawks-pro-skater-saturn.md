@@ -5,7 +5,7 @@ updated: 2026-12-05
 game: "Tony Hawk's Pro Skater"
 platform: "PlayStation"
 target: "saturn"
-authors: ["TrekkiesUnite118"]
+authors: [trekkiesunite118]
 stage: upcoming
 status: "Work in progress"
 basedOn: "TonyWasAProSkater (LANCommander) matching decompilation of PS1 THPS, on Yaul, with Claude Code"

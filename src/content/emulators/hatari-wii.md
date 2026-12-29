@@ -4,7 +4,7 @@ description: "A port of the Hatari Atari ST emulator to the Wii."
 updated: 2018-05-27
 emulates: ["Atari ST", "Atari STE", "Atari TT", "Atari Falcon"]
 target: "wii"
-authors: ["Wiimpathy", "Hatari team"]
+authors: [wiimpathy, hatari-team]
 stage: released
 status: "Version 0.0.5, no later release"
 basedOn: "Hatari 1.9.0"

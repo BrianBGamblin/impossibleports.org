@@ -5,7 +5,7 @@ updated: 2026-11-22
 game: "Quake II (1997)"
 platform: "PC"
 target: "ps2"
-authors: ["glampert"]
+authors: [glampert]
 stage: released
 status: "v3.23"
 basedOn: "id Software Quake II GPL source, PS2DEV SDK"

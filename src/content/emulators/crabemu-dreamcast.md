@@ -4,7 +4,7 @@ description: "Multi-system 8-bit emulator focused on Sega's early consoles."
 updated: 2013-02-27
 emulates: ["Master System", "Game Gear", "SG-1000", "ColecoVision", "NES", "CHIP-8"]
 target: "dreamcast"
-authors: ["Lawrence Sebald (BlueCrab)"]
+authors: [lawrence-sebald]
 stage: released
 status: "Released (0.2.0), no release since 2013"
 basedOn: "Original project"

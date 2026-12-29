@@ -4,7 +4,10 @@ description: "Extrems' long-running fork of the Wii64 Nintendo 64 emulator for W
 updated: 2026-04-10
 emulates: ["Nintendo 64"]
 target: "wii"
-authors: ["Extrems", "Team Wii64 (original Wii64/Cube64)"]
+authors:
+  - extrems
+  - id: team-wii64
+    role: "Original Wii64 and Cube64"
 stage: released
 status: "Released, build 20260410, maintained"
 technique: "Dynamic recompilation, with an optional interpreter"

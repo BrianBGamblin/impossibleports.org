@@ -4,7 +4,7 @@ description: "A port of the DOSBox MS-DOS PC emulator, rebuilt in 2026 with a Po
 updated: 2026-11-18
 emulates: ["DOS PC"]
 target: "wii"
-authors: ["dborth (Tantric)", "Carl Kenner", "DOSBox team"]
+authors: [daryl-borth, carl-kenner, dosbox-team]
 stage: released
 status: "Released, v2.1, maintained again"
 technique: "Dynamic recompilation (PowerPC dynarec by jmarsh, updated by retro100), with an interpreter core available"

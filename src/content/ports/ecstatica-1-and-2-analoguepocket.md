@@ -5,7 +5,7 @@ updated: 2026-12-12
 game: "Ecstatica 1 and 2"
 platform: "PC"
 target: analoguepocket
-authors: ["xesf"]
+authors: [xesf]
 stage: released
 status: "v0.9.7; v0.9.8 in testing"
 basedOn: "xesf's C99 reimplementation of the engine, running on openfpgaOS by ThinkElastic"

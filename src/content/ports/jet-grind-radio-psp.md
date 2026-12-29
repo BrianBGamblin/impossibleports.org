@@ -5,7 +5,7 @@ updated: 2026-12-08
 game: "Jet Grind Radio"
 platform: "Dreamcast"
 target: "psp"
-authors: ["beckerd"]
+authors: [beckerd]
 stage: released
 status: "v1.1.0"
 basedOn: "Own reverse engineering of the Dreamcast release"

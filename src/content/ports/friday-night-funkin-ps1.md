@@ -5,7 +5,7 @@ updated: 2021-08-10
 game: "Friday Night Funkin' (2020)"
 platform: "PC"
 target: "ps1"
-authors: ["CuckyDev"]
+authors: [cuckydev]
 stage: released
 status: "t0.12"
 basedOn: "Original C reimplementation using the game's assets"

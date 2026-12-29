@@ -5,7 +5,7 @@ updated: 2026-10-18
 game: "Super Mario Galaxy"
 platform: "Wii"
 target: "gba"
-authors: ["Tobias Friedly (Game of Tobi)"]
+authors: [brendan-tobias-friedly]
 stage: released
 status: "Released (source, build from own ISO)"
 basedOn: "SM64-GBA engine (zesterer) + Petari decompilation"

@@ -5,7 +5,7 @@ updated: 2026-08-29
 game: "Dragon Quest (Enix / Chunsoft, 1986)"
 platform: "NES"
 target: "mastersystem"
-authors: ["haroldo-ok"]
+authors: [haroldo-pinheiro]
 stage: released
 status: "v0.0.2 (playable WIP)"
 basedOn: "Data of the JavaDragonQuest1 fan remake"

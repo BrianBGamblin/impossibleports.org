@@ -4,7 +4,7 @@ description: "A Nintendo 64 core for MiSTer, on a board many thought too small f
 updated: 2026-07-26
 emulates: ["Nintendo 64", "Nintendo 64DD"]
 target: mister
-authors: ["Robert Peip (FPGAzumSpass)"]
+authors: [robert-peip]
 stage: released
 status: "Official MiSTer core"
 technique: "FPGA recreation of the N64 hardware. A separate turbo build is also published in the repository"

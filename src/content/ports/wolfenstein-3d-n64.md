@@ -5,7 +5,7 @@ updated: 2023-10-23
 game: "Wolfenstein 3D (id Software, 1992)"
 platform: "PC"
 target: "n64"
-authors: ["9_nova", "thekovic"]
+authors: ['9-nova', thekovic]
 stage: released
 status: "Playable, shareware ROMs included"
 basedOn: "Wolf4SDL (GPL source port of id's released code)"

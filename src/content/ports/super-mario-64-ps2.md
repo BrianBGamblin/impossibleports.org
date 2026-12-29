@@ -5,7 +5,7 @@ updated: 2020-09-15
 game: "Super Mario 64"
 platform: "Nintendo 64"
 target: "ps2"
-authors: ["fgsfds (fgsfdsfgs)"]
+authors: [fgsfds]
 stage: released
 status: "Playable (build from source)"
 basedOn: "sm64-port (n64decomp)"

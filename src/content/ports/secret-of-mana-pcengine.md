@@ -5,7 +5,7 @@ updated: 2025-12-22
 game: "Secret of Mana (Square, 1993)"
 platform: "Super Nintendo"
 target: "pcengine"
-authors: ["kaffeeware"]
+authors: [kaffeeware]
 stage: upcoming
 status: "Demo v0.3"
 basedOn: "New PC Engine code using the SNES game's graphics"

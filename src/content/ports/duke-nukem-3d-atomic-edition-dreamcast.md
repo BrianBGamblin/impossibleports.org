@@ -5,7 +5,7 @@ updated: 2026-09-26
 game: "Duke Nukem 3D"
 platform: "PC"
 target: "dreamcast"
-authors: ["Ivan Guber"]
+authors: [ivan-guber]
 stage: released
 status: "V1.2"
 ownFiles: true

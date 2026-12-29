@@ -5,7 +5,7 @@ updated: 2020-08-06
 game: "Sonic the Hedgehog (Sega, 1991)"
 platform: "Mega Drive / Genesis"
 target: "snes"
-authors: ["TiagoSC"]
+authors: [tiagosc]
 stage: released
 status: "Tech demo, Green Hill Zone Act 3"
 basedOn: "Sonic 1 Mega Drive code, via the Sonic Retro disassembly"

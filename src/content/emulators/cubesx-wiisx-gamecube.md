@@ -4,7 +4,7 @@ description: "PlayStation emulator for GameCube and Wii, now using the Lightrec 
 updated: 2026-06-09
 emulates: ["PlayStation"]
 target: "gamecube"
-authors: ["emu_kidid", "sepp256", "tehpola", "pcercuei"]
+authors: [emu-kidid, sepp256, tehpola, paul-cercueil]
 stage: released
 status: "Released, active (Beta 4.2.2)"
 technique: "Dynamic recompiler (Lightrec) with an interpreter option; Unai software GPU plugin"

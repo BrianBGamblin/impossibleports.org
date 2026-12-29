@@ -4,7 +4,7 @@ description: "BBC Micro Model B emulator for the GBA, first conceived to run onl
 updated: 2005-04-12
 emulates: ["BBC Micro"]
 target: "gba"
-authors: ["Quirky"]
+authors: [quirky]
 stage: released
 status: "v1.01a, no longer updated"
 basedOn: "Modified PocketNES 6502 core; BBC-specific emulation informed by BeebEm"

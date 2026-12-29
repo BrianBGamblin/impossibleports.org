@@ -5,7 +5,7 @@ updated: 2024-10-10
 game: "Paganitzu"
 platform: "PC"
 target: "nes"
-authors: ["Kiro"]
+authors: [kiro]
 stage: released
 status: "Beta 5 (paused)"
 basedOn: "Original 6502 rewrite"

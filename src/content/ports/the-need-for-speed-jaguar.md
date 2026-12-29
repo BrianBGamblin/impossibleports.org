@@ -5,7 +5,7 @@ updated: 2026-08-04
 game: "The Need for Speed"
 platform: "3DO"
 target: "jaguar"
-authors: ["Budfolk"]
+authors: [budfolk]
 stage: upcoming
 status: "Early alpha, no release"
 basedOn: "New Jaguar engine using data from the 3DO original"

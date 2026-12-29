@@ -4,7 +4,7 @@ description: "A PC Engine emulator for the DS that also runs some CD-ROM2 games.
 updated: 2026-12-10
 emulates: ["PC Engine / TurboGrafx-16", "PC Engine CD"]
 target: "nds"
-authors: ["Fredrik Ahlström (FluBBa)"]
+authors: [fredrik-ahlstrom]
 stage: released
 status: "Released, active, v0.9.2"
 technique: "Interpreter written in ARM assembly"

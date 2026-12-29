@@ -5,7 +5,7 @@ updated: 2026-12-26
 game: "Dungeons & Dragons: Shadow over Mystara (Capcom, 1996)"
 platform: "Arcade"
 target: "n64"
-authors: ["Sunshinin11"]
+authors: [sunshinin11]
 stage: released
 status: "v1.0.1"
 basedOn: "cps2recomp static recompilation, built with libdragon"

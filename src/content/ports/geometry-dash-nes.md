@@ -5,7 +5,7 @@ updated: 2025-11-17
 game: "Geometry Dash (RobTop Games, 2013)"
 platform: "PC"
 target: "nes"
-authors: ["TFDSoft"]
+authors: [tfdsoft]
 stage: released
 status: "v1.2.8"
 basedOn: "New 6502/MMC3 engine with levels and music rebuilt from Geometry Dash"

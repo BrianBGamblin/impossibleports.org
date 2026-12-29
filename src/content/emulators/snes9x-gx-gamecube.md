@@ -4,7 +4,7 @@ description: "Long-running Super Nintendo emulator for GameCube and Wii."
 updated: 2026-12-24
 emulates: ["Super Nintendo"]
 target: "gamecube"
-authors: ["Tantric (dborth)", "michniewski", "SoftDev", "crunchy2", "eke-eke"]
+authors: [daryl-borth, michniewski, softdev, crunchy2, eke-eke]
 stage: released
 status: "Released, active (5.1.0)"
 basedOn: "Snes9x"

@@ -5,7 +5,7 @@ updated: 2026-12-04
 game: "Dungeons & Dragons: Shadow over Mystara"
 platform: "Arcade"
 target: "megadrive"
-authors: ["Cristiano Camacho"]
+authors: [cristiano-camacho]
 stage: released
 status: "v0.01 early build"
 basedOn: "SGDK conversion, reverse-engineered from the CPS2 game"

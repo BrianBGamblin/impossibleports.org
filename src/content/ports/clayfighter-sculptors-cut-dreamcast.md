@@ -5,7 +5,7 @@ updated: 2026-11-16
 game: "ClayFighter: Sculptor's Cut"
 platform: "Nintendo 64"
 target: "dreamcast"
-authors: ["MoneyShift64"]
+authors: [moneyshift64]
 stage: released
 status: "v1.0"
 ownFiles: true

@@ -4,7 +4,7 @@ description: "A Nintendo 64 core built to fit the Analogue Pocket."
 updated: 2026-11-28
 emulates: ["Nintendo 64"]
 target: analoguepocket
-authors: ["tortugaveloz"]
+authors: [tortugaveloz]
 stage: released
 status: "v1.0.2"
 basedOn: "Started from agg23's openfpga-litex project"

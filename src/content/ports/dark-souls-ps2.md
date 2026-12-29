@@ -5,7 +5,7 @@ updated: 2026-12-29
 game: "Dark Souls Remastered (PC, 2018; Dark Souls originally 2011)"
 platform: "PC"
 target: "ps2"
-authors: ["nekomancer01"]
+authors: [nekomancer01]
 stage: upcoming
 status: "Early prototype"
 basedOn: "New C/VU1 engine plus asset exporters (no decompiled code)"

@@ -5,7 +5,7 @@ updated: 2026-10-12
 game: "Doom (id Software, 1993)"
 platform: "PC"
 target: "n64"
-authors: ["jnmartin84", "BigChat88"]
+authors: [jnmartin84, bigchat88]
 stage: released
 status: "v2.0 (64Doom) / v0.8.0 (BigChat88 update)"
 basedOn: "id Software's GPL Doom source, built with libdragon"

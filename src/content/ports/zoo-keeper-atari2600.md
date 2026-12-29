@@ -5,7 +5,7 @@ updated: 2021-07-30
 game: "Zoo Keeper"
 platform: "Arcade"
 target: "atari2600"
-authors: ["John Champeau", "Nathan Strum", "Robert Vieira", "Thomas Jentzsch"]
+authors: [john-champeau, nathan-strum, robert-vieira, thomas-jentzsch]
 stage: released
 status: "Released (cartridge and ROM)"
 basedOn: "New code"

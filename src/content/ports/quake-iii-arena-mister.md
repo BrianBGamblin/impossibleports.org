@@ -5,7 +5,13 @@ updated: 2026-12-07
 game: "Quake III Arena"
 platform: "PC"
 target: mister
-authors: ["catallo / Pinedra Collection (MiSTer port)", "ioquake3 team (engine)"]
+authors:
+  - id: catallo
+    role: "MiSTer port"
+  - id: pinedra-collection
+    role: "MiSTer port"
+  - id: ioquake3-team
+    role: "Engine"
 stage: released
 status: "Released"
 basedOn: "ioquake3 (GPL 2)"

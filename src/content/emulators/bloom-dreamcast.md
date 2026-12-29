@@ -4,7 +4,10 @@ description: "An experimental PlayStation emulator for the Dreamcast that can re
 updated: 2025-04-04
 emulates: ["PlayStation"]
 target: "dreamcast"
-authors: ["Paul Cercueil", "Bruceleeto (contributor)"]
+authors:
+  - paul-cercueil
+  - id: bruceleeto
+    role: "Contributor"
 stage: upcoming
 status: "Experimental, active, source only"
 technique: "Dynamic recompiler (Lightrec with GNU Lightning), PowerVR renderer with optional software renderer"

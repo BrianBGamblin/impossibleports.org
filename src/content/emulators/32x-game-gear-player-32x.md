@@ -4,7 +4,7 @@ description: "A Game Gear emulator for the 32X, published by its author as a fai
 updated: 2026-09-24
 emulates: ["Game Gear"]
 target: "32x"
-authors: ["anarchysoftworks"]
+authors: [anarchy-softworks]
 stage: released
 status: "Abandoned, source only"
 technique: "Interpreter in SH-2 assembly, split across both SH-2s"

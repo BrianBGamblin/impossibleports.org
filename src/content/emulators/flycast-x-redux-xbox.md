@@ -4,7 +4,14 @@ description: "A Dreamcast emulator for the original 2001 Xbox, in public testing
 updated: 2026-12-28
 emulates: ["Dreamcast"]
 target: "xbox"
-authors: ["Team Resurgent", "HoRnEyDvL (July 2026 proof of concept)", "flyinghead and contributors (Flycast)"]
+authors:
+  - team-resurgent
+  - id: horneydvl
+    role: "July 2026 proof of concept"
+  - id: flyinghead
+    role: "Original Flycast"
+  - id: flycast-contributors
+    role: "Original Flycast"
 stage: released
 status: "Public test builds; work in progress"
 technique: "dynamic recompilation"

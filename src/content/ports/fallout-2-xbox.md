@@ -5,7 +5,7 @@ updated: 2026-05-31
 game: "Fallout 2"
 platform: "PC"
 target: "xbox"
-authors: ["MrMilenko"]
+authors: [mrmilenko]
 stage: upcoming
 status: "Work in progress, no audio"
 basedOn: "fallout2-ce (Fallout 2 Community Edition)"

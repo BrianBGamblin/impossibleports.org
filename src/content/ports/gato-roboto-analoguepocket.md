@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Gato Roboto"
 platform: "PC"
 target: analoguepocket
-authors: ["EmDav"]
+authors: [emdav]
 stage: released
 status: "v0.4.14, experimental"
 basedOn: "Original runtime on openfpgaOS"

@@ -4,7 +4,7 @@ description: "A Sega Saturn core that nearly fills the MiSTer's FPGA."
 updated: 2025-10-03
 emulates: ["Saturn", "Arcade"]
 target: mister
-authors: ["Sergiy Dvodnenko (srg320)"]
+authors: [sergiy-dvodnenko]
 stage: released
 status: "Official MiSTer core"
 technique: "FPGA recreation, with separate single and dual SDRAM builds"

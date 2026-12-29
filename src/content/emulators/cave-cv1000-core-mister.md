@@ -4,7 +4,7 @@ description: "Cave's SH-3 arcade shooter board, with processor, graphics and sou
 updated: 2026-12-19
 emulates: ["Arcade"]
 target: mister
-authors: ["Raki (ika-musume)"]
+authors: [raki]
 stage: released
 status: "Four games officially released"
 technique: "All-FPGA recreation. The README says the blitter logic was rebuilt from the original board's FPGA bitstream so that drawing timing matches"

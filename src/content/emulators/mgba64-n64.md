@@ -4,7 +4,7 @@ description: "A work-in-progress Game Boy Advance emulator for the Nintendo 64."
 updated: 2026-10-01
 emulates: ["Game Boy Advance"]
 target: "n64"
-authors: ["Greg Holman"]
+authors: [greg-holman]
 stage: released
 status: "Source only, work in progress"
 technique: "dynamic recompilation (ARM/Thumb to MIPS) with interpreter fallback"

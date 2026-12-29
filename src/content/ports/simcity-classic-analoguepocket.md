@@ -5,7 +5,7 @@ updated: 2026-11-07
 game: "SimCity Classic"
 platform: "PC"
 target: analoguepocket
-authors: ["RetroDriven"]
+authors: [retrodriven]
 stage: released
 status: "v1.0.0"
 basedOn: "A reverse-engineered reconstruction of the DOS version, running on openfpgaOS by ThinkElastic"

@@ -4,7 +4,7 @@ description: "A PlayStation runtime for the N64, shown running Tekken 3 on a rea
 updated: 2026-11-04
 emulates: ["PlayStation"]
 target: "n64"
-authors: ["celgadis84 (celgasoft)"]
+authors: [celgadis84]
 stage: upcoming
 status: "Work in progress, no public build"
 technique: "Dynamic recompilation, high-level kernel emulation, RSP microcode for graphics"

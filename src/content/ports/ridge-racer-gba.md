@@ -5,7 +5,7 @@ updated: 2025-12-28
 game: "Ridge Racer"
 platform: "Arcade"
 target: "gba"
-authors: ["Gustavo Valiente (GValiente)"]
+authors: [gustavo-valiente]
 stage: upcoming
 status: "In development"
 basedOn: "Butano engine (from-scratch recreation)"

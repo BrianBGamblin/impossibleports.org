@@ -4,7 +4,10 @@ description: "A Saturn port of the Final Burn Alpha arcade emulator."
 updated: 2019-11-10
 emulates: ["Arcade", "Master System", "Game Gear", "SG-1000"]
 target: "saturn"
-authors: ["vbt (Saturn port)", "FB Alpha team"]
+authors:
+  - id: vbt
+    role: "Saturn port"
+  - fb-alpha-team
 stage: released
 status: "Beta 4 (2019)"
 basedOn: "Final Burn Alpha"

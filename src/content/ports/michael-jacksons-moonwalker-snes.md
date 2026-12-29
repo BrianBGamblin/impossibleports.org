@@ -5,7 +5,7 @@ updated: 2026-10-13
 game: "Michael Jackson's Moonwalker (Sega, 1990)"
 platform: "Arcade"
 target: "snes"
-authors: ["Retro Lab Conversion"]
+authors: [retro-lab-conversion]
 stage: upcoming
 status: "Prototype (intro and two levels)"
 basedOn: "Arcade graphics converted to SNES"

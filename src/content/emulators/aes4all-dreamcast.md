@@ -4,7 +4,7 @@ description: "NEO4ALL fork for cartridge Neo Geo games that pages large ROMs in 
 updated: 2011-10-23
 emulates: ["Neo Geo"]
 target: "dreamcast"
-authors: ["Chui", "Fox68k"]
+authors: [chui, fox68k]
 stage: released
 status: "Beta 4, final release"
 technique: "FAME 68000 and FAZE Z80 cores; SH4 MMU used to page cartridge ROMs from disc or SD card, with sound RAM as a second cache"

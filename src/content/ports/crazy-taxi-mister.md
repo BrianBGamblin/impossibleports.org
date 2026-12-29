@@ -5,7 +5,11 @@ updated: 2026-12-22
 game: "Crazy Taxi"
 platform: "Arcade"
 target: mister
-authors: ["catallo (MiSTer ports, SPEC VR2 core)", "consolesplayingconsoles (Dreamcast decompilation and native port)"]
+authors:
+  - id: catallo
+    role: "MiSTer ports and SPEC VR2 core"
+  - id: consolesplayingconsoles
+    role: "Dreamcast decompilation and native port"
 stage: released
 status: "Released"
 basedOn: "Dreamcast version: consolesplayingconsoles/crazy-taxi-decomp. Arcade version: catallo's own port of the arcade program"

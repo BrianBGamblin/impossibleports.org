@@ -4,7 +4,10 @@ description: "A NES emulator for the SNES that recompiles 6502 code as the game 
 updated: 2023-07-28
 emulates: ["NES"]
 target: "snes"
-authors: ["Myself086", "Memblers (SPC700 sound code)"]
+authors:
+  - myself086
+  - id: memblers
+    role: "SPC700 sound code"
 stage: released
 status: "Released, v1.8.1"
 technique: "JIT and ahead-of-time recompilation"

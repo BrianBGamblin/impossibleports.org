@@ -4,7 +4,7 @@ description: "A Nintendo DS core for the Analogue Pocket."
 updated: 2026-12-24
 emulates: ["Nintendo DS"]
 target: analoguepocket
-authors: ["GuardianSoul"]
+authors: [guardiansoul]
 stage: released
 status: "v0.6.0 added save states, sleep and cheats"
 technique: "An FPGA design timed against a real DS, with several layouts to show two screens on the Pocket's single display"

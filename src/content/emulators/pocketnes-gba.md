@@ -4,7 +4,7 @@ description: "NES emulator for the Game Boy Advance and the basis for several la
 updated: 2020-01-04
 emulates: ["NES"]
 target: "gba"
-authors: ["Loopy", "Fredrik Ahlström (FluBBa)", "Dan Weiss (Dwedit)"]
+authors: [loopy, fredrik-ahlstrom, dan-weiss]
 stage: released
 status: "stable; a separate fork is active"
 technique: "ARM assembly interpreter with speed hacks; graphics mapped onto GBA tile hardware"

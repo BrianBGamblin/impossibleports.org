@@ -5,7 +5,7 @@ updated: 2026-12-18
 game: "Dragon's Lair (Cinematronics, 1983)"
 platform: "Arcade"
 target: "snes"
-authors: ["astrobleem (Chad Doebelin)"]
+authors: [astrobleem]
 stage: released
 status: "v0.3"
 basedOn: "Super Road Blaster engine by snesdev0815"

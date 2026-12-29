@@ -5,7 +5,7 @@ updated: 2025-02-12
 game: "Golden Axe (Sega, 1989)"
 platform: "Arcade"
 target: "neogeo"
-authors: ["h0ffman"]
+authors: [h0ffman]
 stage: released
 status: "Complete"
 basedOn: "Disassembly of the System 16 arcade program, reassembled and adapted to Neo Geo hardware (both use a 68000)"

@@ -5,7 +5,7 @@ updated: 2024-11-30
 game: "Super Mario 64"
 platform: "Nintendo 64"
 target: "gba"
-authors: ["Joshua Barretto (zesterer)"]
+authors: [joshua-barretto]
 stage: upcoming
 status: "Tech demo (no public ROM)"
 basedOn: "Original Rust engine (clean-room)"

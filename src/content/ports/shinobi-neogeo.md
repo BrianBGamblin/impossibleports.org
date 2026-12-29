@@ -5,7 +5,7 @@ updated: 2025-01-03
 game: "Shinobi (Sega, 1987)"
 platform: "Arcade"
 target: "neogeo"
-authors: ["h0ffman"]
+authors: [h0ffman]
 stage: released
 status: "Complete"
 basedOn: "Disassembly of the System 16 arcade program, adapted to Neo Geo hardware (both use a 68000)"

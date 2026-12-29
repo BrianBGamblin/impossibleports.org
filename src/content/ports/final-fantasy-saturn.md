@@ -5,7 +5,7 @@ updated: 2026-10-27
 game: "Final Fantasy (Square, 1987, NES)"
 platform: "NES"
 target: saturn
-authors: ["TrekkiesUnite118"]
+authors: [trekkiesunite118]
 stage: "released"
 status: "Released (v1.2.1)"
 basedOn: "Entroper's FF1 disassembly, converted to C on SBL (Sega Basic Library), partly with Claude"

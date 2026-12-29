@@ -5,7 +5,7 @@ updated: 2023-03-02
 game: "Tomb Raider"
 platform: "PlayStation"
 target: "gba"
-authors: ["Timur \"XProger\" Gagiev"]
+authors: [xproger]
 stage: released
 status: "Alpha (3 levels)"
 basedOn: "OpenLara (open-source reimplementation)"

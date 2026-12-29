@@ -4,7 +4,11 @@ description: "Dreamcast port of the Yabause Saturn emulator, far below full spee
 updated: 2011-11-28
 emulates: ["Saturn"]
 target: "dreamcast"
-authors: ["Lawrence Sebald (BlueCrab)", "Yabause Team", "NaiSan89 (2026 update)"]
+authors:
+  - lawrence-sebald
+  - yabause-team
+  - id: naisan
+    role: "2026 update"
 stage: released
 status: "0.9.11 is the last documented release; 2026 fork is untagged"
 technique: "SH-2 to SH-4 dynarec"

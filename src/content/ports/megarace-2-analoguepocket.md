@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "MegaRace 2"
 platform: "PC"
 target: analoguepocket
-authors: ["laserrapt0r"]
+authors: [laserrapt0r]
 stage: released
 status: "v1.0.0"
 basedOn: "The unmodified DOS executable, running on openfpgaOS by ThinkElastic"

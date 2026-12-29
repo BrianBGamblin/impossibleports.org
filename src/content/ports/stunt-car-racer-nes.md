@@ -5,7 +5,7 @@ updated: 2026-10-31
 game: "Stunt Car Racer (Geoff Crammond / MicroStyle, 1989)"
 platform: "Commodore 64"
 target: "nes"
-authors: ["cobbpg"]
+authors: [cobbpg]
 stage: released
 status: "v1.1"
 basedOn: "Original C64 game code, rebanked for MMC3; art adapted from the Amiga version"

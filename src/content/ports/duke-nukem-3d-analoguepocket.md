@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Duke Nukem 3D"
 platform: "PC"
 target: analoguepocket
-authors: ["ThinkElastic"]
+authors: [thinkelastic]
 stage: released
 status: "v1.1.1"
 basedOn: "Duke Nukem 3D and Build engine source"

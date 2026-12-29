@@ -5,7 +5,7 @@ updated: 2026-07-18
 game: "Doom"
 platform: "PC"
 target: "neogeo"
-authors: ["FrenkelS"]
+authors: [frenkels]
 stage: released
 status: "v20260718"
 basedOn: "Doom8088 (from the GPL id Software Doom source)"

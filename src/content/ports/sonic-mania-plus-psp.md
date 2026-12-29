@@ -5,7 +5,7 @@ updated: 2026-12-26
 game: "Sonic Mania Plus"
 platform: "PC"
 target: "psp"
-authors: ["ghurone"]
+authors: [ghurone]
 stage: released
 status: "v1.0.11"
 basedOn: "RSDKModding's Sonic Mania and RSDKv5 decompilations"

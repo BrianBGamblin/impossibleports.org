@@ -5,7 +5,7 @@ updated: 2026-09-29
 game: "Super MIRLO 64"
 platform: "Nintendo 64"
 target: analoguepocket
-authors: ["tortugaveloz"]
+authors: [tortugaveloz]
 stage: released
 status: "Source only"
 basedOn: "n64decomp/sm64 and the MIRLO core"

@@ -5,7 +5,13 @@ updated: 2026-10-28
 game: "Half-Life"
 platform: "PC"
 target: mister
-authors: ["ItsDanik (MiSTer port)", "FWGS team and Uncle Mike (Xash3D engine)"]
+authors:
+  - id: itsdanik
+    role: "MiSTer port"
+  - id: fwgs
+    role: "Xash3D engine"
+  - id: uncle-mike
+    role: "Xash3D engine"
 stage: released
 status: "Beta"
 basedOn: "Xash3D FWGS and hlsdk-portable"

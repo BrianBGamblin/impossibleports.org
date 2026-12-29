@@ -5,7 +5,7 @@ updated: 2023-05-01
 game: "Sonic Mania"
 platform: "PC"
 target: "wii"
-authors: ["Mefiresu"]
+authors: [mefiresu]
 stage: released
 status: "v0.5.0"
 basedOn: "RSDKv5 / Sonic Mania decompilation (Rubberduckycooly, RSDKModding)"

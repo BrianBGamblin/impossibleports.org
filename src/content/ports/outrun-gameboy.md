@@ -5,7 +5,10 @@ updated: 2025-09-01
 game: "Out Run (Sega, 1986)"
 platform: "Arcade"
 target: "gameboy"
-authors: ["Shane McCafferty (Rocketship Park)", "Sloopygoop (Game Boy music)"]
+authors:
+  - shane-mccafferty
+  - id: sloopygoop
+    role: "Game Boy music"
 stage: released
 status: "Released (free)"
 basedOn: "From-scratch rewrite (no original code)"

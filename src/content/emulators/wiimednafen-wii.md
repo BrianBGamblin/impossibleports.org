@@ -4,7 +4,7 @@ description: "A partial Wii port of the Mednafen multi-system emulator, covering
 updated: 2012-03-16
 emulates: ["Virtual Boy", "WonderSwan", "Atari Lynx", "PC Engine / TurboGrafx-16", "PC Engine CD", "SuperGrafx", "PC-FX", "Neo Geo Pocket", "Game Boy", "Game Boy Advance", "Mega Drive / Genesis", "NES", "Master System", "Game Gear"]
 target: "wii"
-authors: ["raz0red", "Mednafen team"]
+authors: [raz0red, mednafen-team]
 stage: released
 status: "Last release 0.2-pre (2012)"
 basedOn: "Mednafen (0.9.19 changes merged)"

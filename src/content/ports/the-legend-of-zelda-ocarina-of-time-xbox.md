@@ -5,7 +5,7 @@ updated: 2026-11-12
 game: "The Legend of Zelda: Ocarina of Time"
 platform: "Nintendo 64"
 target: "xbox"
-authors: ["Team Resurgent"]
+authors: [team-resurgent]
 stage: released
 status: "Source release (build with own ROM)"
 basedOn: "Ship of Harkinian (zeldaret OoT decompilation)"

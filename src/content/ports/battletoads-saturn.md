@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "Battletoads (Rare / Electronic Arts, 1994, arcade)"
 platform: "Arcade"
 target: saturn
-authors: ["wesker-the-ai"]
+authors: [wesker-the-ai]
 stage: "released"
 status: "Released (v1.0.3)"
 basedOn: "A new Saturn program in C, made with Claude, with the arcade's behaviour measured and its assets taken from the user's ROMs"

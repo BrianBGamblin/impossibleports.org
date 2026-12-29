@@ -5,7 +5,7 @@ updated: 2026-12-26
 game: "Tekken Tag Tournament (Namco, 1999)"
 platform: "Arcade"
 target: "ps1"
-authors: ["omarma (Omarou)"]
+authors: [omarma]
 stage: released
 status: "v1.0.0"
 basedOn: "Reconstruction of the System 12 arcade program"

@@ -5,7 +5,10 @@ updated: 2026-12-10
 game: "Sonic R (Traveller's Tales / Sonic Team, 1997)"
 platform: "PC"
 target: "ps1"
-authors: ["Daniel G. Pinheiro (danielgpinheiro)", "jnmartin84 (PC reconstruction)"]
+authors:
+  - daniel-g-pinheiro
+  - id: jnmartin84
+    role: "PC reconstruction"
 stage: released
 status: "Complete"
 basedOn: "jnmartin84's C reimplementation of the 1998 PC Sonic R"

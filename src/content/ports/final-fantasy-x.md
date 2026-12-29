@@ -4,7 +4,7 @@ description: "A PlayStation 2 epic, captured running on a Dreamcast."
 updated: 2026-11-14
 game: "Final Fantasy X"
 platform: "PlayStation 2"
-authors: ["SpecialK"]
+authors: [specialk]
 stage: "upcoming"
 status: "Early alpha"
 youtube:

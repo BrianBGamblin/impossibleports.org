@@ -5,7 +5,7 @@ updated: 2026-12-26
 game: "Sonic Mania (Headcannon / PagodaWest Games / Sega, 2017)"
 platform: "PC"
 target: "ps1"
-authors: ["Daniel G. Pinheiro (danielgpinheiro)"]
+authors: [daniel-g-pinheiro]
 stage: released
 status: "Playable, in development"
 basedOn: "Sonic Mania / RSDKv5 decompilation (RSDKModding)"

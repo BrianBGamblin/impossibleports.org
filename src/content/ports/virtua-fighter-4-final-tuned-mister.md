@@ -5,7 +5,11 @@ updated: 2026-12-28
 game: "Virtua Fighter 4: Final Tuned"
 platform: "Arcade"
 target: mister
-authors: ["Tourniquet (MiSTer port)", "djanice1980 (decompilation)"]
+authors:
+  - id: tourniquet
+    role: "MiSTer port"
+  - id: djanice1980
+    role: "Decompilation"
 stage: released
 status: "Released, version 0.11.1"
 basedOn: "djanice1980/VF4-Final-Tuned-Rev-B-Decomp-Source"

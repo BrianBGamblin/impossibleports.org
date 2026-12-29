@@ -4,7 +4,7 @@ description: "ColecoVision emulator for the GBA."
 updated: 2009-04-08
 emulates: ["ColecoVision"]
 target: "gba"
-authors: ["Fredrik Ahlström (FluBBa)"]
+authors: [fredrik-ahlstrom]
 stage: released
 status: "v0.8, no longer updated"
 basedOn: "SMSAdvance"

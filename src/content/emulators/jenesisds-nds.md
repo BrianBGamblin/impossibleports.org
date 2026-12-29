@@ -4,7 +4,7 @@ description: "A 2007-2008 Mega Drive emulator for the DS with working sound."
 updated: 2008-07-13
 emulates: ["Mega Drive / Genesis"]
 target: "nds"
-authors: ["Lordus (Stephan Dittrich)"]
+authors: [lordus]
 stage: released
 status: "Finished, last version 0.7.4"
 technique: "Interpreter with an assembly CPU core; optional DS hardware renderer"

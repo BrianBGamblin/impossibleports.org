@@ -5,7 +5,7 @@ updated: 2016-02-01
 game: "Operation Wolf (Taito, 1987)"
 platform: "Arcade"
 target: "colecovision"
-authors: ["Armando Pérez Abad", "Team Lemonize", "Team Pixelboy"]
+authors: [armando-perez-abad, team-lemonize, team-pixelboy]
 stage: released
 status: "Released on cartridge (2016)"
 basedOn: "Author's own MSX homebrew conversion (MSXdev)"

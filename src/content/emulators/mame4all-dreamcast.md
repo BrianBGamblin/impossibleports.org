@@ -4,7 +4,7 @@ description: "Dreamcast adaptation of the GP2X version of MAME, listing around 1
 updated: 2011-04-07
 emulates: ["Arcade"]
 target: "dreamcast"
-authors: ["Chui", "Fox68k", "MAME team"]
+authors: [chui, fox68k, mame-team]
 stage: released
 status: "Beta 2, final release"
 technique: "FAME 68000 and FAZE Z80 cores, hardware-scaled blitter"

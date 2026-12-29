@@ -5,7 +5,7 @@ updated: 2026-09-29
 game: "Mario Kart 64"
 platform: "Nintendo 64"
 target: "psp"
-authors: ["beckerd"]
+authors: [beckerd]
 stage: released
 status: "v1.7"
 basedOn: "n64decomp/mk64"

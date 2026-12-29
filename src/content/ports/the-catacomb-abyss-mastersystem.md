@@ -5,7 +5,7 @@ updated: 2026-10-21
 game: "The Catacomb Abyss (Softdisk / Gamer's Edge, 1992)"
 platform: "PC"
 target: "mastersystem"
-authors: ["haroldo-ok"]
+authors: [haroldo-pinheiro]
 stage: released
 status: "v0.0.1 (WIP, all 19 levels)"
 basedOn: "GPL source release + shareware v1.13 data (via the author's Mega Drive port)"

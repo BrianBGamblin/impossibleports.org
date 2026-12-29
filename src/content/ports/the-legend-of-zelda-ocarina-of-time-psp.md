@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "The Legend of Zelda: Ocarina of Time"
 platform: "Nintendo 64"
 target: "psp"
-authors: ["z2442"]
+authors: [z2442]
 stage: released
 status: "v1.0 (rolling builds since)"
 basedOn: "zeldaret/oot decompilation"

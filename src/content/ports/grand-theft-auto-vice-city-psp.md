@@ -5,7 +5,7 @@ updated: 2026-12-23
 game: "Grand Theft Auto: Vice City"
 platform: "PC"
 target: "psp"
-authors: ["hobbo91"]
+authors: [hobbo91]
 stage: released
 status: "v1.2.0"
 basedOn: "reVC (re3 team), librw"

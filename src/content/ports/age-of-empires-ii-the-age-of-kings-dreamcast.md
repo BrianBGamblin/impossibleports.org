@@ -5,7 +5,7 @@ updated: 2026-12-06
 game: "Age of Empires II: The Age of Kings"
 platform: "PlayStation 2"
 target: "dreamcast"
-authors: ["Javier Bule (javierbule)"]
+authors: [javier-bule]
 stage: released
 status: "Beta 0.1.1"
 basedOn: "Static recompilation of the PS2 version, using samuelcaldas/age-of-empires-2-decomp"

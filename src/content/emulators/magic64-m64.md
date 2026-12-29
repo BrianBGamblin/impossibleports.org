@@ -4,7 +4,7 @@ description: "Unofficial M64 firmware that adds PlayStation and other systems to
 updated: 2026-10-09
 emulates: ["PlayStation", "Nintendo 64", "Game Boy Advance", "Super Nintendo", "NES", "Game Boy", "Game Boy Color"]
 target: m64
-authors: ["Nate (CursedToast)", "MiSTer core authors"]
+authors: [nate, mister-core-authors]
 stage: upcoming
 status: "In development, no public build found"
 basedOn: "MiSTer cores"

@@ -4,7 +4,7 @@ description: "A Sega Mega Drive emulator for PSP that also covers Sega CD, 32X a
 updated: 2025-05-31
 emulates: ["Mega Drive / Genesis", "Sega CD", "32X", "Master System"]
 target: "psp"
-authors: ["fdave", "notaz", "robson.santana", "irixxxx (kub)"]
+authors: [fdave, notaz, robson-santana, irixxxx]
 stage: released
 status: "Released, maintained (v2.05)"
 technique: "Assembly-optimised cores, with dynamic recompilation for the SVP chip"

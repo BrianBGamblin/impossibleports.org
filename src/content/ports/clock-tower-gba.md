@@ -5,7 +5,7 @@ updated: 2025-09-12
 game: "Clock Tower"
 platform: "Super Nintendo"
 target: "gba"
-authors: ["BobSchneeder45", "Blamerobots", "Team C.U.T.S."]
+authors: [bobschneeder45, blamerobots, team-c-u-t-s]
 stage: released
 status: "Final (12 Sep 2025)"
 basedOn: "Rewrite using the original game's data"

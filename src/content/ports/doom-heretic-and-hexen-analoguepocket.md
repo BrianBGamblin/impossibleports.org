@@ -5,7 +5,10 @@ updated: 2026-12-28
 game: "Doom, Heretic and Hexen"
 platform: "PC"
 target: analoguepocket
-authors: ["ThinkElastic", "TheDiscordian (Heretic, Hexen)"]
+authors:
+  - thinkelastic
+  - id: thediscordian
+    role: "Heretic and Hexen cores"
 stage: released
 status: "Doom v1.3.1, Heretic v1.1.1, Hexen v1.1.1"
 basedOn: "Chocolate Doom"

@@ -5,7 +5,7 @@ updated: 2026-12-20
 game: "Snatcher (Konami, 1994, Sega CD)"
 platform: "Sega CD"
 target: saturn
-authors: ["t3chnaztea"]
+authors: [t3chnaztea]
 stage: "upcoming"
 status: "All three acts finish in Beetle Saturn; real hardware not yet tested"
 basedOn: "A new native Saturn player written in C, mostly with AI models, that reads the US Sega CD disc's script, art, voices and music"

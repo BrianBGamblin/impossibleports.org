@@ -4,7 +4,7 @@ description: "A PlayStation emulator that runs on the PlayStation 2 from USB, me
 updated: 2026-12-28
 emulates: ["PlayStation"]
 target: "ps2"
-authors: ["Gageformer"]
+authors: [gageformer]
 stage: released
 status: "Released, in active development (v0.81)"
 technique: "Dynamic recompiler (PS1 MIPS to PS2 MIPS), with memory mapped through the PS2 MMU"

@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "X-Men 2: Clone Wars (Headgames / Sega, 1995)"
 platform: "Mega Drive / Genesis"
 target: "n64"
-authors: ["Sunshinin11"]
+authors: [sunshinin11]
 stage: released
 status: "v1.0.0"
 basedOn: "crabsmack/xmen2-pc static recompilation (segagenesisrecomp), built with libdragon"

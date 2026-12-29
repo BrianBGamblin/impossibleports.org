@@ -5,7 +5,7 @@ updated: 2026-12-17
 game: "Devil May Cry 3: Dante's Awakening Special Edition"
 platform: "PlayStation 2"
 target: "psp"
-authors: ["tonykastaneda"]
+authors: [tonykastaneda]
 stage: released
 status: "Alpha v0.0.3"
 basedOn: "Static R5900 analysis and conversion of the PS2 executable"

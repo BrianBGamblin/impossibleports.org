@@ -5,7 +5,7 @@ updated: 2026-10-28
 game: "Sonic Adventure"
 platform: "Dreamcast"
 target: "psp"
-authors: ["countallegrex"]
+authors: [countallegrex]
 stage: released
 status: "Paused; Sonic's story playable"
 basedOn: "Static recompilation of the retail SH-4 binary (Dream-Recomp for function discovery)"

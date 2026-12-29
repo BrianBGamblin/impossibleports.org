@@ -5,7 +5,7 @@ updated: 2026-10-02
 game: "Castlevania"
 platform: "NES"
 target: "mastersystem"
-authors: ["xfixium", "Louis the Sega Nerd", "Mondo"]
+authors: [xfixium, louis-the-sega-nerd, mondo]
 stage: upcoming
 status: "Demo 0.1 (2026-02-14) with all six stages but placeholder enemies and no bosses; in development"
 basedOn: "New Master System code with redrawn graphics and rearranged PSG music"

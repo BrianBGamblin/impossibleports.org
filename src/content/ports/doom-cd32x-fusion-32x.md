@@ -5,7 +5,7 @@ updated: 2026-03-31
 game: "Doom / Doom II (id Software, 1993-1994)"
 platform: "PC"
 target: "32x"
-authors: ["Victor Luchitz (Vic)", "Chilly Willy"]
+authors: [victor-luchitz, chilly-willy]
 stage: released
 status: "v3.0"
 basedOn: "D32XR (Doom 32X Resurrection) engine, derived from the Jaguar Doom source release via Calico Doom"

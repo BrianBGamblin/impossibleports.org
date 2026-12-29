@@ -4,7 +4,7 @@ description: "Longer draw distance, better car models and analogue controls."
 updated: 2026-12-04
 game: "Virtua Racing Deluxe"
 platform: "32X"
-authors: ["carnagegod"]
+authors: [carnagegod]
 stage: "upcoming"
 status: "First beta shown, not released yet"
 website: "https://www.youtube.com/@carnagegod"

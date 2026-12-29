@@ -4,7 +4,7 @@ description: "Mini vMac port that runs a Macintosh Plus on the PlayStation 2."
 updated: 2026-11-16
 emulates: ["Macintosh"]
 target: "ps2"
-authors: ["smiluredev", "Mini vMac authors"]
+authors: [smiluredev, mini-vmac-authors]
 stage: released
 status: "Experimental, v1 released"
 basedOn: "Mini vMac"

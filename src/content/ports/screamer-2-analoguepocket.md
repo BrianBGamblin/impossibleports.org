@@ -5,7 +5,7 @@ updated: 2026-11-14
 game: "Screamer 2"
 platform: "PC"
 target: analoguepocket
-authors: ["Chainy (Dennis Bohn)"]
+authors: [chainy]
 stage: released
 status: "v1.1.1"
 basedOn: "OpenScreamer, as the reference for game logic and file formats"

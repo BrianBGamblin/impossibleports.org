@@ -5,7 +5,7 @@ updated: 2026-12-15
 game: "Medal of Honor (DreamWorks Interactive/EA, 1999)"
 platform: "PlayStation"
 target: "saturn"
-authors: ["Marcelo Chabowski (dexter-arks)"]
+authors: [marcelo-chabowski]
 stage: upcoming
 status: "Early development; test builds shared by the author"
 ownFiles: false

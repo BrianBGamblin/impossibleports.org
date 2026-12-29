@@ -5,7 +5,7 @@ updated: 2026-10-22
 game: "Castle Crashers (Xbox 360 XBLA, 2008)"
 platform: "Xbox 360"
 target: "xbox"
-authors: ["GTTeancum"]
+authors: [gtteancum]
 stage: released
 status: "v0.9.0"
 basedOn: "Static recompilation of the Xbox 360 executable (ReXGlue), nxdk"

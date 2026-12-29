@@ -5,7 +5,7 @@ updated: 2026-10-21
 game: "Sonic CD (Sega, 1993; 2011 remaster by Christian Whitehead)"
 platform: "PC"
 target: "ps1"
-authors: ["Daniel G. Pinheiro (danielgpinheiro)"]
+authors: [daniel-g-pinheiro]
 stage: released
 status: "Complete"
 basedOn: "RSDKv3 / Sonic CD 2011 decompilation (RSDKModding)"

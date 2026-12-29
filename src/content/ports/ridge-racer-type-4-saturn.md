@@ -5,7 +5,7 @@ updated: 2026-12-12
 game: "R4: Ridge Racer Type 4"
 platform: "PlayStation"
 target: "saturn"
-authors: ["jnmartin84"]
+authors: [jnmartin84]
 stage: upcoming
 status: "Work in progress"
 youtube:

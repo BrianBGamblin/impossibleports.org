@@ -34,13 +34,94 @@ export const getConsoles = async () =>
 export const getConsoleNames = async (): Promise<Record<string, string>> =>
   Object.fromEntries((await getConsoles()).map(({ id, data }) => [id, data.name]));
 
-/** In the order of the consoles they cover. */
+/** The homes of the consoles, in the order of the consoles. */
 export const getCommunities = async () => {
   const order = (await getConsoles()).map(({ id }) => id);
-  const communities = await getCollection('communities');
+  const communities = (await getCollection('communities')).filter(({ data }) => data.consoles.length);
   const covered = communities.flatMap(({ data }) => data.consoles);
   const twice = covered.find((key, i) => covered.indexOf(key) !== i);
   if (twice) throw new Error(`More than one community in src/content/communities has ${twice}.`);
   const first = (consoles: string[]) => Math.min(...consoles.map((key) => order.indexOf(key)));
   return communities.sort((a, b) => first(a.data.consoles) - first(b.data.consoles));
 };
+
+export type Author = CollectionEntry<'authors'>;
+
+/** An author, and all that follows from what the files say about them. */
+export interface Profile {
+  author: Author;
+  /** What they are credited on, last updated first. */
+  works: Project[];
+  /** For a team: who is in it, and what they are credited on without it. */
+  members: Author[];
+  memberWorks: Project[];
+  teams: Author[];
+  /** Credited together, most often first. */
+  partners: { author: Author; count: number }[];
+  /** Keys of the consoles they work on, in display order. */
+  consoles: string[];
+  communities: { community: CollectionEntry<'communities'>; profile?: string }[];
+}
+
+const byName = (a: Author, b: Author) =>
+  a.data.name.localeCompare(b.data.name, 'en', { numeric: true, sensitivity: 'base' });
+
+let profiles: Promise<Map<string, Profile>> | undefined;
+
+/** Every author by key, by name. Worked out once, because every page needs it. */
+export const getProfiles = () => (profiles ??= relate());
+
+async function relate() {
+  const authors = (await getCollection('authors')).sort(byName);
+  const projects = await getProjects();
+  const consoles = (await getConsoles()).map(({ id }) => id);
+  const communities = new Map((await getCollection('communities')).map((c) => [c.id, c]));
+  const byKey = new Map(authors.map((author) => [author.id, author]));
+
+  const works = new Map<string, Project[]>(authors.map(({ id }) => [id, []]));
+  const together = new Map<string, Map<string, number>>(authors.map(({ id }) => [id, new Map()]));
+  for (const project of projects) {
+    const ids = [...new Set(project.data.authors.map(({ id }) => id))];
+    for (const id of ids) {
+      works.get(id)!.push(project);
+      const counts = together.get(id)!;
+      for (const other of ids) if (other !== id) counts.set(other, (counts.get(other) ?? 0) + 1);
+    }
+  }
+  for (const { id, data } of authors) {
+    for (const team of data.teams) {
+      if (byKey.get(team)!.data.kind !== 'team') throw new Error(`authors/${id}.md: ${team} is not a team.`);
+    }
+  }
+
+  return new Map(
+    authors.map((author): [string, Profile] => {
+      const own = works.get(author.id)!;
+      const members = authors.filter(({ data }) => data.teams.includes(author.id));
+      const theirs = new Set(members.flatMap(({ id }) => works.get(id)!));
+      const targets = new Set(own.map(({ data }) => data.target));
+      return [
+        author.id,
+        {
+          author,
+          works: own,
+          members,
+          memberWorks: projects.filter((project) => theirs.has(project) && !own.includes(project)),
+          teams: author.data.teams.map((id) => byKey.get(id)!).sort(byName),
+          partners: [...together.get(author.id)!]
+            .map(([id, count]) => ({ author: byKey.get(id)!, count }))
+            .sort((a, b) => b.count - a.count || byName(a.author, b.author)),
+          consoles: consoles.filter((key) => targets.has(key)),
+          communities: author.data.communities.map(({ id, profile }) => ({ community: communities.get(id)!, profile })),
+        },
+      ];
+    }),
+  );
+}
+
+/** For counting guests, hosts and pairings. */
+export const entryOf = (project: Project) => ({
+  kind: project.collection,
+  target: project.data.target,
+  platforms: origins(project),
+});

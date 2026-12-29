@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "OutRunners (Sega, 1993, arcade)"
 platform: "Arcade"
 target: saturn
-authors: ["Stratoslava"]
+authors: [stratoslava]
 stage: "released"
 status: "Released (v1.0 beta)"
 basedOn: "cheviman's outrunners-port and outrunners-decomp (C decompilation checked against MAME)"

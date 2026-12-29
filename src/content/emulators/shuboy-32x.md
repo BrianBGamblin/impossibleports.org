@@ -4,7 +4,7 @@ description: "A Game Boy emulator for the 32X written entirely in SH-2 assembly.
 updated: 2009-02-24
 emulates: ["Game Boy"]
 target: "32x"
-authors: ["mic"]
+authors: [mic]
 stage: released
 status: "Source only, no longer developed"
 technique: "Interpreter in SH-2 assembly, split across both SH-2s"

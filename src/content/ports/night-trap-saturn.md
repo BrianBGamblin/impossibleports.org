@@ -5,7 +5,7 @@ updated: 2026-12-16
 game: "Night Trap (Digital Pictures, 1992; Sega CD 32X 1994)"
 platform: "Sega CD 32X"
 target: saturn
-authors: ["t3chnaztea"]
+authors: [t3chnaztea]
 stage: "released"
 status: "v0.1.1"
 basedOn: "New Saturn player that uses the footage and audio from your US Sega CD 32X RE-1 discs"

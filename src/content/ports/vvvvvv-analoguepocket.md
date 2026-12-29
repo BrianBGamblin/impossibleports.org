@@ -5,7 +5,7 @@ updated: 2026-12-24
 game: "VVVVVV"
 platform: "PC"
 target: analoguepocket
-authors: ["zenibako"]
+authors: [zenibako]
 stage: released
 status: "v0.2.1"
 basedOn: "The published VVVVVV source code, running on openfpgaOS by ThinkElastic"

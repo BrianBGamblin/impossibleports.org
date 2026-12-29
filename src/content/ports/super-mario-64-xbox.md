@@ -5,7 +5,7 @@ updated: 2020-10-03
 game: "Super Mario 64"
 platform: "Nintendo 64"
 target: "xbox"
-authors: ["fgsfds (fgsfdsfgs)", "jroc-hb"]
+authors: [fgsfds, jroc-hb]
 stage: released
 status: "Playable (build from source)"
 basedOn: "sm64-port / sm64ex (n64decomp)"

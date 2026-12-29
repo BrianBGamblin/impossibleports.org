@@ -4,7 +4,7 @@ description: "Capcom's PlayStation-based ZN-1 and ZN-2 arcade boards on the Anal
 updated: 2026-12-20
 emulates: ["Arcade"]
 target: analoguepocket
-authors: ["EmDav", "XelaNotPu"]
+authors: [emdav, xelanotpu]
 stage: released
 status: "ZN-2 v0.1.1 and ZN-1 v0.3.3"
 basedOn: "XelaNotPu's ZN MiSTer cores, PSX_MiSTer by Robert Peip, GuardianSoul's PlayStation core for the Pocket (ZN-1) and Laxer3A's PSX core (ZN-2)"

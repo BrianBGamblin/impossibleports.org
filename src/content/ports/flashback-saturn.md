@@ -5,7 +5,7 @@ updated: 2026-05-04
 game: "Flashback: The Quest for Identity"
 platform: "Macintosh"
 target: saturn
-authors: ["vbt"]
+authors: [vbt]
 stage: "released"
 status: "Public beta; '2sfp edition' build from May 2026"
 basedOn: "REminiscence (cyxx)"

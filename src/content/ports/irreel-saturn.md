@@ -5,7 +5,7 @@ updated: 2022-12-28
 game: "Unreal"
 platform: "PC"
 target: saturn
-authors: ["XL2", "Corvusdeux", "Ponut64"]
+authors: [xl2, corvusdeux, ponut64]
 stage: "released"
 status: "Tech demo v0.018: two maps and a test map, 10-30fps"
 basedOn: "XL2's Hellslave engine; maps remade from scratch"

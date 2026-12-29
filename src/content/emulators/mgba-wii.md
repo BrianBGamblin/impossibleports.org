@@ -4,7 +4,7 @@ description: "The official Wii version of the mGBA Game Boy Advance emulator."
 updated: 2026-12-23
 emulates: ["Game Boy Advance", "Game Boy", "Game Boy Color"]
 target: "wii"
-authors: ["endrift"]
+authors: [endrift]
 stage: released
 status: "Released, v0.11.0, maintained"
 bios: optional

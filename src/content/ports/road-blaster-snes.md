@@ -5,7 +5,7 @@ updated: 2012-08-31
 game: "Road Blaster (Data East, 1985)"
 platform: "Arcade"
 target: "snes"
-authors: ["d4s (Matthias Nagler)"]
+authors: [d4s]
 stage: released
 status: "v1.2"
 basedOn: "Original 65816 engine; video taken from the iPhone release"

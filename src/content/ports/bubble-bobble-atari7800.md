@@ -5,7 +5,7 @@ updated: 2024-01-10
 game: "Bubble Bobble (Taito, 1986)"
 platform: "Arcade"
 target: "atari7800"
-authors: ["OldStyle", "Bobby Clark"]
+authors: [oldstyle, bobby-clark]
 stage: released
 status: "Playable WIP"
 basedOn: "Original 7800 code written against the arcade game's design"

@@ -4,7 +4,10 @@ description: "A core for Capcom's CPS-3 arcade board on the Analogue Pocket, cov
 updated: 2026-12-20
 emulates: ["Arcade"]
 target: analoguepocket
-authors: ["EmDav", "javi-ivaj (original CPS-3 FPGA project)"]
+authors:
+  - emdav
+  - id: javi-ivaj
+    role: "Original CPS-3 FPGA project"
 stage: released
 status: "v0.3.1"
 basedOn: "javi-ivaj's cps3-fpga project, with JTFRAME by Jotego and SH7604 work by srg320"

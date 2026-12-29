@@ -5,7 +5,7 @@ updated: 2025-11-03
 game: "Super Castlevania IV"
 platform: "Super Nintendo"
 target: "megadrive"
-authors: ["GameDevBoss", "Segamer (Yuniyoshi Danji)", "Vector Orbit"]
+authors: [gamedevboss, segamer, vector-orbit]
 stage: released
 status: "WIP demo (Nov 2025)"
 basedOn: "Homebrew recreation"

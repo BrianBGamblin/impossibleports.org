@@ -4,7 +4,7 @@ description: "ZX Spectrum emulator for the GBA written entirely in ARM assembly.
 updated: 2003-03-26
 emulates: ["ZX Spectrum"]
 target: "gba"
-authors: ["TheHiVE"]
+authors: [thehive]
 stage: released
 status: "v1.0.1a, no longer updated"
 technique: "ARM assembly"

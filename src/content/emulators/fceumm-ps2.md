@@ -4,7 +4,7 @@ description: "NES and Famicom emulator for the PlayStation 2, in development sin
 updated: 2018-04-28
 emulates: ["NES"]
 target: "ps2"
-authors: ["ragnarok2040", "bootsector", "AKuHAK", "infval", "ps2homebrew contributors", "FCEU / FCEUmm teams"]
+authors: [ragnarok2040, bootsector, akuhak, infval, ps2-homebrew-projects, fceu-team, fceumm-team]
 stage: released
 status: "Released, still maintained"
 basedOn: "FCEUmm (FCE Ultra)"

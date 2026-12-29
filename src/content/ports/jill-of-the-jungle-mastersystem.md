@@ -5,7 +5,7 @@ updated: 2026-11-08
 game: "Jill of the Jungle (Epic MegaGames, 1992)"
 platform: "PC"
 target: "mastersystem"
-authors: ["haroldo-ok"]
+authors: [haroldo-pinheiro]
 stage: released
 status: "v0.0.7 (WIP)"
 basedOn: "New engine; data converted from the shareware release, lift logic after the released Xargon source"

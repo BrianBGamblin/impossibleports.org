@@ -5,7 +5,7 @@ updated: 2026-10-22
 game: "Bad Dudes vs. DragonNinja"
 platform: "Arcade"
 target: "megadrive"
-authors: ["Andrea Baldiraghi (TheRoboZ)"]
+authors: [andrea-baldiraghi]
 stage: upcoming
 status: "In development"
 basedOn: "Hand-written Mega Drive rewrite"

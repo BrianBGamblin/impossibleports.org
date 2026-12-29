@@ -5,7 +5,7 @@ updated: 2026-11-24
 game: "Sonic Mania"
 platform: "PC"
 target: saturn
-authors: ["Xreel"]
+authors: [xreel]
 stage: "upcoming"
 status: "In development: Green Hill Zone Act 1 and UFO special stages on real hardware"
 basedOn: "A new Saturn engine on SaturnRingLib"

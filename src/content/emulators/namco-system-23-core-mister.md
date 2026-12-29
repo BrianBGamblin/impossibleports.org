@@ -4,7 +4,7 @@ description: "Three beta FPGA cores for Namco's System 23 family of 3D arcade bo
 updated: 2026-11-07
 emulates: ["Arcade"]
 target: mister
-authors: ["XelaNotPu"]
+authors: [xelanotpu]
 stage: released
 status: "Beta 1"
 technique: "FPGA cores for boards built around a 64-bit MIPS R4650 CPU, with output at the arcade's 640x480"

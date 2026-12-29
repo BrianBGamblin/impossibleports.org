@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "Diablo (Blizzard North / Climax, PlayStation 1998)"
 platform: "PlayStation"
 target: "n64"
-authors: ["Sunshinin11"]
+authors: [sunshinin11]
 stage: released
 status: "v1.0.0"
 basedOn: "diabpsx/psx_decomp PS1 decompilation, built with libdragon"

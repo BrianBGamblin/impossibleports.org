@@ -5,7 +5,7 @@ updated: 2026-12-21
 game: "Command & Conquer: Red Alert 2 – Yuri's Revenge (Westwood, 2001)"
 platform: "PC"
 target: "snes"
-authors: ["dk8827"]
+authors: [dk8827]
 stage: released
 status: "Early skirmish build"
 basedOn: "ra2-decomp (reconstructed gamemd.exe code)"

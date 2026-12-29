@@ -4,7 +4,7 @@ description: "Diablo and Hellfire, with local co-op for up to three players."
 updated: 2026-12-19
 game: "Diablo and Hellfire"
 platform: "PC"
-authors: ["Brian Gamblin", "Panagiotis Georgiadis", "Yuri Pourre"]
+authors: [brian-gamblin, panagiotis-georgiadis, yuri-pourre]
 stage: "released"
 status: "Released; LAN and online play are experimental"
 ownFiles: true

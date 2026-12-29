@@ -5,7 +5,7 @@ updated: 2026-12-23
 game: "Quake III Arena"
 platform: "PC"
 target: "wii"
-authors: ["Mayo1970 (Mayo1990)"]
+authors: [mayo1970]
 stage: released
 status: "v1.5"
 basedOn: "ioquake3 (GPL id Tech 3)"

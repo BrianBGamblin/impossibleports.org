@@ -5,7 +5,7 @@ updated: 2026-06-08
 game: "Castlevania: Circle of the Moon (Konami, 2001)"
 platform: "Game Boy Advance"
 target: "megadrive"
-authors: ["Andor"]
+authors: [andor]
 stage: released
 status: "First public demo (Catacombs and Cerberus)"
 basedOn: "New SGDK engine using rescaled GBA assets"

@@ -5,7 +5,7 @@ updated: 2026-10-16
 game: "GoldenEye 007"
 platform: "Nintendo 64"
 target: "psp"
-authors: ["fveralv (FJVERALV)"]
+authors: [fveralv]
 stage: released
 status: "v1.2"
 basedOn: "n64decomp/007 decompilation via jkdansereau/goldeneye-pc-port"

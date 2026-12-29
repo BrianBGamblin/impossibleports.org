@@ -5,7 +5,7 @@ updated: 2026-10-28
 game: "The Need for Speed Special Edition"
 platform: "PC"
 target: mister
-authors: ["ItsDanik"]
+authors: [itsdanik]
 stage: released
 status: "Released as a beta"
 basedOn: "ReNFS, ItsDanik's own rewrite"

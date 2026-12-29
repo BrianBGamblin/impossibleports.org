@@ -5,7 +5,7 @@ updated: 2026-12-18
 game: "Flashback"
 platform: "PC"
 target: tangconsole
-authors: ["Arvern Silicon"]
+authors: [arvern-silicon]
 stage: released
 status: "v2.0.0"
 basedOn: "REminiscence 0.2.1"

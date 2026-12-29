@@ -4,7 +4,7 @@ description: "A Game Boy emulator for the SuperGrafx and PC Engine CD."
 updated: 2023-07-20
 emulates: ["Game Boy"]
 target: "pcengine"
-authors: ["Chris Covell"]
+authors: [chris-covell]
 stage: released
 status: "Released, V0.30621, early version"
 technique: "Interpreter; Game Boy graphics layers mapped to the PC Engine video hardware"

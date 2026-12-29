@@ -4,7 +4,11 @@ description: "A Dreamcast emulator for the Wii, revived in 2026 from old nullDC 
 updated: 2026-12-20
 emulates: ["Dreamcast"]
 target: "wii"
-authors: ["BenoitAdam (Xale00)", "skmp (original nullDC / nullDCe)", "nullDC contributors"]
+authors:
+  - benoit-adam
+  - id: skmp
+    role: "Original nullDC and nullDCe"
+  - nulldc-contributors
 stage: released
 status: "Alpha 0.807, active"
 technique: "dynarec (SH-4 to PowerPC), fastmem, GX rendering"

@@ -5,7 +5,7 @@ updated: 2019-10-19
 game: "Galaga"
 platform: "Arcade"
 target: "atari2600"
-authors: ["John Champeau", "Nathan Strum", "Ross Keenum"]
+authors: [john-champeau, nathan-strum, ross-keenum]
 stage: released
 status: "Released (cartridge and ROM)"
 basedOn: "New code reusing parts of Champ Games' 1997 PC Galaga clone"

@@ -5,7 +5,7 @@ updated: 2026-10-25
 game: "Dragon Ball Z: The Legacy of Goku II (2003) and Buu's Fury (2004), Webfoot Technologies"
 platform: "Game Boy Advance"
 target: "n64"
-authors: ["NaraKitty"]
+authors: [narakitty]
 stage: released
 status: "v1.0.0"
 basedOn: "Ahead-of-time ARM/Thumb to C recompilation"

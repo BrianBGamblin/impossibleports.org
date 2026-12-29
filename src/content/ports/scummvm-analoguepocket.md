@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "ScummVM"
 platform: "PC"
 target: analoguepocket
-authors: ["ThinkElastic"]
+authors: [thinkelastic]
 stage: released
 status: "v1.1.1"
 basedOn: "ScummVM, running on openfpgaOS by ThinkElastic"

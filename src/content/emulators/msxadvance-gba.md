@@ -4,7 +4,7 @@ description: "MSX1 home computer emulator for the GBA."
 updated: 2009-04-08
 emulates: ["MSX"]
 target: "gba"
-authors: ["Fredrik Ahlström (FluBBa)"]
+authors: [fredrik-ahlstrom]
 stage: released
 status: "v0.4, no longer updated"
 basedOn: "Cologne, the same author's ColecoVision emulator"

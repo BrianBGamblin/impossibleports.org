@@ -5,7 +5,7 @@ updated: 2026-10-30
 game: "Super Pang"
 platform: "Arcade"
 target: "megadrive"
-authors: ["RCampeador", "RedAngel", "MegaDrive4Ever"]
+authors: [rcampeador, redangel, megadrive4ever]
 stage: released
 status: "Beta v0.4"
 basedOn: "From-scratch SGDK recreation modelled on the arcade/SNES game"

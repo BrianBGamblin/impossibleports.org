@@ -5,7 +5,7 @@ updated: 2026-11-22
 game: "Golden Axe: The Revenge of Death Adder (Sega, 1992)"
 platform: "Arcade"
 target: "dreamcast"
-authors: ["Gamblin Games (BrianBGamblin)"]
+authors: [brian-gamblin]
 stage: released
 status: "v1.0 beta"
 basedOn: "Static recompilation of the arcade program (V60 core and System 32 video model derived from MAME)"

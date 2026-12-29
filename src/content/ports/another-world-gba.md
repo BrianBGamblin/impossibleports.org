@@ -5,7 +5,7 @@ updated: 2005-04-28
 game: "Another World"
 platform: "Atari ST"
 target: "gba"
-authors: ["Cyril \"Foxy\" Cogordan"]
+authors: [cyril-foxy-cogordan]
 stage: released
 status: "v2.1"
 basedOn: "Original GBA interpreter for the game's bytecode"

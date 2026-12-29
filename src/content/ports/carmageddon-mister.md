@@ -5,7 +5,11 @@ updated: 2026-10-28
 game: "Carmageddon"
 platform: "PC"
 target: mister
-authors: ["ItsDanik (MiSTer port)", "dethrace-labs (reimplementation)"]
+authors:
+  - id: itsdanik
+    role: "MiSTer port"
+  - id: dethrace-labs
+    role: "Reimplementation"
 stage: released
 status: "Released as a beta"
 basedOn: "dethrace"

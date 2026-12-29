@@ -5,7 +5,7 @@ updated: 2026-11-28
 game: "Mega Man X4 (Capcom, 1997)"
 platform: "PlayStation"
 target: "n64"
-authors: ["FLLOKO"]
+authors: [flloko]
 stage: released
 status: "Complete campaigns playable"
 basedOn: "sozud/mmx4 decompilation and PSY-Z, built with libdragon"

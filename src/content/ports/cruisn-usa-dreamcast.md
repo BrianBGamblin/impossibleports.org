@@ -5,7 +5,7 @@ updated: 2026-10-25
 game: "Cruis'n USA (Midway/Williams, N64 1996)"
 platform: "Nintendo 64"
 target: "dreamcast"
-authors: ["MoneyShift64"]
+authors: [moneyshift64]
 stage: released
 status: "v1.1"
 basedOn: "Author's own decompilation of the N64 version"

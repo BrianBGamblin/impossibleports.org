@@ -5,7 +5,7 @@ updated: 2019-07-02
 game: "Berzerk"
 platform: "Arcade"
 target: "nes"
-authors: ["Parisoft"]
+authors: [parisoft]
 stage: released
 status: "Released"
 basedOn: "Original 6502 rewrite"

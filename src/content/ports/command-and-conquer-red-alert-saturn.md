@@ -5,7 +5,7 @@ updated: 2026-12-26
 game: "Command & Conquer: Red Alert (Westwood Studios, 1996)"
 platform: "PC"
 target: "saturn"
-authors: ["ChronoARM"]
+authors: [chronoarm]
 stage: released
 status: "v1.0.2"
 ownFiles: true

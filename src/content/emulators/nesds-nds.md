@@ -4,7 +4,7 @@ description: "The long-running NES emulator for the DS, with an assembly core."
 updated: 2025-12-25
 emulates: ["NES", "Famicom Disk System"]
 target: "nds"
-authors: ["loopy", "FluBBa", "DS-Homebrew contributors"]
+authors: [loopy, fredrik-ahlstrom, ds-homebrew]
 stage: released
 status: "Released, v2.1"
 technique: "Interpreter with an ARM assembly core"

@@ -4,7 +4,7 @@ description: "Runs RISC OS 3.11 on Dreamcast by recompiling its ARM ROM to SH-4 
 updated: 2026-12-01
 emulates: ["Acorn Archimedes", "Acorn Risc PC"]
 target: "dreamcast"
-authors: ["Rich Stokes"]
+authors: [rich-stokes]
 stage: released
 status: "Source only, build it yourself"
 technique: "Static (ahead-of-time) recompilation, with an ARM interpreter fallback"

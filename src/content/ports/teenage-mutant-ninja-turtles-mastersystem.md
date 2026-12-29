@@ -5,7 +5,7 @@ updated: 2026-09-27
 game: "Teenage Mutant Ninja Turtles"
 platform: "Arcade"
 target: "mastersystem"
-authors: ["xfixium", "Louis the Sega Nerd"]
+authors: [xfixium, louis-the-sega-nerd]
 stage: upcoming
 status: "Work in progress; stage 1 demo planned"
 basedOn: "New Master System code"

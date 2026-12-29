@@ -5,7 +5,7 @@ updated: 2026-12-11
 game: "Cho Ren Sha 68K (Koichi 'Yosshin' Yoshida, 1995; freeware)"
 platform: "Sharp X68000"
 target: saturn
-authors: ["kitchen34"]
+authors: [kitchen34]
 stage: "released"
 status: "v0.91 (2026-12-11). Both SH-2s, 50 and 60 Hz modes, occasional slowdowns. The ending and loading times are still being worked on."
 basedOn: "Conversion of the original 68000 code to SH-2"

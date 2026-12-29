@@ -4,7 +4,7 @@ description: "WonderSwan and WonderSwan Color emulator written from scratch for 
 updated: 2026-12-01
 emulates: ["WonderSwan", "WonderSwan Color"]
 target: "dreamcast"
-authors: ["Alfonso M. González 'Ryo Suzuki' (SEGASaturno)"]
+authors: [alfonso-m-gonzalez]
 stage: released
 status: "Beta v0.9, not yet verified on real hardware"
 technique: "Interpreter, PowerVR tile and sprite rendering"

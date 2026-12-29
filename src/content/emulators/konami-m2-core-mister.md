@@ -4,7 +4,7 @@ description: "FPGA core for Konami's arcade board built on 3DO's M2 hardware."
 updated: 2026-11-21
 emulates: ["Arcade"]
 target: mister
-authors: ["Decoryah", "tallendorf"]
+authors: [decoryah, tallendorf]
 stage: released
 status: "All six games are reported tested and working on a real MiSTer"
 basedOn: "Written using MAME 0.289's Konami M2 driver as the reference; platform code follows Decoryah's Gaelco 3D core"

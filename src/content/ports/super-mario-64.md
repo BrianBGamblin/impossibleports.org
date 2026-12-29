@@ -4,7 +4,7 @@ description: "An update of mrneo240's 2020 port, with VMU saves."
 updated: 2026-01-09
 game: "Super Mario 64"
 platform: "Nintendo 64"
-authors: ["jnmartin84", "mrneo240"]
+authors: [jnmartin84, haydenkow]
 stage: "released"
 status: "Released; supports the US ROM only"
 ownFiles: true

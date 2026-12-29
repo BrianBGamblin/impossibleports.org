@@ -5,7 +5,7 @@ updated: 2026-12-24
 game: "Tetris (Philips Interactive Media, 1992)"
 platform: "Philips CD-i"
 target: saturn
-authors: ["johnMorgan42"]
+authors: [johnmorgan42]
 stage: "released"
 status: "Browser converter; not yet tested on a real Saturn"
 basedOn: "New program written for the project, using video, music and pictures from your own CD-i disc"

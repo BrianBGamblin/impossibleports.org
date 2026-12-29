@@ -5,7 +5,7 @@ updated: 2026-09-18
 game: "Jazz Jackrabbit (Epic MegaGames, 1994)"
 platform: "PC"
 target: "snes"
-authors: ["Happy-Ferret (Mark Bauermeister)"]
+authors: [happy-ferret]
 stage: released
 status: "v0.2 (early)"
 basedOn: "haroldo-ok's Jazz Jackrabbit for Sega Genesis (SGDK)"
