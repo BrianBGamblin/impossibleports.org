@@ -16,7 +16,7 @@ const { Content } = await render(project);
 ---
 
 <Base title={p.title} description={p.description}>
-  <article class="prose">
+  <article class="prose project">
     <Heading level={1} text={p.title} />
     {p.stage === 'upcoming' && <span class="badge">Upcoming</span>}
     <p>{p.description}</p>
@@ -58,50 +58,6 @@ const { Content } = await render(project);
         </ul>
       </>
     )}
-    <p><a href={`/catalogue/?show=${project.collection}`}>&laquo; All {project.collection}</a></p>
+    <p class="back"><a href={`/catalogue/?show=${project.collection}`}>&laquo; All {project.collection}</a></p>
   </article>
 </Base>
-
-<style>
-  dl {
-    display: grid;
-    grid-template-columns: max-content 1fr;
-    gap: 0.5rem 1.25rem;
-    padding: 1rem;
-    background: var(--panel);
-    border: 1px solid var(--panel-edge);
-    font-size: 0.9rem;
-  }
-  dl :global(dt) {
-    color: var(--orange);
-    font-weight: bold;
-  }
-  dl :global(dd) {
-    margin: 0;
-    min-width: 0;
-  }
-  img {
-    width: 100%;
-  }
-  .videos {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
-    gap: 1rem;
-    margin: 0 0 1.5rem;
-    padding: 0;
-    list-style: none;
-    font-size: 0.85rem;
-    line-height: 1.4;
-  }
-  .videos a,
-  .videos img {
-    display: block;
-  }
-  .videos img {
-    margin-bottom: 0.5rem;
-  }
-  .credit {
-    margin: 0;
-    font-size: 0.8rem;
-  }
-</style>
