@@ -2,7 +2,7 @@ export const SITE_TITLE = 'Impossible Ports Inc';
 export const SITE_TAGLINE = "So you think what can't run where?";
 export const SITE_DESCRIPTION = 'We are a community supporting quality ports to retro hardware';
 
-/** Consoles we list ports to, in the order they appear on the home page. Consoles without ports are left out. */
+/** Consoles we list ports to, in display order. Consoles without ports are left out. */
 export const TARGETS = {
   dreamcast: 'Dreamcast',
   saturn: 'Saturn',
@@ -33,6 +33,9 @@ export const TARGETS = {
 } as const;
 
 export type Target = keyof typeof TARGETS;
+
+/** These get their own sections on the home page. The others share "More consoles". */
+export const HOME_TARGETS: Target[] = ['dreamcast', 'saturn'];
 
 export const HOME_NEWS_COUNT = 3;
 export const HOME_RELEASED_COUNT = 5;

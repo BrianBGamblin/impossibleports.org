@@ -3,14 +3,14 @@ import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
 import NewsCard from '../components/NewsCard.astro';
 import PortCard from '../components/PortCard.astro';
-import { HOME_NEWS_COUNT, HOME_RELEASED_COUNT, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION, SITE_TAGLINE, TARGETS } from '../consts';
+import { HOME_NEWS_COUNT, HOME_RELEASED_COUNT, HOME_TARGETS, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION, SITE_TAGLINE, TARGETS, type Target } from '../consts';
 import { getNews, getPorts } from '../lib';
 
 const news = (await getNews()).slice(0, HOME_NEWS_COUNT);
 const ports = await getPorts();
 // One section per console and stage, like "Dreamcast" then "Upcoming Dreamcast". Empty ones are left out.
-const groups = Object.entries(TARGETS)
-  .flatMap(([target, name]) => [
+const groups = HOME_TARGETS.map((target) => ({ target, name: TARGETS[target] }))
+  .flatMap(({ target, name }) => [
     { target, stage: 'released', title: name, count: HOME_RELEASED_COUNT },
     { target, stage: 'upcoming', title: `Upcoming ${name}`, count: HOME_UPCOMING_COUNT },
   ])
@@ -19,6 +19,10 @@ const groups = Object.entries(TARGETS)
     ports: ports.filter((p) => p.data.target === group.target && p.data.stage === group.stage),
   }))
   .filter((group) => group.ports.length > 0);
+const others = (Object.keys(TARGETS) as Target[])
+  .filter((target) => !HOME_TARGETS.includes(target))
+  .map((target) => ({ target, count: ports.filter((p) => p.data.target === target).length }))
+  .filter(({ count }) => count > 0);
 ---
 
 <Base header={false}>
@@ -61,6 +65,26 @@ const groups = Object.entries(TARGETS)
       </section>
     ))
   }
+  {
+    others.length > 0 && (
+      <section>
+        <h2>More consoles</h2>
+        <p class="section-sub">Impossible ports to everything else</p>
+        <ul class="consoles">
+          {others.map(({ target, count }) => (
+            <li>
+              <a href={`/ports/?target=${target}`}>
+                <strong>{TARGETS[target]}</strong>
+                <span>
+                  {count} {count === 1 ? 'port' : 'ports'} &raquo;
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
 </Base>
 
 <style>
@@ -101,6 +125,33 @@ const groups = Object.entries(TARGETS)
   }
   .all strong {
     font: 1.6rem/1.2 var(--slab);
+  }
+  .consoles {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .consoles a {
+    box-sizing: border-box;
+    height: 100%;
+    padding: 0.8rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    background: var(--panel);
+    border: 1px solid var(--panel-edge);
+    font-size: 0.85rem;
+    text-decoration: none;
+  }
+  .consoles strong {
+    font: 1.1rem/1.2 var(--slab);
+    color: var(--white);
+  }
+  .consoles a:hover {
+    border-color: var(--orange);
   }
   .all a:hover {
     background: var(--orange);
