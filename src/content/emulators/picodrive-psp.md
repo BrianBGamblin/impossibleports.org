@@ -20,4 +20,4 @@ imageCredit:
 
 notaz brought PicoDrive to the PSP, robson.santana continued the PSP version from 2016 with a recompiler for the SVP chip used by Virtua Racing, and irixxxx's fork now publishes PSP packages with its releases. Sega CD games need a BIOS supplied by the user.
 
-No frame rates measured on a PSP were found. In his release thread robson.santana said his version ran Mega Drive games at the same speed as notaz's 1.51b, and recommended 1.51b for Sega CD games because it was faster.
+No frame rates measured on a PSP were found. In the release thread robson.santana said this version ran Mega Drive games at the same speed as notaz's 1.51b, and recommended 1.51b for Sega CD games because it was faster.

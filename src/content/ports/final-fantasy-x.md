@@ -23,4 +23,4 @@ imageCredit:
   url: https://www.youtube.com/watch?v=ccAMXXQWPpo
 ---
 
-Teaser footage was published by Falco Girgis, whose SH4ZAM library the port uses. He reports it as essentially playable at this early stage, with minor graphical glitches and missing effects.
+Teaser footage was published by Falco Girgis, whose SH4ZAM library the port uses. The author reports it as essentially playable at this early stage, with minor graphical glitches and missing effects.

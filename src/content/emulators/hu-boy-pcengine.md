@@ -22,4 +22,4 @@ imageCredit:
 
 Hu-Boy emulates all Game Boy CPU instructions, the MBC1 mapper, per-line scrolling, the window layer, sprites and basic sound. It needs a SuperGrafx or a PC Engine with the CD-ROM2 unit and Super System Card, because a stock console has only 8 KB of main RAM. Users join their own Game Boy ROM to the emulator file; a homebrew sample is included.
 
-The author says plainly that it is not fast. Its options lower the number of emulated instructions per line to raise the frame rate, and he notes that accurate settings make it very slow.
+The author says plainly that it is not fast. Its options lower the number of emulated instructions per line to raise the frame rate, and the author notes that accurate settings make it very slow.

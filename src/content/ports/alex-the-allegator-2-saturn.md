@@ -18,4 +18,4 @@ imageCredit:
   url: "https://github.com/scottharner/alex2"
 ---
 
-A port of Johan Peitz's GPL-2.0 source code for the 2001 Allegro Speedhack puzzle game. The author reused what he learned porting an earlier Allegro 4 game to the Saturn.
+A port of Johan Peitz's GPL-2.0 source code for the 2001 Allegro Speedhack puzzle game. The author reused lessons from porting an earlier Allegro 4 game to the Saturn.

@@ -20,4 +20,4 @@ imageCredit:
   url: "https://www.thedreamcastjunkyard.co.uk/2026/11/gran-turismo-3-spec-running-on-sega.html"
 ---
 
-An unofficial port of the PlayStation 2 Gran Turismo 3: A-Spec to the Dreamcast, built by reverse engineering the original code. jnmartin84 says he used AI tools for some development tasks. Only footage has been shown so far, and no build is public.
+An unofficial port of the PlayStation 2 Gran Turismo 3: A-Spec to the Dreamcast, built by reverse engineering the original code. jnmartin84 says they used AI tools for some development tasks. Only footage has been shown so far, and no build is public.

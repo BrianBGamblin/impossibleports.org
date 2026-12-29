@@ -26,4 +26,4 @@ imageCredit:
 
 All rendering is handled on the RSP to reduce load on the main CPU, and the DSP-1 chip is emulated at a high level. A Python script converts SNES ROMs into N64 ROMs, or the emulator can be placed on an EverDrive to open headerless .smc files directly. Users supply their own ROMs; the DSP echo effect is not implemented, according to the lithium64 fork's README.
 
-The author described the games in his August 2023 video as 'running mostly full speed'. They include Super Mario World, the Donkey Kong Country games and A Link to the Past.
+The author described the games in an August 2023 video as 'running mostly full speed'. They include Super Mario World, the Donkey Kong Country games and A Link to the Past.

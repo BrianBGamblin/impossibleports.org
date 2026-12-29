@@ -8,7 +8,7 @@ target: "mastersystem"
 authors: ["haroldo-ok"]
 stage: released
 status: "v0.0.3 (work in progress). Tested only in the author's emulator so far, not on real hardware."
-basedOn: "id Software's GPL source release, via haroldo-ok's Genesis port (wolf-3d-md) and his Catacomb Abyss SMS engine"
+basedOn: "id Software's GPL source release, via haroldo-ok's Genesis port (wolf-3d-md) and the same author's Catacomb Abyss SMS engine"
 ownFiles: false
 source: "https://github.com/haroldo-ok/wolf-3d-sms"
 website: "https://github.com/haroldo-ok/wolf-3d-sms/releases"

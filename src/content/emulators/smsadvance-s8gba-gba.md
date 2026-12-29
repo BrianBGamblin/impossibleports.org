@@ -18,6 +18,6 @@ imageCredit:
   url: "https://www.gamebrew.org/wiki/SMSAdvance_GBA"
 ---
 
-SMSAdvance covered the Master System, Game Gear and SG-1000 and reached v2.5. In 2026 FluBBa ported his later Nintendo DS emulator back to the GBA as S8GBA, which adds the SC-3000 and ColecoVision, a new menu and a web page for packing your own games. Speech samples are not emulated, and some systems, such as the ColecoVision, need a BIOS dump that is not included.
+SMSAdvance covered the Master System, Game Gear and SG-1000 and reached v2.5. In 2026 FluBBa ported the later Nintendo DS emulator back to the GBA as S8GBA, which adds the SC-3000 and ColecoVision, a new menu and a web page for packing your own games. Speech samples are not emulated, and some systems, such as the ColecoVision, need a BIOS dump that is not included.
 
 The author says an optional memory overclock gives around 10% more speed but does not work on the Game Boy Micro and might damage the GBA. No other figures found.

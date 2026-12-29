@@ -24,4 +24,4 @@ imageCredit:
   url: "https://mas.to/@h0ffman"
 ---
 
-h0ffman's Mega Drive port of the MSX2 Metal Gear, built from his earlier Amiga port of the reverse-engineered original. It adds a new YM2612 FM soundtrack, supports 3- and 6-button pads and saves, and runs on real hardware, MiSTer and emulators.
+h0ffman's Mega Drive port of the MSX2 Metal Gear, built from an earlier Amiga port of the reverse-engineered original. It adds a new YM2612 FM soundtrack, supports 3- and 6-button pads and saves, and runs on real hardware, MiSTer and emulators.

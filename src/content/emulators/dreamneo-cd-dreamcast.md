@@ -29,4 +29,4 @@ imageCredit:
 
 DreamNeo CD descends from Ian Micheal's 2004 Dreamcast port of NeoCD/SDL and draws Neo Geo CD graphics through the PowerVR. The 4.0 version loads compatible original Neo Geo CDs and adds game-specific fixes, including raster effects. The public 1.0 source needs a Neo Geo CD BIOS supplied by the user.
 
-Ian Micheal states Super Sidekicks 2 went from 46 to 60 fps on a real Dreamcast in the 4.0 alpha (November 2026), and that games with raster effects run at 50 to 59 fps. The Dreamcast Junkyard reported in July 2024 that he had Metal Slug running at a constant 60 fps with no frameskip.
+Ian Micheal states Super Sidekicks 2 went from 46 to 60 fps on a real Dreamcast in the 4.0 alpha (November 2026), and that games with raster effects run at 50 to 59 fps. The Dreamcast Junkyard reported in July 2024 that the author had Metal Slug running at a constant 60 fps with no frameskip.
