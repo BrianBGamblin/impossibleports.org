@@ -1,12 +1,14 @@
 ---
 title: Not just the Dreamcast anymore
-description: 413 ports and 183 emulators across 30 consoles, from the Atari 2600 to MiSTer, and a leaderboard to settle the score.
+description: 413 ports and 183 emulators across 88 guests and 30 hosts, with 351 pairings, and a leaderboard to settle the score.
 date: 2026-12-29
 image: /images/leaderboard.jpg
 imageAlt: The leaderboard, with the Dreamcast first and the Saturn second
 ---
 
-We started with 35 Dreamcast ports. The [catalogue](/catalogue/) now lists 413 ports and 183 emulators, across 30 consoles.
+We started with 35 Dreamcast ports. The [catalogue](/catalogue/) now lists 413 ports and 183 emulators across 88 guests and 30 hosts, with 351 pairings.
+
+A guest is the system a game or an emulated machine comes from, a host is the console it now runs on, and a pairing is one guest on one host, like the Nintendo 64 on the Dreamcast.
 
 ## Every console
 
