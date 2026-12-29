@@ -3,6 +3,7 @@ import Heading from './Heading.astro';
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import FormattedDate from './FormattedDate.astro';
+import { communityOf } from '../communities';
 import type { Project } from '../lib';
 
 /** Page of one port or emulator. The slots hold what only one of them has. */
@@ -11,6 +12,7 @@ interface Props {
 }
 const { project } = Astro.props;
 const p = project.data;
+const community = communityOf(p.target);
 const { Content } = await render(project);
 ---
 
@@ -38,6 +40,7 @@ const { Content } = await render(project);
       <dd>{p.authors.join(', ')}</dd>
       {p.basedOn && <><dt>Based on</dt><dd>{p.basedOn}</dd></>}
       <slot name="needs" />
+      {community && <><dt>Community</dt><dd><a href={community.url}>{community.name}</a></dd></>}
     </dl>
     <Content />
     {p.youtube.length > 0 && (
