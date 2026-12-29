@@ -15,7 +15,7 @@ const { project } = Astro.props;
 const p = project.data;
 const communities = [
   p.community && (await getEntry('communities', p.community)),
-  (await getCommunities()).find(({ data }) => data.consoles.includes(p.target)),
+  (await getCommunities()).find(({ id, data }) => id !== p.community && data.consoles.includes(p.target)),
 ].flatMap((community) => community || []);
 const profiles = await getProfiles();
 const names = await getConsoleNames();
