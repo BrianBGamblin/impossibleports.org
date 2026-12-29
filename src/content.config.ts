@@ -40,6 +40,8 @@ const communities = defineCollection({
   schema: z.object({
     name: z.string(),
     url: z.url(),
+    /** Its Discord server. */
+    chat: z.url().optional(),
     /** Consoles it is the home of. A console has one community. None for a general one. */
     consoles: z.array(consoleKey).default([]),
   }),
@@ -108,6 +110,8 @@ const project = {
   basedOn: z.string().optional(),
   source: z.url().optional(),
   website: z.url().optional(),
+  /** Its own community, shown before the one of its console. */
+  community: keyOf('communities').optional(),
   /** An article about it, for when it has no page of its own. */
   coverage: z.url().optional(),
   /** Up to 3 videos. Put the author's own first, then press coverage. */

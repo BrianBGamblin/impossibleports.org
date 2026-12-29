@@ -13,5 +13,5 @@ export const LINKS = {
   x: 'https://x.com/impossibleports',
   github: 'https://github.com/Impossible-Ports-Inc',
   /** This website. */
-  repo: 'https://github.com/Impossible-Ports-Inc/impossible-ports-inc.github.io',
+  repo: 'https://github.com/Impossible-Ports-Inc/impossibleports.org',
 };

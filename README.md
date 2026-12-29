@@ -1,4 +1,4 @@
-# impossible-ports-inc.github.io
+# impossibleports.org
 
 The [Impossible Ports Inc](https://impossibleports.org) website, built with [Astro](https://astro.build).
 
@@ -149,6 +149,8 @@ consoles: [megadrive, segacd, '32x']
 
 What people find there.
 ```
+
+A `chat` link to its Discord server is optional. A project with a community of its own, like DreamShell, names it with `community: dc-swat`; it is then shown before the one of the console.
 
 The leaderboard counts by itself. A console gets a point for each port and emulator that runs on it, and for each port that its emulators play.
 

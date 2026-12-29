@@ -1,6 +1,6 @@
 ---
 import Heading from './Heading.astro';
-import { render } from 'astro:content';
+import { getEntry, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import FormattedDate from './FormattedDate.astro';
 import { getCommunities, getConsoleNames, getEmulations, getProfiles, hosts, loadedOn, type Project } from '../lib';
@@ -13,7 +13,10 @@ interface Props {
 }
 const { project } = Astro.props;
 const p = project.data;
-const community = (await getCommunities()).find(({ data }) => data.consoles.includes(p.target))?.data;
+const communities = [
+  p.community && (await getEntry('communities', p.community)),
+  (await getCommunities()).find(({ data }) => data.consoles.includes(p.target)),
+].flatMap((community) => community || []);
 const profiles = await getProfiles();
 const names = await getConsoleNames();
 const emulations = await getEmulations();
@@ -52,7 +55,16 @@ const { Content } = await render(project);
       </dd>
       {p.basedOn && <><dt>Based on</dt><dd>{p.basedOn}</dd></>}
       <slot name="needs" />
-      {community && <><dt>Community</dt><dd><a href={community.url}>{community.name}</a></dd></>}
+      {communities.length > 0 && (
+        <>
+          <dt>Community</dt>
+          <dd>
+            {communities.map(({ data: { name, url, chat } }, i) => (
+              <Fragment>{i > 0 && ', '}<a href={url}>{name}</a>{chat && <> (<a href={chat}>Discord</a>)</>}</Fragment>
+            ))}
+          </dd>
+        </>
+      )}
     </dl>
     <Content />
     {under.length > 0 && (
