@@ -16,11 +16,12 @@ const communities = await Promise.all(
   <p class="section-sub">Where the people who make all this meet</p>
   <ul class="grid">
     {
-      communities.map(({ name, url, consoles: covers, Note }) => (
+      communities.map(({ name, url, chat, consoles: covers, Note }) => (
         <li class="community">
           <Heading level={2} text={name} href={url}><a href={url}>{name}</a></Heading>
           <p class="muted">{covers.map((key) => consoles[key]).join(', ')}</p>
           <Note />
+          {chat && <p><a href={chat}>Discord</a></p>}
         </li>
       ))
     }
