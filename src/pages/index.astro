@@ -7,12 +7,13 @@ import NewsCard from '../components/NewsCard.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import Ranking from '../components/Ranking.astro';
 import { HOME_NEWS_COUNT, HOME_RANKING_COUNT, HOME_RELEASED_COUNT, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION, SITE_TAGLINE } from '../consts';
-import { getConsoles, getNews, getProjects, getRanking, hosts } from '../lib';
+import { getCommunities, getConsoles, getNews, getProjects, getRanking, hosts } from '../lib';
 import { tally } from '../tally';
 
 const news = (await getNews()).slice(0, HOME_NEWS_COUNT);
 const projects = await getProjects();
 const ranking = await getRanking();
+const communities = await getCommunities();
 const groups = [
   { stage: 'released', title: 'Released', count: HOME_RELEASED_COUNT },
   { stage: 'upcoming', title: 'Upcoming', count: HOME_UPCOMING_COUNT },
@@ -88,6 +89,15 @@ const what = (some: typeof projects) =>
     <Heading level={2} text="Leaderboard" />
     <Ranking consoles={ranking.slice(0, HOME_RANKING_COUNT)} />
     <p><a href="/leaderboard/">All {ranking.length} consoles, and head to head &raquo;</a></p>
+  </section>
+  <section>
+    <Heading level={2} text="Community Central" />
+    <p class="section-sub">Where the people who make all this meet</p>
+    <p>
+      The forums, wikis and chats where ports and emulators get made, shown and discussed:{' '}
+      {communities.map(({ data }, i) => <Fragment>{i > 0 && ', '}<a href={data.url}>{data.name}</a></Fragment>)}.
+    </p>
+    <p><a href="/central/">All {communities.length} communities, and what each is about &raquo;</a></p>
   </section>
 </Base>
 
