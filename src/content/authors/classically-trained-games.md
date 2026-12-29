@@ -1,0 +1,3 @@
+---
+name: "Classically Trained Games"
+---
