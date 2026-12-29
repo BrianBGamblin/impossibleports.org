@@ -1,0 +1,18 @@
+---
+title: "Descent II"
+description: "Descent II through the DXX-Rebirth source port on the MiSTer."
+updated: 2026-10-28
+game: "Descent II"
+platform: "PC"
+target: "mister"
+authors:
+  - id: "itsdanik"
+    role: "MiSTer port"
+stage: released
+status: "Beta"
+basedOn: "DXX-Rebirth"
+ownFiles: true
+source: "https://github.com/ItsDanik/DXXRebirth_MiSTer"
+---
+
+DXX-Rebirth runs on the ARM processor, while a small FPGA core provides 15 kHz video, sound and input. It plays Descent and Descent II from your own copy, the shareware or the demo.
