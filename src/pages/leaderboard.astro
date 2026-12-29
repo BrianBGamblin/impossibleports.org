@@ -1,15 +1,18 @@
 ---
+import { render } from 'astro:content';
 import Heading from '../components/Heading.astro';
 import Base from '../layouts/Base.astro';
-import { COMMUNITIES } from '../communities';
-import { LINKS, TARGETS, type Target } from '../consts';
+import { LINKS } from '../consts';
 import { rank, score } from '../leaderboard';
-import { getEmulators, getPorts } from '../lib';
+import { getCommunities, getConsoleNames, getEmulators, getPorts } from '../lib';
 
+const consoles = await getConsoleNames();
+const communities = await Promise.all(
+  (await getCommunities()).map(async (community) => ({ ...community.data, Note: (await render(community)).Content })),
+);
 const ranked = rank(score([...(await getPorts()), ...(await getEmulators())])).map((r) => ({
   ...r,
-  target: r.target as Target,
-  name: TARGETS[r.target as Target],
+  name: consoles[r.target],
 }));
 const most = ranked[0]?.total ?? 1;
 const byName = [...ranked].sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
@@ -106,11 +109,11 @@ const sides = [first, second];
     <p class="section-sub">Where the people who make all this meet</p>
     <ul class="grid">
       {
-        COMMUNITIES.map(({ name, url, note, consoles }) => (
+        communities.map(({ name, url, consoles: covers, Note }) => (
           <li class="community">
             <Heading level={3} text={name} href={url}><a href={url}>{name}</a></Heading>
-            <p class="muted">{consoles.map((target) => TARGETS[target]).join(', ')}</p>
-            <p>{note}</p>
+            <p class="muted">{covers.map((key) => consoles[key]).join(', ')}</p>
+            <Note />
           </li>
         ))
       }
@@ -259,7 +262,7 @@ const sides = [first, second];
     border: 1px solid var(--panel-edge);
     font-size: 0.85rem;
   }
-  .community p {
+  .community :global(p) {
     margin: 0.25rem 0 0;
   }
   .small {

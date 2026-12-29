@@ -25,7 +25,7 @@ description: One sentence for the card.
 updated: 2026-12-21        # latest release, not last commit; sets the order
 game: The Original Game
 platform: Nintendo 64      # optional, platform of the version it is ported from
-target: saturn             # optional, the console it runs on; dreamcast if left out. Keys are in src/consts.ts
+target: saturn             # optional, the console it runs on; dreamcast if left out. A file name from src/content/consoles/
 authors: [someone]
 stage: released            # or upcoming: announced, or still early in development
 status: Playable
@@ -56,7 +56,31 @@ technique: Dynamic recompiler # optional
 bios: required             # optional; required, optional or none
 ```
 
-The leaderboard counts by itself. The community of each console, shown there and on every port and emulator page, is in `src/communities.ts`.
+## Add a console or a community
+
+Consoles are in `src/content/consoles/`; the file name is what `target` refers to.
+
+```yaml
+name: Saturn
+order: 20                  # place in lists, lowest first
+home: true                 # optional, gives it its own sections on the home page
+```
+
+The community at the centre of each console is in `src/content/communities/`, with a one line note as the text. A console has one community. It is shown on the leaderboard, and on every port and emulator page.
+
+```md
+---
+name: SpritesMind
+url: https://gendev.spritesmind.net/forum/
+consoles: [megadrive, segacd, '32x']
+---
+
+What people find there.
+```
+
+The leaderboard counts by itself.
+
+## Images
 
 For `image`, use a screenshot of the port itself, not the original game or its box art, at most 800 pixels wide, and credit it.
 

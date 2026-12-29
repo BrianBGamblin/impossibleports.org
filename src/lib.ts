@@ -26,3 +26,21 @@ export const getEmulators = async () => (await getCollection('emulators')).sort(
 /** Ports and emulators together. */
 export const getProjects = async (): Promise<Project[]> =>
   [...(await getPorts()), ...(await getEmulators())].sort(byUpdated);
+
+export const getConsoles = async () =>
+  (await getCollection('consoles')).sort((a, b) => a.data.order - b.data.order);
+
+/** Display names by key, in display order. */
+export const getConsoleNames = async (): Promise<Record<string, string>> =>
+  Object.fromEntries((await getConsoles()).map(({ id, data }) => [id, data.name]));
+
+/** In the order of the consoles they cover. */
+export const getCommunities = async () => {
+  const order = (await getConsoles()).map(({ id }) => id);
+  const communities = await getCollection('communities');
+  const covered = communities.flatMap(({ data }) => data.consoles);
+  const twice = covered.find((key, i) => covered.indexOf(key) !== i);
+  if (twice) throw new Error(`More than one community in src/content/communities has ${twice}.`);
+  const first = (consoles: string[]) => Math.min(...consoles.map((key) => order.indexOf(key)));
+  return communities.sort((a, b) => first(a.data.consoles) - first(b.data.consoles));
+};

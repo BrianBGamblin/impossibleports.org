@@ -1,12 +1,12 @@
 ---
-import { TARGETS } from '../consts';
-import { origins, type Project } from '../lib';
+import { getConsoleNames, origins, type Project } from '../lib';
 interface Props {
   project: Project;
 }
 const { project } = Astro.props;
 const { id, data } = project;
 const from = origins(project);
+const consoles = await getConsoleNames();
 // Drawn title cards take one of these pairs from the logo, always the same one per project.
 const colors = [
   ['#862d06', '#f6530c'],
@@ -27,7 +27,7 @@ const [dark, light] = colors[[...id].reduce((h, c) => (h * 31 + c.charCodeAt(0))
   {data.image && <img src={data.image} alt="" loading="lazy" />}
   {from.length > 0 && <span class="from">{from.length > 2 ? `${from.length} systems` : from.join(' / ')}</span>}
   {!data.image && <strong>{data.title}</strong>}
-  <span class="to">{TARGETS[data.target]}</span>
+  <span class="to">{consoles[data.target]}</span>
 </div>
 
 <style>

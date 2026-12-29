@@ -4,14 +4,16 @@ import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
 import NewsCard from '../components/NewsCard.astro';
 import ProjectCard from '../components/ProjectCard.astro';
-import { HOME_EMULATORS_COUNT, HOME_NEWS_COUNT, HOME_RELEASED_COUNT, HOME_TARGETS, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION, SITE_TAGLINE, TARGETS, type Target } from '../consts';
-import { getEmulators, getNews, getPorts } from '../lib';
+import { HOME_EMULATORS_COUNT, HOME_NEWS_COUNT, HOME_RELEASED_COUNT, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION, SITE_TAGLINE } from '../consts';
+import { getConsoles, getEmulators, getNews, getPorts } from '../lib';
 
 const news = (await getNews()).slice(0, HOME_NEWS_COUNT);
 const ports = await getPorts();
 const emulators = await getEmulators();
 // One section per console and stage, like "Dreamcast" then "Upcoming Dreamcast". Empty ones are left out.
-const groups = HOME_TARGETS.map((target) => ({ target, name: TARGETS[target] }))
+const consoles = (await getConsoles()).map(({ id, data }) => ({ target: id, ...data }));
+const groups = consoles
+  .filter(({ home }) => home)
   .flatMap(({ target, name }) => [
     { target, stage: 'released', title: name, count: HOME_RELEASED_COUNT },
     { target, stage: 'upcoming', title: `Upcoming ${name}`, count: HOME_UPCOMING_COUNT },
@@ -21,9 +23,9 @@ const groups = HOME_TARGETS.map((target) => ({ target, name: TARGETS[target] }))
     ports: ports.filter((p) => p.data.target === group.target && p.data.stage === group.stage),
   }))
   .filter((group) => group.ports.length > 0);
-const others = (Object.keys(TARGETS) as Target[])
-  .filter((target) => !HOME_TARGETS.includes(target))
-  .map((target) => ({ target, count: ports.filter((p) => p.data.target === target).length }))
+const others = consoles
+  .filter(({ home }) => !home)
+  .map(({ target, name }) => ({ target, name, count: ports.filter((p) => p.data.target === target).length }))
   .filter(({ count }) => count > 0);
 ---
 
@@ -73,10 +75,10 @@ const others = (Object.keys(TARGETS) as Target[])
         <Heading level={2} text="More consoles" />
         <p class="section-sub">Impossible ports to everything else</p>
         <ul class="consoles">
-          {others.map(({ target, count }) => (
+          {others.map(({ target, name, count }) => (
             <li>
               <a href={`/catalogue/?target=${target}&show=ports`}>
-                <strong>{TARGETS[target]}</strong>
+                <strong>{name}</strong>
                 <span>
                   {count} {count === 1 ? 'port' : 'ports'} &raquo;
                 </span>

@@ -3,8 +3,7 @@ import Heading from './Heading.astro';
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import FormattedDate from './FormattedDate.astro';
-import { communityOf } from '../communities';
-import type { Project } from '../lib';
+import { getCommunities, type Project } from '../lib';
 
 /** Page of one port or emulator. The slots hold what only one of them has. */
 interface Props {
@@ -12,7 +11,7 @@ interface Props {
 }
 const { project } = Astro.props;
 const p = project.data;
-const community = communityOf(p.target);
+const community = (await getCommunities()).find(({ data }) => data.consoles.includes(p.target))?.data;
 const { Content } = await render(project);
 ---
 

@@ -1,8 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import ProjectPage from '../../components/ProjectPage.astro';
-import { TARGETS } from '../../consts';
-import { getEmulators } from '../../lib';
+import { getConsoleNames, getEmulators } from '../../lib';
 
 export const getStaticPaths = async () =>
   (await getEmulators()).map((emulator) => ({ params: { id: emulator.id }, props: { emulator } }));
@@ -12,6 +11,7 @@ interface Props {
 }
 const { emulator } = Astro.props;
 const e = emulator.data;
+const consoles = await getConsoleNames();
 const bios = { required: 'Bring your own dump', optional: 'Optional', none: 'Not required' };
 ---
 
@@ -20,7 +20,7 @@ const bios = { required: 'Bring your own dump', optional: 'Optional', none: 'Not
     <dt>Emulates</dt>
     <dd>{e.emulates.join(', ')}</dd>
     <dt>Runs on</dt>
-    <dd>{TARGETS[e.target]}</dd>
+    <dd>{consoles[e.target]}</dd>
     {e.technique && <><dt>Technique</dt><dd>{e.technique}</dd></>}
   </Fragment>
   <Fragment slot="needs">

@@ -1,7 +1,35 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
-import { TARGETS, type Target } from './consts';
+import { readdirSync } from 'node:fs';
+
+/** A console, by the name of its file. A typo in one stops the build. */
+const consoleKey = z.enum(
+  readdirSync('./src/content/consoles')
+    .filter((file) => file.endsWith('.md'))
+    .map((file) => file.slice(0, -'.md'.length)) as [string, ...string[]],
+);
+
+const consoles = defineCollection({
+  loader: glob({ base: './src/content/consoles', pattern: '**/*.md' }),
+  schema: z.object({
+    name: z.string(),
+    /** Place in lists, lowest first. */
+    order: z.number(),
+    /** Gets its own sections on the home page. The others share "More consoles". */
+    home: z.boolean().default(false),
+  }),
+});
+
+const communities = defineCollection({
+  loader: glob({ base: './src/content/communities', pattern: '**/*.md' }),
+  schema: z.object({
+    name: z.string(),
+    url: z.url(),
+    /** Consoles it is the home of. A console has one community. */
+    consoles: z.array(consoleKey).min(1),
+  }),
+});
 
 const news = defineCollection({
   loader: glob({ base: './src/content/news', pattern: '**/*.md' }),
@@ -21,7 +49,7 @@ const project = {
   /** Latest release, not last commit. For upcoming ones, the latest announcement. Sets the order. */
   updated: z.coerce.date(),
   /** Console it runs on. */
-  target: z.enum(Object.keys(TARGETS) as [Target, ...Target[]]).default('dreamcast'),
+  target: consoleKey.default('dreamcast'),
   authors: z.array(z.string()).min(1),
   /** upcoming = announced, or still early in development. */
   stage: z.enum(['released', 'upcoming']),
@@ -73,4 +101,4 @@ const emulators = defineCollection({
   }),
 });
 
-export const collections = { news, ports, emulators };
+export const collections = { consoles, communities, news, ports, emulators };
