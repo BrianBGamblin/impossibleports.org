@@ -3,6 +3,7 @@ title: "Nintendo DS Core"
 description: "A Nintendo DS core for the Analogue Pocket."
 updated: 2026-12-24
 emulates: ["Nintendo DS"]
+plays: all
 target: analoguepocket
 authors: [guardiansoul]
 stage: released

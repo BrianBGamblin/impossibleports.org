@@ -3,7 +3,7 @@ import Heading from './Heading.astro';
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import FormattedDate from './FormattedDate.astro';
-import { getCommunities, getProfiles, type Project } from '../lib';
+import { getCommunities, getConsoleNames, getEmulations, getProfiles, hosts, type Project } from '../lib';
 
 /** Page of one port or emulator. The slots hold what only one of them has. */
 interface Props {
@@ -13,6 +13,10 @@ const { project } = Astro.props;
 const p = project.data;
 const community = (await getCommunities()).find(({ data }) => data.consoles.includes(p.target))?.data;
 const profiles = await getProfiles();
+const names = await getConsoleNames();
+const emulations = await getEmulations();
+const under = emulations.filter(({ port }) => project.collection === 'ports' && port.id === project.id);
+const plays = project.collection === 'emulators' ? emulations.filter(({ emulator }) => emulator.id === project.id) : [];
 const { Content } = await render(project);
 ---
 
@@ -47,6 +51,23 @@ const { Content } = await render(project);
       {community && <><dt>Community</dt><dd><a href={community.url}>{community.name}</a></dd></>}
     </dl>
     <Content />
+    {under.length > 0 && (
+      <>
+        <Heading level={2} text="Also runs under" />
+        <p>
+          {under.map(({ emulator }, i) => (
+            <Fragment>{i > 0 && ', '}<a href={`/emulators/${emulator.id}/`}>{emulator.data.title}</a> ({hosts(emulator).map((key) => names[key]).join(', ')})</Fragment>
+          ))}
+        </p>
+      </>
+    )}
+    {plays.length > 0 && (
+      <>
+        <Heading level={2} text="Runs these ports" />
+        {'plays' in p && p.plays === 'all' && <p class="muted">It rebuilds the console itself, so every released port is taken to run. They have not all been tried.</p>}
+        <p>{plays.map(({ port }, i) => <Fragment>{i > 0 && ', '}<a href={`/ports/${port.id}/`}>{port.data.title}</a></Fragment>)}</p>
+      </>
+    )}
     {p.youtube.length > 0 && (
       <>
         <Heading level={2} text="Videos" />

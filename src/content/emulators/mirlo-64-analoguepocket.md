@@ -3,6 +3,7 @@ title: "MIRLO 64"
 description: "A Nintendo 64 core built to fit the Analogue Pocket."
 updated: 2026-11-28
 emulates: ["Nintendo 64"]
+plays: [halo-combat-evolved-n64]
 target: analoguepocket
 authors: [tortugaveloz]
 stage: released

@@ -16,7 +16,7 @@ const communities = [
 ].sort((a, b) => a[1].localeCompare(b[1], 'en', { sensitivity: 'base' }));
 const count = ({ works }: Profile) =>
   ['ports', 'emulators']
-    .map((kind) => tally(works.filter(({ collection }) => collection === kind).map(() => ({ kind, target: '', platforms: [] }))).split(' across')[0])
+    .map((kind) => tally(works.filter(({ collection }) => collection === kind).map(() => ({ kind, hosts: [], platforms: [] }))).split(' across')[0])
     .filter(Boolean)
     .join(' and ');
 const index = ({ author, works, teams }: Profile) =>

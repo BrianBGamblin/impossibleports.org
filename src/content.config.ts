@@ -12,11 +12,14 @@ const keyOf = (folder: string) => {
 };
 const consoleKey = keyOf('consoles');
 const authorKey = keyOf('authors');
+const portKey = keyOf('ports');
 
 const consoles = defineCollection({
   loader: glob({ base: './src/content/consoles', pattern: '**/*.md' }),
   schema: z.object({
     name: z.string(),
+    /** Other names that emulators have for it, or for the models that share its ports. */
+    aka: z.array(z.string()).default([]),
     /** Place in lists, lowest first. */
     order: z.number(),
     /** Gets its own sections on the home page. The others share "More consoles". */
@@ -78,6 +81,8 @@ const project = {
   updated: z.coerce.date(),
   /** Console it runs on. */
   target: consoleKey.default('dreamcast'),
+  /** Other consoles and arcade boards that it, or a build of it, has been shown to run on. */
+  alsoOn: z.array(consoleKey).default([]),
   /** Files in src/content/authors, with what they did if it is not the whole thing. */
   authors: z
     .array(
@@ -130,6 +135,13 @@ const emulators = defineCollection({
     ...project,
     /** Systems it emulates. */
     emulates: z.array(z.string()).min(1),
+    /**
+     * Listed ports it has been shown to run, which then count for its console too. "all" is for pure
+     * FPGA cores, which rebuild the console itself: every released port for the systems it runs.
+     */
+    plays: z.union([z.literal('all'), z.array(portKey)]).default([]),
+    /** Ports that are known not to work, when it plays "all". */
+    playsNot: z.array(portKey).default([]),
     /** How it works, like "Dynamic recompiler". */
     technique: z.string().optional(),
     /** Does it need a BIOS dump? Leave out if the author has not said. */

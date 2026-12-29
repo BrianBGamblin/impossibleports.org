@@ -5,7 +5,7 @@ import Logo from '../components/Logo.astro';
 import NewsCard from '../components/NewsCard.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import { HOME_EMULATORS_COUNT, HOME_NEWS_COUNT, HOME_RELEASED_COUNT, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION, SITE_TAGLINE } from '../consts';
-import { getConsoles, getEmulators, getNews, getPorts } from '../lib';
+import { getConsoles, getEmulators, getNews, getPorts, hosts } from '../lib';
 
 const news = (await getNews()).slice(0, HOME_NEWS_COUNT);
 const ports = await getPorts();
@@ -20,12 +20,12 @@ const groups = consoles
   ])
   .map((group) => ({
     ...group,
-    ports: ports.filter((p) => p.data.target === group.target && p.data.stage === group.stage),
+    ports: ports.filter((p) => hosts(p).includes(group.target) && p.data.stage === group.stage),
   }))
   .filter((group) => group.ports.length > 0);
 const others = consoles
   .filter(({ home }) => !home)
-  .map(({ target, name }) => ({ target, name, count: ports.filter((p) => p.data.target === target).length }))
+  .map(({ target, name }) => ({ target, name, count: ports.filter((p) => hosts(p).includes(target)).length }))
   .filter(({ count }) => count > 0);
 ---
 

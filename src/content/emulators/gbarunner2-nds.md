@@ -3,6 +3,7 @@ title: "GBARunner2"
 description: "Runs Game Boy Advance games from the SD card on a DS or DSi."
 updated: 2020-08-12
 emulates: ["Game Boy Advance"]
+plays: [balatro-gba]
 target: "nds"
 authors: [gericom]
 stage: released

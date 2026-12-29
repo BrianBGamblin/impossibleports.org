@@ -11,6 +11,7 @@ authors:
     role: "Original Nester"
   - id: scherzo
     role: "NesterDC Special Edition"
+alsoOn: [naomi2]
 stage: released
 status: "7.1 (2002); Special Edition (2005)"
 basedOn: "Nester by Darren Ranalli"
@@ -26,3 +27,5 @@ imageCredit:
 NesterDC began as Ken Friece's port of Nester and was taken over by Takayama Fumihiko in late 2001. Version 7.1 has optimised CPU and PPU emulation, compressed VMU saves and save states, Game Genie codes and up to four players. Disk System games need a user-supplied disksys.rom; cartridge games need no BIOS.
 
 The NesterDC 7.1 readme states "almost fullspeed emulation".
+
+0skarzer0 [rebuilt the Special Edition](https://github.com/0skarzer0/dc2naomi) for NAOMI, and it runs on a NAOMI 2 arcade board.

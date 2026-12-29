@@ -4,13 +4,13 @@ import Heading from '../components/Heading.astro';
 import Base from '../layouts/Base.astro';
 import { LINKS } from '../consts';
 import { rank, score } from '../leaderboard';
-import { getCommunities, getConsoleNames, getEmulators, getPorts } from '../lib';
+import { getCommunities, getConsoleNames, getEmulations, getEmulators, getPorts } from '../lib';
 
 const consoles = await getConsoleNames();
 const communities = await Promise.all(
   (await getCommunities()).map(async (community) => ({ ...community.data, Note: (await render(community)).Content })),
 );
-const ranked = rank(score([...(await getPorts()), ...(await getEmulators())])).map((r) => ({
+const ranked = rank(score([...(await getPorts()), ...(await getEmulators())], await getEmulations())).map((r) => ({
   ...r,
   name: consoles[r.target],
 }));
@@ -21,6 +21,7 @@ const rows = [
   ['released', 'Released ports'],
   ['upcoming', 'Upcoming ports'],
   ['emulators', 'Emulators and cores'],
+  ['emulated', 'Ports under emulation'],
   ['total', 'Total'],
 ] as const;
 const [first, second] = ranked;
@@ -32,7 +33,7 @@ const sides = [first, second];
   description="Which console has the most impossible ports and emulators? The leaderboard, a head to head, and where each community meets."
 >
   <Heading level={1} text="Console vs Console" />
-  <p class="section-sub">Every port and emulator listed here is a point for the console it runs on</p>
+  <p class="section-sub">A point for every port and emulator that runs on a console, and for every port that its emulators run</p>
 
   <section>
     <Heading level={2} text="Head to head" />
@@ -70,6 +71,7 @@ const sides = [first, second];
     <Heading level={2} text="Leaderboard" />
     <p class="section-sub">
       <span class="key ports"></span> Ports <span class="key emulators"></span> Emulators and cores
+      <span class="key emulated"></span> Ports under emulation
     </p>
     <table class="board">
       <thead>
@@ -78,12 +80,13 @@ const sides = [first, second];
           <th scope="col">Console</th>
           <th scope="col" class="number">Ports</th>
           <th scope="col" class="number">Emulators</th>
+          <th scope="col" class="number">Emulated</th>
           <th scope="col" class="number">Total</th>
         </tr>
       </thead>
       <tbody>
         {
-          ranked.map(({ rank, target, name, ports, emulators, total }) => (
+          ranked.map(({ rank, target, name, ports, emulators, emulated, total }) => (
             <tr>
               <td class="rank">{rank}</td>
               <th scope="row">
@@ -91,17 +94,19 @@ const sides = [first, second];
                 <span class="bars" style={`width: ${(100 * total) / most}%`}>
                   <span class="ports" style={`flex: ${ports}`} />
                   <span class="emulators" style={`flex: ${emulators}`} />
+                  <span class="emulated" style={`flex: ${emulated}`} />
                 </span>
               </th>
               <td class="number">{ports ? <a href={`/catalogue/?target=${target}&show=ports`}>{ports}</a> : 0}</td>
               <td class="number">{emulators ? <a href={`/catalogue/?target=${target}&show=emulators`}>{emulators}</a> : 0}</td>
+              <td class="number">{emulated}</td>
               <td class="number">{total}</td>
             </tr>
           ))
         }
       </tbody>
     </table>
-    <p class="muted small">Same total: more ports wins. It only counts what is listed here, so a missing port is a missing point. <a href={LINKS.discord}>Tell us on Discord</a>, or <a href={LINKS.repo}>open a Pull Request</a>.</p>
+    <p class="muted small">Same total: more ports wins. Emulated ports are those shown to run under an emulator listed for the console; pure FPGA cores rebuild the console itself, so they are taken to run every released port. It only counts what is listed here, so a missing port is a missing point. <a href={LINKS.discord}>Tell us on Discord</a>, or <a href={LINKS.repo}>open a Pull Request</a>.</p>
   </section>
 
   <section>
@@ -138,7 +143,7 @@ const sides = [first, second];
     document.querySelector('#name-a')!.textContent = a.name;
     document.querySelector('#name-b')!.textContent = b.name;
     for (const row of document.querySelectorAll<HTMLElement>('.duel [data-key]')) {
-      const key = row.dataset.key as 'ports' | 'released' | 'upcoming' | 'emulators' | 'total';
+      const key = row.dataset.key as 'ports' | 'released' | 'upcoming' | 'emulators' | 'emulated' | 'total';
       const [left, right] = row.querySelectorAll('td');
       left.textContent = String(a[key]);
       right.textContent = String(b[key]);
@@ -248,12 +253,16 @@ const sides = [first, second];
   .emulators {
     background: var(--blue);
   }
+  .emulated {
+    background: var(--peach);
+  }
   .key {
     display: inline-block;
     width: 0.8em;
     height: 0.8em;
   }
-  .key.emulators {
+  .key.emulators,
+  .key.emulated {
     margin-left: 0.75rem;
   }
   .community {
@@ -267,6 +276,18 @@ const sides = [first, second];
   }
   .small {
     font-size: 0.85rem;
+  }
+  @media (max-width: 480px) {
+    .board tr > * {
+      padding: 0.5rem 0.2rem;
+    }
+    .board thead th {
+      font-size: 0.65rem;
+    }
+    .board tbody th {
+      width: auto;
+      font-size: 0.95rem;
+    }
   }
   .visually-hidden {
     position: absolute;

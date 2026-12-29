@@ -3,6 +3,7 @@ title: "PlayStation Core"
 description: "A PlayStation core for the Analogue Pocket, based on the MiSTer PSX core."
 updated: 2026-12-25
 emulates: ["PlayStation"]
+plays: all
 target: analoguepocket
 authors:
   - guardiansoul
