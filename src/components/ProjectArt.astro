@@ -1,11 +1,13 @@
 ---
-import type { CollectionEntry } from 'astro:content';
 import { TARGETS } from '../consts';
+import { origins, type Project } from '../lib';
 interface Props {
-  port: CollectionEntry<'ports'>;
+  project: Project;
 }
-const { id, data } = Astro.props.port;
-// Drawn title cards take one of these pairs from the logo, always the same one per port.
+const { project } = Astro.props;
+const { id, data } = project;
+const from = origins(project);
+// Drawn title cards take one of these pairs from the logo, always the same one per project.
 const colors = [
   ['#862d06', '#f6530c'],
   ['#2a3372', '#667af2'],
@@ -23,7 +25,7 @@ const [dark, light] = colors[[...id].reduce((h, c) => (h * 31 + c.charCodeAt(0))
   aria-hidden="true"
 >
   {data.image && <img src={data.image} alt="" loading="lazy" />}
-  {data.platform && <span class="from">{data.platform}</span>}
+  {from.length > 0 && <span class="from">{from.length > 2 ? `${from.length} systems` : from.join(' / ')}</span>}
   {!data.image && <strong>{data.title}</strong>}
   <span class="to">{TARGETS[data.target]}</span>
 </div>

@@ -2,12 +2,13 @@
 import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
 import NewsCard from '../components/NewsCard.astro';
-import PortCard from '../components/PortCard.astro';
-import { HOME_NEWS_COUNT, HOME_RELEASED_COUNT, HOME_TARGETS, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION, SITE_TAGLINE, TARGETS, type Target } from '../consts';
-import { getNews, getPorts } from '../lib';
+import ProjectCard from '../components/ProjectCard.astro';
+import { HOME_EMULATORS_COUNT, HOME_NEWS_COUNT, HOME_RELEASED_COUNT, HOME_TARGETS, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION, SITE_TAGLINE, TARGETS, type Target } from '../consts';
+import { getEmulators, getNews, getPorts } from '../lib';
 
 const news = (await getNews()).slice(0, HOME_NEWS_COUNT);
 const ports = await getPorts();
+const emulators = await getEmulators();
 // One section per console and stage, like "Dreamcast" then "Upcoming Dreamcast". Empty ones are left out.
 const groups = HOME_TARGETS.map((target) => ({ target, name: TARGETS[target] }))
   .flatMap(({ target, name }) => [
@@ -51,7 +52,7 @@ const others = (Object.keys(TARGETS) as Target[])
         <p class="section-sub">Most recently updated first</p>
         <ul class="grid">
           {group.ports.slice(0, group.count).map((port) => (
-            <PortCard port={port} />
+            <ProjectCard project={port} />
           ))}
           <li class="all">
             <a href={`/ports/?target=${group.target}&stage=${group.stage}`}>
@@ -81,6 +82,27 @@ const others = (Object.keys(TARGETS) as Target[])
               </a>
             </li>
           ))}
+        </ul>
+      </section>
+    )
+  }
+  {
+    emulators.length > 0 && (
+      <section>
+        <h2>Emulators</h2>
+        <p class="section-sub">Consoles running other consoles, most recently updated first</p>
+        <ul class="grid">
+          {emulators.slice(0, HOME_EMULATORS_COUNT).map((emulator) => (
+            <ProjectCard project={emulator} showStage />
+          ))}
+          <li class="all">
+            <a href="/emulators/">
+              <strong>Show all</strong>
+              <span>
+                {emulators.length} {emulators.length === 1 ? 'emulator' : 'emulators'} &raquo;
+              </span>
+            </a>
+          </li>
         </ul>
       </section>
     )
