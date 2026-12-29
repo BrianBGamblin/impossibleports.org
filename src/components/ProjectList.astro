@@ -1,11 +1,11 @@
 ---
 import ProjectCard from './ProjectCard.astro';
-import { TARGETS } from '../consts';
-import { getProjects, origins, type Project } from '../lib';
+import { getConsoleNames, getProjects, origins, type Project } from '../lib';
 import { buildIndex } from '../search';
 
 /** Every port and emulator, searchable and filterable. */
 const projects = await getProjects();
+const consoles = await getConsoleNames();
 const shows = [
   ['', 'All'],
   ['emulators', 'All emulators'],
@@ -19,7 +19,7 @@ const index = (project: Project) => {
   const { data, body } = project;
   return JSON.stringify(
     buildIndex(
-      [data.title, 'game' in data ? data.game : '', ...origins(project), TARGETS[data.target]],
+      [data.title, 'game' in data ? data.game : '', ...origins(project), consoles[data.target]],
       [
         data.description,
         data.status,
@@ -62,7 +62,7 @@ const index = (project: Project) => {
   </label>
 </form>
 <p class="muted" id="count" role="status">{projects.length} ports and emulators</p>
-<ul class="grid" id="projects" data-consoles={JSON.stringify(TARGETS)}>
+<ul class="grid" id="projects" data-consoles={JSON.stringify(consoles)}>
   {
     projects.map((project) => (
       <ProjectCard
