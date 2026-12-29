@@ -22,8 +22,6 @@ const consoles = defineCollection({
     aka: z.array(z.string()).default([]),
     /** Place in lists, lowest first. */
     order: z.number(),
-    /** Gets its own sections on the home page. The others share "More consoles". */
-    home: z.boolean().default(false),
   }),
 });
 

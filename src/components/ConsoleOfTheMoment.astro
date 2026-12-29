@@ -1,0 +1,110 @@
+---
+import Heading from './Heading.astro';
+import { getCommunities, getConsoles, getProfiles, getProjects, getRanking, hosts } from '../lib';
+
+/** A banner for one console, picked at random on every visit. All are on the page; one is shown. */
+const projects = await getProjects();
+const profiles = [...(await getProfiles()).values()];
+const communities = await getCommunities();
+const ranking = await getRanking();
+const count = (n: number, name: string) => `${n} ${name}${n === 1 ? '' : 's'}`;
+const consoles = (await getConsoles())
+  .map(({ id, data }) => {
+    const mine = projects.filter((project) => hosts(project).includes(id));
+    const ports = mine.filter(({ collection }) => collection === 'ports').length;
+    const authors = profiles.filter(({ consoles }) => consoles.includes(id)).length;
+    const community = communities.find(({ data }) => data.consoles.includes(id))?.data;
+    const links = [
+      ports > 0 && [count(ports, 'port'), `/catalogue/?target=${id}&show=ports`],
+      mine.length > ports && [count(mine.length - ports, 'emulator'), `/catalogue/?target=${id}&show=emulators`],
+      authors > 0 && [count(authors, 'author'), `/authors/?console=${id}`],
+      community && [community.name, community.url],
+    ].filter((link) => Array.isArray(link));
+    const rank = ranking.find(({ target }) => target === id)?.rank;
+    // Against the best one, or the second best if it is the best.
+    const rival = ranking.find(({ target }) => target !== id);
+    return { id, name: data.name, latest: mine.find(({ data }) => data.stage === 'released') ?? mine[0], links, rank, rival };
+  })
+  .filter(({ latest }) => latest);
+---
+
+<section>
+  <Heading level={2} text="Console of the moment" />
+  <div id="moment">
+    {
+      consoles.map(({ id, name, latest, links, rank, rival }, i) => (
+        <div class="banner" hidden={i > 0}>
+          {latest.data.image && <img src={latest.data.image} alt="" loading="lazy" />}
+          <div>
+            <strong>{name}</strong>
+            <p>
+              Number {rank} on the <a href="/leaderboard/">leaderboard</a>. Latest:{' '}
+              <a href={`/${latest.collection}/${latest.id}/`}>{latest.data.title}</a>
+            </p>
+            <p class="links">
+              {links.map(([text, href]) => <a href={href}>{text}</a>)}
+              {rival && <a href={`/leaderboard/?a=${id}&b=${rival.target}`}>vs {rival.name}</a>}
+            </p>
+          </div>
+        </div>
+      ))
+    }
+  </div>
+  <script is:inline>
+    // Runs before the page is drawn, so the banner does not change in front of the visitor.
+    {
+      const banners = document.getElementById('moment').children;
+      banners[0].hidden = true;
+      banners[Math.floor(Math.random() * banners.length)].hidden = false;
+    }
+  </script>
+</section>
+
+<style>
+  .banner {
+    display: flex;
+    align-items: stretch;
+    min-height: 130px;
+    background: var(--panel);
+    border: 1px solid var(--orange);
+  }
+  img {
+    flex: 0 0 34%;
+    width: 34%;
+    max-height: 170px;
+    object-fit: cover;
+  }
+  .banner > div {
+    padding: 0.9rem 1.1rem;
+    align-self: center;
+    min-width: 0;
+  }
+  strong {
+    font: 1.7rem/1.2 var(--slab);
+  }
+  p {
+    margin: 0.35rem 0 0;
+    font-size: 0.9rem;
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.7rem;
+  }
+  .links a {
+    padding: 0.3rem 0.6rem;
+    background: #3a1605;
+    font-size: 0.8rem;
+    text-decoration: none;
+  }
+  .links a:hover {
+    background: var(--orange);
+    color: #000;
+  }
+  @media (max-width: 480px) {
+    img {
+      display: none;
+    }
+  }
+</style>

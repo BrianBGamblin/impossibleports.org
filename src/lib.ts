@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { rank, score } from './leaderboard';
 
 /** Anything listed by console: a port or an emulator. */
 export type Project = CollectionEntry<'ports' | 'emulators'>;
@@ -157,3 +158,9 @@ export const entryOf = (project: Project) => ({
   hosts: hosts(project),
   platforms: origins(project),
 });
+
+/** The consoles by how much they run, best first. */
+export const getRanking = async () => {
+  const names = await getConsoleNames();
+  return rank(score(await getProjects(), await getEmulations())).map((r) => ({ ...r, name: names[r.target] }));
+};

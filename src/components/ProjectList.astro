@@ -10,6 +10,8 @@ const consoles = await getConsoleNames();
 const profiles = await getProfiles();
 const shows = [
   ['', 'All'],
+  ['released', 'All released'],
+  ['upcoming', 'All upcoming'],
   ['emulators', 'All emulators'],
   ['released-emulators', 'Released emulators'],
   ['upcoming-emulators', 'Upcoming emulators'],
@@ -122,10 +124,11 @@ const index = (project: Project) => {
     name: (a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }),
   };
 
-  // "released-ports" is a stage and a kind, "ports" only a kind, and "" (all) neither.
+  // "released-ports" is a stage and a kind, "ports" only a kind, "released" only a stage, "" (all) neither.
   const split = (show: string) => {
-    const [kind, stage] = show.split('-').reverse();
-    return { kind, stage };
+    const parts = show.split('-');
+    const find = (...options: string[]) => options.find((option) => parts.includes(option)) ?? '';
+    return { kind: find('ports', 'emulators'), stage: find('released', 'upcoming') };
   };
 
   /** Offers only the consoles and systems that the shown kind has. */

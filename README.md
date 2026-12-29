@@ -95,7 +95,6 @@ Consoles are in `src/content/consoles/`; the file name is what `target` refers t
 ```yaml
 name: Saturn
 order: 20                  # place in lists, lowest first
-home: true                 # optional, gives it its own sections on the home page
 ```
 
 The community at the centre of each console is in `src/content/communities/`, with a one line note as the text. A console has one community. Leave out `consoles` for a general one, which only shows on author pages. The others are shown on the leaderboard, and on every port and emulator page.
