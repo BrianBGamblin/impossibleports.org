@@ -1,0 +1,4 @@
+---
+name: "NovaSquirrel"
+github: "NovaSquirrel"
+---
