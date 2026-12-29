@@ -1,0 +1,4 @@
+---
+name: "solmare"
+kind: team
+---
