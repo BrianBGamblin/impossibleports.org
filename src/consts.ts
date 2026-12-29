@@ -35,6 +35,7 @@ export const TARGETS = {
   m64: 'ModRetro M64',
   analogue3d: 'Analogue 3D',
   chromatic: 'ModRetro Chromatic',
+  tangconsole: 'Tang Console',
 } as const;
 
 export type Target = keyof typeof TARGETS;
