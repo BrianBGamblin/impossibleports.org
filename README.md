@@ -50,11 +50,13 @@ Longer description.
 Emulators that run on a console go in `src/content/emulators/`, in the same format, one PR each. Leave out `game`, `platform`, `ownFiles` and `onlineBuilder`, and add:
 
 ```yaml
-emulates: [Sega Saturn]    # the systems it runs
+emulates: [Saturn]         # the systems it runs
 target: dreamcast          # the console it runs on
 technique: Dynamic recompiler # optional
 bios: required             # optional; required, optional or none
 ```
+
+The leaderboard counts by itself.
 
 For `image`, use a screenshot of the port itself, not the original game or its box art, at most 800 pixels wide, and credit it.
 
