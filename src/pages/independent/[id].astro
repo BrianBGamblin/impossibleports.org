@@ -1,0 +1,14 @@
+---
+import { getCollection } from 'astro:content';
+import OriginalPage from '../../components/OriginalPage.astro';
+import type { Original } from '../../lib';
+
+export const getStaticPaths = async () =>
+  (await getCollection('independent')).map((project) => ({ params: { id: project.id }, props: { project } }));
+
+interface Props {
+  project: Original;
+}
+---
+
+<OriginalPage project={Astro.props.project} />

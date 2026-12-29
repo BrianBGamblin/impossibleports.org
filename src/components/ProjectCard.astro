@@ -18,6 +18,6 @@ const { project, showStage = false, note, ...attrs } = Astro.props;
   <ProjectArt slot="art" project={project} />
   {showStage && project.data.stage === 'upcoming' && <span class="badge">Upcoming</span>}
   {note && <p>{note}</p>}
-  <p class="muted">Updated <FormattedDate date={project.data.updated} /></p>
+  <p class="muted">Updated <FormattedDate date={project.data.updated} only={project.data.updatedIn} /></p>
   <p>{project.data.description}</p>
 </Card>

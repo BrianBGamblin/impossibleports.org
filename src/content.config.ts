@@ -81,12 +81,14 @@ const news = defineCollection({
   }),
 });
 
-/** Fields that ports and emulators share. */
+/** Fields that everything in the catalogue shares. */
 const project = {
   title: z.string(),
   description: z.string(),
   /** Latest release, not last commit. For upcoming ones, the latest announcement. Sets the order. */
   updated: z.coerce.date(),
+  /** Set when only the month or the year is known. The date is then its first day. */
+  updatedIn: z.enum(['month', 'year']).optional(),
   /** Console it runs on. */
   target: consoleKey.default('dreamcast'),
   /** Other consoles and arcade boards that it, or a build of it, has been shown to run on. */
@@ -106,6 +108,8 @@ const project = {
   basedOn: z.string().optional(),
   source: z.url().optional(),
   website: z.url().optional(),
+  /** An article about it, for when it has no page of its own. */
+  coverage: z.url().optional(),
   /** Up to 3 videos. Put the author's own first, then press coverage. */
   youtube: z
     .array(
@@ -157,4 +161,32 @@ const emulators = defineCollection({
   }),
 });
 
-export const collections = { authors, consoles, communities, news, ports, emulators };
+/** Fields that homebrew and independent releases share. */
+const original = {
+  ...project,
+  type: z.enum(['game', 'utility']),
+  /** Like "Shoot 'em up" or "Music tracker". */
+  genre: z.string().optional(),
+  /** What it is built with, like KallistiOS. */
+  sdk: z.string().optional(),
+  /** Can it be had for free? Leave out if the author has not said. */
+  free: z.boolean().optional(),
+};
+
+/** Original games and utilities by the community. */
+const homebrew = defineCollection({
+  loader: glob({ base: './src/content/homebrew', pattern: '**/*.md' }),
+  schema: z.object(original),
+});
+
+/** Published without the console maker's official SDK. The publisher is an author with that role. */
+const independent = defineCollection({
+  loader: glob({ base: './src/content/independent', pattern: '**/*.md' }),
+  schema: z.object({
+    ...original,
+    /** What it came out on. */
+    media: z.array(z.enum(['cartridge', 'disc', 'download'])).default([]),
+  }),
+});
+
+export const collections = { authors, consoles, communities, news, ports, emulators, homebrew, independent };

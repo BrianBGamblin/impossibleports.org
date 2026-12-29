@@ -1,0 +1,28 @@
+---
+import ProjectPage from './ProjectPage.astro';
+import { getConsoleNames, madeFor, type Original } from '../lib';
+
+/** Page of a homebrew or independent release. */
+interface Props {
+  project: Original;
+}
+const { project } = Astro.props;
+const consoles = await getConsoleNames();
+const p = project.data;
+const media = { cartridge: 'Cartridge', disc: 'Disc', download: 'Download' };
+---
+
+<ProjectPage project={project}>
+  <Fragment slot="about">
+    <dt>Kind</dt>
+    <dd>{project.collection === 'homebrew' ? 'Homebrew' : 'Independently published'} {p.type}</dd>
+    {p.genre && <><dt>Genre</dt><dd>{p.genre}</dd></>}
+    <dt>Runs on</dt>
+    <dd>{madeFor(project).map((key) => consoles[key]).join(', ')}</dd>
+    {'media' in p && p.media.length > 0 && <><dt>Released on</dt><dd>{p.media.map((m) => media[m]).join(', ')}</dd></>}
+    {p.sdk && <><dt>Built with</dt><dd>{p.sdk}</dd></>}
+  </Fragment>
+  <Fragment slot="needs">
+    {p.free !== undefined && <><dt>Price</dt><dd>{p.free ? 'Free' : 'Paid'}</dd></>}
+  </Fragment>
+</ProjectPage>

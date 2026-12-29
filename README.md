@@ -59,6 +59,37 @@ plays: [some-port]         # optional, listed ports it has been shown to run; "a
 playsNot: [other-port]     # optional, exceptions to "all"
 ```
 
+## Add homebrew or an independent release
+
+- **Homebrew**, in `src/content/homebrew/`: original games and utilities by the community.
+- **Independently published**, in `src/content/independent/`: games sold or published without the console maker's official SDK or licence, after the console's commercial life. If a homebrew game got such a release, it goes here only.
+
+Ports of existing games go with the ports, and emulators with the emulators. Not for us: ROM hacks, bootlegs, and unlicensed games from the console's own commercial era.
+
+The format is that of a port, one PR each. Leave out `game`, `platform`, `ownFiles` and `onlineBuilder`, and add:
+
+```yaml
+type: game                 # or utility
+genre: Shoot 'em up        # optional
+sdk: KallistiOS            # optional, what it is built with
+free: true                 # optional
+coverage: https://example.com/article # optional, an article, when there is no page of its own
+media: [disc, download]    # optional, independent releases only; cartridge, disc or download
+authors:
+  - someone
+  - id: some-publisher
+    role: Publisher
+```
+
+They are listed for each console and on author pages, but do not score on the leaderboard.
+
+If only the month or the year of the latest release is known, use its first day and say so. This works for everything in the catalogue:
+
+```yaml
+updated: 2007-01-01
+updatedIn: year            # or month
+```
+
 ## Add an author
 
 People and teams are in `src/content/authors/`; the file name is what `authors` refers to, and becomes the URL. Everything else on their page follows from the other files: what they made, who they work with, their consoles, and the members of a team.

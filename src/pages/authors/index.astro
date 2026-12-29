@@ -5,7 +5,7 @@ import Base from '../../layouts/Base.astro';
 import { LINKS } from '../../consts';
 import { getConsoleNames, getProfiles, type Profile } from '../../lib';
 import { buildIndex } from '../../search';
-import { tally } from '../../tally';
+import { amounts } from '../../tally';
 
 // Most listed first, then by name.
 const profiles = [...(await getProfiles()).values()].sort((a, b) => b.works.length - a.works.length);
@@ -14,11 +14,7 @@ const consoles = Object.entries(names).filter(([key]) => profiles.some((p) => p.
 const communities = [
   ...new Map(profiles.flatMap((p) => p.communities).map(({ community }) => [community.id, community.data.name])),
 ].sort((a, b) => a[1].localeCompare(b[1], 'en', { sensitivity: 'base' }));
-const count = ({ works }: Profile) =>
-  ['ports', 'emulators']
-    .map((kind) => tally(works.filter(({ collection }) => collection === kind).map(() => ({ kind, hosts: [], platforms: [] }))).split(' across')[0])
-    .filter(Boolean)
-    .join(' and ');
+const count = ({ works }: Profile) => amounts(works.map(({ collection }) => collection));
 const index = ({ author, works, teams }: Profile) =>
   JSON.stringify(
     buildIndex([author.data.name, ...author.data.aliases], [
@@ -29,13 +25,13 @@ const index = ({ author, works, teams }: Profile) =>
   );
 ---
 
-<Base title="Authors" description="The people and teams behind the impossible ports and emulators, and where to find them.">
+<Base title="Authors" description="The people and teams behind the impossible ports, emulators and homebrew, and where to find them.">
   <Heading level={1} text="Authors" />
   <p class="section-sub">The people and teams who make all this</p>
   <form id="filters" class="filters" role="search" hidden>
     <label class="wide">
       Search
-      <input type="search" name="q" placeholder="Name, alias, team or port" autocomplete="off" />
+      <input type="search" name="q" placeholder="Name, alias, team or title" autocomplete="off" />
     </label>
     <label>
       Show

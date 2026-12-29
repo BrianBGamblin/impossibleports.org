@@ -5,7 +5,7 @@ export default defineConfig({
   site: 'https://impossibleports.org',
   trailingSlash: 'always',
   integrations: [
-    // /ports/ and /emulators/ only forward to the catalogue.
-    sitemap({ filter: (page) => !/\/(ports|emulators)\/$/.test(page) }),
+    // /ports/ and the like only forward to the catalogue.
+    sitemap({ filter: (page) => !/\/(ports|emulators|homebrew|independent)\/$/.test(page) }),
   ],
 });
