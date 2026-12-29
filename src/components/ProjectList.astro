@@ -2,6 +2,7 @@
 import ProjectCard from './ProjectCard.astro';
 import { getConsoleNames, getProjects, origins, type Project } from '../lib';
 import { buildIndex } from '../search';
+import { tally } from '../tally';
 
 /** Every port and emulator, searchable and filterable. */
 const projects = await getProjects();
@@ -61,7 +62,10 @@ const index = (project: Project) => {
     </select>
   </label>
 </form>
-<p class="muted" id="count" role="status">{projects.length} ports and emulators</p>
+<p class="muted" id="count" role="status">
+  {tally(projects.map((project) => ({ kind: project.collection, target: project.data.target, platforms: origins(project) })))}
+</p>
+<div id="only" hidden></div>
 <ul class="grid" id="projects" data-consoles={JSON.stringify(consoles)}>
   {
     projects.map((project) => (
@@ -81,10 +85,12 @@ const index = (project: Project) => {
 
 <script>
   import { matches, type Index } from '../search';
+  import { tally } from '../tally';
 
   const form = document.querySelector<HTMLFormElement>('#filters')!;
   const list = document.querySelector<HTMLUListElement>('#projects')!;
   const count = document.querySelector<HTMLElement>('#count')!;
+  const only = document.querySelector<HTMLElement>('#only')!;
   const consoles: Record<string, string> = JSON.parse(list.dataset.consoles!);
   const fields = ['q', 'show', 'target', 'platform', 'sort'] as const;
   const field = (name: string) =>
@@ -137,7 +143,6 @@ const index = (project: Project) => {
   function update() {
     const [q, show, target, platform, sort] = fields.map((name) => field(name).value);
     const { kind, stage } = split(show);
-    const shown: Record<string, number> = { ports: 0, emulators: 0 };
     for (const card of cards) {
       const visible =
         (!kind || card.kind === kind) &&
@@ -146,13 +151,57 @@ const index = (project: Project) => {
         (!platform || card.platforms.includes(platform)) &&
         matches(q, card.index);
       card.element.hidden = !visible;
-      if (visible) shown[card.kind]++;
     }
     list.append(...[...cards].sort(orders[sort]).map((card) => card.element));
-    const counts = Object.entries(shown)
-      .filter(([, n]) => n > 0)
-      .map(([name, n]) => `${n} ${n === 1 ? name.slice(0, -1) : name}`);
-    count.textContent = counts.join(' and ') || `No ${kind || 'ports or emulators'} match.`;
+    const shown = cards.filter((card) => !card.element.hidden);
+    count.textContent = tally(shown, platform) || `No ${kind || 'ports or emulators'} match.`;
+    open(shown.length === 1 ? shown[0].element : undefined);
+  }
+
+  const pages = new Map<string, HTMLElement>();
+  let wanted = '';
+
+  /** Shows the whole page of the only one left in place of its card, which stays if that fails. */
+  async function open(card?: HTMLElement) {
+    const href = card?.querySelector<HTMLAnchorElement>('a.card')?.href ?? '';
+    if (href && href === wanted) return;
+    wanted = href;
+    only.hidden = true;
+    list.hidden = false;
+    if (!href) return;
+    try {
+      if (!pages.has(href)) pages.set(href, await load(href));
+    } catch {
+      if (wanted === href) wanted = '';
+      return;
+    }
+    // The filters may have changed while it loaded.
+    if (wanted !== href) return;
+    only.replaceChildren(pages.get(href)!);
+    only.hidden = false;
+    list.hidden = true;
+  }
+
+  async function load(href: string) {
+    const response = await fetch(href);
+    if (!response.ok) throw new Error(`${response.status} for ${href}`);
+    const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+    const article = page.querySelector<HTMLElement>('main .project')!;
+    // Its chains copy links to its own page.
+    for (const chain of article.querySelectorAll('a.chain')) {
+      chain.setAttribute('href', new URL(chain.getAttribute('href')!, href).href);
+    }
+    // The catalogue has its own title, so everything in here is one level down.
+    for (const heading of article.querySelectorAll('h2, h1')) {
+      const lower = document.createElement(heading.tagName === 'H1' ? 'h2' : 'h3');
+      lower.className = heading.className;
+      lower.append(...heading.childNodes);
+      heading.replaceWith(lower);
+    }
+    const back = article.querySelector<HTMLAnchorElement>('.back a')!;
+    back.href = href;
+    back.textContent = 'Open its own page \u00bb';
+    return document.adoptNode(article);
   }
 
   // Filters live in the address, so a filtered list can be linked to.

@@ -179,3 +179,46 @@ section + section {
   font-size: 0.75rem;
   font-weight: bold;
 }
+
+/* One port or emulator: its own page, and the only one left in the catalogue. */
+.project dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1.25rem;
+  padding: 1rem;
+  background: var(--panel);
+  border: 1px solid var(--panel-edge);
+  font-size: 0.9rem;
+}
+.project dl dt {
+  color: var(--orange);
+  font-weight: bold;
+}
+.project dl dd {
+  margin: 0;
+  min-width: 0;
+}
+.project img {
+  width: 100%;
+}
+.project .videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
+  gap: 1rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+.project .videos a,
+.project .videos img {
+  display: block;
+}
+.project .videos img {
+  margin-bottom: 0.5rem;
+}
+.project .credit {
+  margin: 0;
+  font-size: 0.8rem;
+}
