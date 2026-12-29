@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { rank, score } from '../src/leaderboard.ts';
+import { byLoader } from '../src/loaders.ts';
 
 const item = (collection: string, target: string, stage = 'released', alsoOn: string[] = []) => ({
   id: '',
@@ -30,6 +31,16 @@ test('counts an emulated port once, and not where it runs natively', () => {
   const [a, b, c] = ['mister', 'mister', 'naomi'].map((target) => item('emulators', target));
   const scores = score([port, a, b, c], [a, b, c].map((emulator) => ({ port, emulator })));
   assert.deepEqual(scores.map(({ target, emulated }) => [target, emulated]), [['dreamcast', 0], ['naomi', 0], ['mister', 1]]);
+});
+
+test('takes the hosts from the caller, for consoles that load the releases of another', () => {
+  const scores = score([item('ports', 'dreamcast'), item('emulators', 'dreamcast')], [], ({ data }) => [data.target, 'naomi']);
+  assert.deepEqual(scores.map(({ target, released, emulators }) => [target, released, emulators]), [['dreamcast', 1, 1], ['naomi', 1, 1]]);
+});
+
+test('groups consoles by the program they use', () => {
+  const of = (name: string, via: string) => ({ name, via, console: 'dreamcast', url: 'https://example.com/' });
+  assert.deepEqual(byLoader([of('A', 'x'), of('B', 'y'), of('C', 'x')]).map(({ name, via }) => [name, via]), [['A, C', 'x'], ['B', 'y']]);
 });
 
 test('ranks by total, then by ports, and shares the rank on a full tie', () => {

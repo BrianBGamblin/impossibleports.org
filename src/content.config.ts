@@ -22,6 +22,16 @@ const consoles = defineCollection({
     aka: z.array(z.string()).default([]),
     /** Place in lists, lowest first. */
     order: z.number(),
+    /** Another console whose releases it runs too, and the program that makes it so. Each counts for it. */
+    runs: z
+      .object({
+        console: consoleKey,
+        via: z.string(),
+        url: z.url(),
+        /** Ports and emulators that do not work this way. */
+        except: z.array(z.union([portKey, keyOf('emulators')])).default([]),
+      })
+      .optional(),
   }),
 });
 

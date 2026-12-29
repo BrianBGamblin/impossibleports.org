@@ -3,7 +3,8 @@ import Heading from './Heading.astro';
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import FormattedDate from './FormattedDate.astro';
-import { getCommunities, getConsoleNames, getEmulations, getProfiles, hosts, type Project } from '../lib';
+import { getCommunities, getConsoleNames, getEmulations, getProfiles, hosts, loadedOn, type Project } from '../lib';
+import { byLoader } from '../loaders';
 
 /** Page of one port or emulator. The slots hold what only one of them has. */
 interface Props {
@@ -40,6 +41,7 @@ const { Content } = await render(project);
       <dt>Status</dt>
       <dd>{p.status}</dd>
       <slot name="about" />
+      {byLoader(loadedOn(project)).map(({ via, url, name }) => <><dt>On {name}</dt><dd>Yes, via <a href={url}>{via}</a></dd></>)}
       <dt>By</dt>
       <dd>
         {p.authors.map(({ id, role }, i) => (

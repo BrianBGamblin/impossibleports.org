@@ -4,7 +4,8 @@ import Heading from '../components/Heading.astro';
 import Ranking from '../components/Ranking.astro';
 import Base from '../layouts/Base.astro';
 import { LINKS } from '../consts';
-import { getCommunities, getConsoleNames, getRanking } from '../lib';
+import { getCommunities, getConsoleNames, getRanking, loaders } from '../lib';
+import { byLoader } from '../loaders';
 
 const consoles = await getConsoleNames();
 const communities = await Promise.all(
@@ -66,7 +67,7 @@ const sides = [first, second];
   <section>
     <Heading level={2} text="Leaderboard" />
     <Ranking consoles={ranked} />
-    <p class="muted small">Same total: more ports wins. Emulated ports are those shown to run under an emulator listed for the console; pure FPGA cores rebuild the console itself, so they are taken to run every released port. It only counts what is listed here, so a missing port is a missing point. <a href={LINKS.discord}>Tell us on Discord</a>, or <a href={LINKS.repo}>open a Pull Request</a>.</p>
+    <p class="muted small">Same total: more ports wins. Emulated ports are those shown to run under an emulator listed for the console; pure FPGA cores rebuild the console itself, so they are taken to run every released port. {byLoader(loaders).map(({ name, console, via, url }) => <Fragment>{consoles[console]} releases also count for {name}, which can run them via <a href={url}>{via}</a>. They have not all been tried there. </Fragment>)}It only counts what is listed here, so a missing port is a missing point. <a href={LINKS.discord}>Tell us on Discord</a>, or <a href={LINKS.repo}>open a Pull Request</a>.</p>
   </section>
 
   <section>
