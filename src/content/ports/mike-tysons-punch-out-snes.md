@@ -5,7 +5,7 @@ updated: 2025-10-12
 game: "Mike Tyson's Punch-Out!! (Nintendo, 1987)"
 platform: "NES"
 target: "snes"
-authors: ["infidelity"]
+authors: [infidelity]
 stage: released
 status: "Released"
 basedOn: "Original NES ROM code, hand-modified for SNES hardware"

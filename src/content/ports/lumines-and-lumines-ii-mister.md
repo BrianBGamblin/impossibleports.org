@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Lumines and Lumines II"
 platform: "PSP"
 target: mister
-authors: ["Tourniquet (DecompRecomp)"]
+authors: [tourniquet]
 stage: released
 status: "Released, version 0.9.4"
 basedOn: "Tourniquet's own decompilation of both US releases"

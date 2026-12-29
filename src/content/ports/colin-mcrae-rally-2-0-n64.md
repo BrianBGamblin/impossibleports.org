@@ -5,7 +5,7 @@ updated: 2026-12-21
 game: "Colin McRae Rally 2.0 (Codemasters, 2000)"
 platform: "PC"
 target: "n64"
-authors: ["ralentirunjour"]
+authors: [ralentirunjour]
 stage: released
 status: "Experimental build (F1)"
 basedOn: "OpenCMR2 and CMR2Decomp, built with libdragon"

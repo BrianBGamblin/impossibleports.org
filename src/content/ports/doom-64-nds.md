@@ -5,7 +5,7 @@ updated: 2021-11-14
 game: "Doom 64"
 platform: "Nintendo 64"
 target: "nds"
-authors: ["Samuel 'Kaiser' Villarreal", "godreborn", "elhobbs"]
+authors: [samuel-kaiser-villarreal, godreborn, elhobbs]
 stage: released
 status: "Playable, unfinished (no saves)"
 basedOn: "Doom64 EX"

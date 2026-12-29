@@ -5,7 +5,7 @@ updated: 2026-12-14
 game: "Oddworld: Abe's Exoddus (1998)"
 platform: "PC"
 target: "saturn"
-authors: ["N0rt0N85"]
+authors: [n0rt0n85]
 stage: released
 status: "Experimental (Kit 2026-12-14)"
 basedOn: "R.E.L.I.V.E. (AliveTeam reverse-engineered reimplementation), SaturnRingLib"

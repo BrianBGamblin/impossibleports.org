@@ -4,7 +4,11 @@ description: "Two independent ports of the MiSTer Sega Saturn core, cut down to 
 updated: 2026-12-26
 emulates: ["Saturn"]
 target: analoguepocket
-authors: ["defgenx", "akoaysigod", "srg320 (original MiSTer core)"]
+authors:
+  - defgenx
+  - akoaysigod
+  - id: sergiy-dvodnenko
+    role: "Original MiSTer core"
 stage: released
 status: "Early versions: defgenx v0.1.12 and akoaysigod v0.1.6"
 basedOn: "Saturn_MiSTer by Sergiy Dvodnenko (srg320) and contributors"

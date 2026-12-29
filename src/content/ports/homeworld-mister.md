@@ -5,7 +5,10 @@ updated: 2026-12-24
 game: "Homeworld"
 platform: "PC"
 target: mister
-authors: ["Pinedra Collection", "Gardens of Kadesh contributors (engine)"]
+authors:
+  - pinedra-collection
+  - id: gardens-of-kadesh
+    role: "Engine"
 stage: released
 status: "Released in Pinedra Collection, version 0.1.2"
 basedOn: "Gardens of Kadesh, the HomeworldSDL fork of Relic's released source"

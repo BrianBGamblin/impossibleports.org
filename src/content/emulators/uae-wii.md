@@ -4,7 +4,7 @@ description: "A port of the E-UAE Amiga emulator to the Wii."
 updated: 2015-07-01
 emulates: ["Amiga"]
 target: "wii"
-authors: ["Simon Kagstrom", "Fabio Olimpieri (Oibaf)"]
+authors: [simon-kagstrom, fabio-olimpieri]
 stage: released
 status: "Version 12, no later release"
 basedOn: "E-UAE 0.8.29"

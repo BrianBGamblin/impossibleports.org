@@ -5,7 +5,7 @@ updated: 2026-07-19
 game: "Commander Keen 4-6: Goodbye, Galaxy! / Aliens Ate My Babysitter! (id Software, 1991)"
 platform: "PC"
 target: "nes"
-authors: ["Ronald Stoner (rstoner)"]
+authors: [ronald-stoner]
 stage: released
 status: "Demo (Keen 4 world map + 4 stages)"
 basedOn: "Clean-room reimplementation of the Keen Galaxy engine; data converted from the DOS game files"

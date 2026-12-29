@@ -5,7 +5,7 @@ updated: 2026-03-06
 game: "Celeste Classic"
 platform: "PICO-8"
 target: saturn
-authors: ["En83"]
+authors: [en83]
 stage: "released"
 status: "v1.01"
 basedOn: "lemon32767's ccleste (C/SDL)"

@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "Halo: Combat Evolved"
 platform: "Xbox"
 target: "psp"
-authors: ["Toasted Dumpling (toasteddumpling1357)"]
+authors: [toasted-dumpling]
 stage: released
 status: "Multiplayer beta 1.0.1"
 basedOn: "Own from-scratch engine (Rust)"

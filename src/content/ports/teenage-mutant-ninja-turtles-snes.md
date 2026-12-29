@@ -5,7 +5,7 @@ updated: 2025-11-10
 game: "Teenage Mutant Ninja Turtles (Konami/Ultra, 1989)"
 platform: "NES"
 target: "snes"
-authors: ["infidelity"]
+authors: [infidelity]
 stage: released
 status: "Released"
 basedOn: "Original NES ROM code, hand-modified for SNES hardware"

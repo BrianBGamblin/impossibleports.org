@@ -5,7 +5,11 @@ updated: 2026-12-24
 game: "Power Stone 2"
 platform: "Dreamcast"
 target: mister
-authors: ["kimchiman52 (MiSTer port)", "Subarasheese (decompilation and native port)"]
+authors:
+  - id: kimchiman52
+    role: "MiSTer port"
+  - id: subarasheese
+    role: "Decompilation and native port"
 stage: released
 status: "Released, version 0.1.0"
 basedOn: "Subarasheese/powerstone2-decomp, with the SH-4 maths library from reshaped's Sonic Adventure decompilation"

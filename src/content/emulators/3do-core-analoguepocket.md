@@ -4,7 +4,7 @@ description: "The 3DO console running on the Analogue Pocket."
 updated: 2026-12-27
 emulates: ["3DO"]
 target: analoguepocket
-authors: ["RetroDriven", "3DO_MiSTer contributors"]
+authors: [retrodriven, '3do-mister-contributors']
 stage: released
 status: "v1.0.0-beta.2"
 basedOn: "3DO_MiSTer, with trapexit's Opera Boot"

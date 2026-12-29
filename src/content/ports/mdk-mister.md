@@ -5,7 +5,11 @@ updated: 2026-12-21
 game: "MDK"
 platform: "PC"
 target: mister
-authors: ["Andrea Bogazzi / asturur (MiSTer port)", "nautilusbits (MDK SDL)"]
+authors:
+  - id: andrea-bogazzi
+    role: "MiSTer port"
+  - id: nautilusbits
+    role: "MDK SDL engine"
 stage: released
 status: "Released as part of Pinedra Collection, port version 0.1.1"
 basedOn: "MDK SDL"

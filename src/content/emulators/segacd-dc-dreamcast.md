@@ -4,7 +4,12 @@ description: "Sega CD emulator for Dreamcast, tuned for Snatcher."
 updated: 2026-11-10
 emulates: ["Sega CD"]
 target: "dreamcast"
-authors: ["andruxaster", "irixxxx and notaz (PicoDrive)"]
+authors:
+  - andruxaster
+  - id: irixxxx
+    role: "PicoDrive"
+  - id: notaz
+    role: "PicoDrive"
 stage: released
 status: "v0.1, one game reported on real hardware"
 technique: "SH-4 assembler 68000 interpreter (FAME), PowerVR tile rendering, low-level BIOS"

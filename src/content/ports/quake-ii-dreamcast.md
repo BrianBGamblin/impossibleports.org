@@ -5,7 +5,7 @@ updated: 2026-02-13
 game: "Quake II"
 platform: "PC"
 target: "dreamcast"
-authors: ["Bruceleeto", "Bero"]
+authors: [bruceleeto, bero]
 stage: released
 status: "Build from source"
 ownFiles: true

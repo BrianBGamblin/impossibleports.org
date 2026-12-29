@@ -5,7 +5,7 @@ updated: 2026-12-24
 game: "Tetris: The Absolute The Grand Master 2 Plus (Arika, 2000, arcade)"
 platform: "Arcade"
 target: saturn
-authors: ["johnMorgan42 (Ringo Dingo)"]
+authors: [johnmorgan42]
 stage: "released"
 status: "Released"
 basedOn: "Static recompilation of the arcade SH-2 program, with new Saturn code for video, sound and input"

@@ -4,7 +4,7 @@ description: "A CHIP-8 interpreter for the Sega Master System."
 updated: 2005-02-02
 emulates: ["CHIP-8"]
 target: "mastersystem"
-authors: ["Maxim"]
+authors: [maxim]
 stage: released
 status: "Version 0.21"
 technique: "interpreter"

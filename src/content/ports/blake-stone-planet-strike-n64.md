@@ -5,7 +5,7 @@ updated: 2026-12-03
 game: "Blake Stone: Planet Strike (JAM Productions / Apogee, 1994)"
 platform: "PC"
 target: "n64"
-authors: ["P.E.M Games (PauloFelizardo)"]
+authors: [p-e-m-games]
 stage: released
 status: "v1.0.0"
 basedOn: "BStone (GPL)"

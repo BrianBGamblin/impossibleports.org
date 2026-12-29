@@ -4,7 +4,7 @@ description: "Unlicensed commercial PlayStation emulator sold as boot discs for 
 updated: 2001-10-29
 emulates: ["PlayStation"]
 target: "dreamcast"
-authors: ["Randy Linden", "Rod Maher", "bleem! Inc."]
+authors: [randy-linden, rod-maher, bleem-inc]
 stage: released
 status: "Discontinued, bleem! closed in November 2001"
 technique: "SH-4 assembly emulator with per-game releases"

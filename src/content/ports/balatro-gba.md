@@ -5,7 +5,7 @@ updated: 2026-12-01
 game: "Balatro"
 platform: "PC"
 target: "gba"
-authors: ["cellos51", "MeirGavish", "GBALATRO team"]
+authors: [cellos51, meirgavish, gbalatro]
 stage: released
 status: "v0.3.1"
 basedOn: "Recreation (demake), not a code port"

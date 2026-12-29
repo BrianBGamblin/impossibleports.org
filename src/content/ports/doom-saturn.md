@@ -5,7 +5,7 @@ updated: 2026-11-01
 game: "Doom (id Software, 1993)"
 platform: "PC"
 target: saturn
-authors: ["zx128k (evilkittie16-cyber)"]
+authors: [zx128k]
 stage: "released"
 status: "Alpha 1.3, shareware E1M1-E1M9"
 basedOn: "D32XR game code with a new VDP1 quad renderer on Jo Engine and SGL"

@@ -4,7 +4,7 @@ description: "An experimental GameCube emulator for MiSTer that recompiles the C
 updated: 2026-12-25
 emulates: ["GameCube"]
 target: "mister"
-authors: ["skmp"]
+authors: [skmp]
 stage: released
 status: "Release r3, experimental"
 technique: "Dynamic recompiler on the ARM, Flipper graphics in the FPGA"

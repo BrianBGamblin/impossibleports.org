@@ -5,7 +5,7 @@ updated: 2025-05-03
 game: "Sonic CD (2011)"
 platform: "PC"
 target: "wii"
-authors: ["ultra0"]
+authors: [ultra0]
 stage: released
 status: "v3.1.0"
 basedOn: "RSDKv3 decompilation (Rubberduckycooly, RSDKModding)"

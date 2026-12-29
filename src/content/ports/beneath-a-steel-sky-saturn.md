@@ -5,7 +5,7 @@ updated: 2026-12-26
 game: "Beneath a Steel Sky (Revolution Software, 1994)"
 platform: "PC"
 target: saturn
-authors: ["kitchen34 (Florian kitchen)"]
+authors: [kitchen34]
 stage: "released"
 status: "Released (v0.5)"
 ownFiles: false

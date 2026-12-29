@@ -5,7 +5,7 @@ updated: 2026-12-29
 game: "Killer Instinct"
 platform: "Arcade"
 target: "n64"
-authors: ["laphlaw"]
+authors: [laphlaw]
 stage: released
 status: "Builder 1.0.1 Beta 6"
 basedOn: "Arcade program logic recovered as portable C (static recompilation / reverse engineering)"

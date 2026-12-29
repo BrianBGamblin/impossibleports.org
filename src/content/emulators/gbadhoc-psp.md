@@ -4,7 +4,7 @@ description: "GBA emulator for the PSP that renders on the second CPU and suppor
 updated: 2026-12-13
 emulates: ["Game Boy Advance", "Game Boy", "Game Boy Color"]
 target: "psp"
-authors: ["ShoshinFauteux", "David Guillen Fandos (davidgfnet)", "gpSP contributors"]
+authors: [shoshinfauteux, david-guillen-fandos, gpsp-contributors]
 stage: released
 status: "Released, active"
 technique: "MIPS dynarec, with the GBA renderer running on the PSP's Media Engine"

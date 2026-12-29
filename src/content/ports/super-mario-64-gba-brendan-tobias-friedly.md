@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Super Mario 64"
 platform: "Nintendo 64"
 target: "gba"
-authors: ["Brendan Tobias Friedly (Game of Tobi)"]
+authors: [brendan-tobias-friedly]
 stage: released
 status: "Released (builder, own ROM)"
 basedOn: "SM64 decompilation / N64 recompilation"

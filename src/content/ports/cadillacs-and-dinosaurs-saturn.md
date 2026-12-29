@@ -5,7 +5,7 @@ updated: 2026-12-13
 game: "Cadillacs and Dinosaurs (1993)"
 platform: "Arcade"
 target: "saturn"
-authors: ["GMRemixJCZ (江城子)", "老猫", "云涛 (BARCADE)"]
+authors: [gmremixjcz, laomao, yuntao]
 stage: released
 status: "v1.1"
 ownFiles: false

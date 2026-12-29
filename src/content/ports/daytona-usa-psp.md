@@ -5,7 +5,7 @@ updated: 2026-12-23
 game: "Daytona USA"
 platform: "Saturn"
 target: "psp"
-authors: ["fraaaaa4"]
+authors: [fraaaaa4]
 stage: released
 status: "v1.1"
 basedOn: "Hornet by danisandoval (Ghidra decompilation hand-ported to C++)"

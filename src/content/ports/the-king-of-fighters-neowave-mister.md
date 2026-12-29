@@ -5,7 +5,7 @@ updated: 2026-12-22
 game: "The King of Fighters Neowave"
 platform: "Arcade"
 target: mister
-authors: ["Tourniquet (DecompRecomp)"]
+authors: [tourniquet]
 stage: released
 status: "Released, version 0.9.2"
 basedOn: "Tourniquet's own decompilation of the arcade program"

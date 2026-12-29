@@ -5,7 +5,7 @@ updated: 2026-05-27
 game: "The Secret of Monkey Island (1990)"
 platform: "PC"
 target: "ps1"
-authors: ["Mark Bauermeister (happy-ferret)"]
+authors: [happy-ferret]
 stage: released
 status: "Public alpha"
 basedOn: "ScummVM (SCUMM engine) port"

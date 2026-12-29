@@ -5,7 +5,13 @@ updated: 2026-12-06
 game: "Tomb Raider (OpenLara)"
 platform: "PC"
 target: mister
-authors: ["Pinedra Collection (MiSTer port)", "Turbochop (later improvements)", "XProger (OpenLara)"]
+authors:
+  - id: pinedra-collection
+    role: "MiSTer port"
+  - id: turbochop
+    role: "Later improvements"
+  - id: xproger
+    role: "OpenLara engine"
 stage: released
 status: "Released as part of Pinedra Collection, port version 0.4.2"
 basedOn: "OpenLara"

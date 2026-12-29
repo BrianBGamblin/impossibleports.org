@@ -5,7 +5,7 @@ updated: 2026-11-12
 game: "Duke Nukem 3D"
 platform: "PC"
 target: "jaguar"
-authors: ["Budfolk"]
+authors: [budfolk]
 stage: upcoming
 status: "Tech demo, no public release"
 basedOn: "Duke Nukem 3D game code (GPL source), with new Jaguar rendering"

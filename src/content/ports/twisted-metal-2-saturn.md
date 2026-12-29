@@ -5,7 +5,7 @@ updated: 2026-12-14
 game: "Twisted Metal 2"
 platform: "PlayStation"
 target: "saturn"
-authors: ["Ziimbiian"]
+authors: [ziimbiian]
 stage: released
 status: "v1.2"
 basedOn: "Tokatta007's Twisted Metal 2 matching decompilation, on LibYaul + AJBats' optimisations"

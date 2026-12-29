@@ -5,7 +5,7 @@ updated: 2026-12-12
 game: "Super Monkey Ball (Sega/Amusement Vision, 2001)"
 platform: "GameCube"
 target: "dreamcast"
-authors: ["Memorix101"]
+authors: [memorix101]
 stage: released
 status: "Public alpha"
 basedOn: "libmkb (Monkey Ball decompilation-derived library)"

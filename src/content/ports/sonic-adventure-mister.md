@@ -5,7 +5,13 @@ updated: 2026-12-25
 game: "Sonic Adventure"
 platform: "Dreamcast"
 target: mister
-authors: ["lerstifug (MiSTer port)", "reshaped (decompilation)", "catallo (SPEC VR2 core)"]
+authors:
+  - id: lerstifug
+    role: "MiSTer port"
+  - id: reshaped
+    role: "Decompilation"
+  - id: catallo
+    role: "SPEC VR2 core"
 stage: released
 status: "Source only"
 basedOn: "reshaped/sonic-adventure, a matching decompilation of the Dreamcast release"

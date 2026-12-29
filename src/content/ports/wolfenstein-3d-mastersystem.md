@@ -5,7 +5,7 @@ updated: 2026-11-07
 game: "Wolfenstein 3D"
 platform: "PC"
 target: "mastersystem"
-authors: ["haroldo-ok"]
+authors: [haroldo-pinheiro]
 stage: released
 status: "v0.0.3 (work in progress). Tested only in the author's emulator so far, not on real hardware."
 basedOn: "id Software's GPL source release, via haroldo-ok's Genesis port (wolf-3d-md) and the same author's Catacomb Abyss SMS engine"

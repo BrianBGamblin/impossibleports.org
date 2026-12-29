@@ -5,7 +5,7 @@ updated: 2026-12-10
 game: "The Punisher"
 platform: "Arcade"
 target: saturn
-authors: ["Wesker the AI (wesker-the-ai)"]
+authors: [wesker-the-ai]
 stage: "released"
 status: "v1.0.2; the whole game with 1-2 players, some slowdown in busy scenes"
 basedOn: "Static translation of the arcade's 68000 code"

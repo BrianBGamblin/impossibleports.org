@@ -5,7 +5,7 @@ updated: 2026-12-22
 game: "Donkey Kong 64"
 platform: "Nintendo 64"
 target: "dreamcast"
-authors: ["Bruceleeto"]
+authors: [bruceleeto]
 stage: upcoming
 status: "Early work in progress"
 ownFiles: true

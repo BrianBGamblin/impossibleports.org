@@ -4,7 +4,7 @@ description: "Runs Game Boy Advance games from the SD card on a DS or DSi."
 updated: 2020-08-12
 emulates: ["Game Boy Advance"]
 target: "nds"
-authors: ["Gericom"]
+authors: [gericom]
 stage: released
 status: "Released; successor GBARunner3 available as source and nightly builds"
 technique: "Hypervisor: GBA code runs on the DS processor while other hardware is virtualised"

@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "Banjo-Kazooie"
 platform: "Nintendo 64"
 target: "ps2"
-authors: ["MrSlopster"]
+authors: [mrslopster]
 stage: released
 status: "v1.1"
 basedOn: "Banjo-Kazooie decompilation"

@@ -5,7 +5,7 @@ updated: 2026-11-15
 game: "Jazz Jackrabbit (Epic MegaGames, 1994)"
 platform: "PC"
 target: "gamegear"
-authors: ["haroldo-ok"]
+authors: [haroldo-pinheiro]
 stage: released
 status: "v0.1.0"
 basedOn: "The author's Genesis/SGDK port, whose game rules follow OpenJazz (GPL-2.0)"

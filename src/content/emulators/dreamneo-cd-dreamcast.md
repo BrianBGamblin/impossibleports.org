@@ -4,7 +4,10 @@ description: "Neo Geo CD emulator with per-game fixes and optimisations for the 
 updated: 2026-10-21
 emulates: ["Neo Geo CD"]
 target: "dreamcast"
-authors: ["Ian Micheal", "Foster (NeoCD/SDL)"]
+authors:
+  - ian-micheal
+  - id: foster
+    role: "Original NeoCD/SDL"
 stage: released
 status: "4.0, in active development"
 technique: "68000 and Z80 CPU emulation (C68K and CZ80 cores in the 1.0 source), PowerVR rendering, per-game fixes; sound-effect offload to the AICA in 4.0 alpha"

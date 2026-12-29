@@ -5,7 +5,7 @@ updated: 2026-11-12
 game: "Balatro (LocalThunk / Playstack, 2024)"
 platform: "PC"
 target: "dreamcast"
-authors: ["Espouaisso"]
+authors: [espouaisso]
 stage: upcoming
 status: "In development (v0.9 shown)"
 basedOn: "Custom KallistiOS engine replacing LOVE, derived from the PC version's Lua game logic"

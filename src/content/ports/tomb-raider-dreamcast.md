@@ -5,7 +5,7 @@ updated: 2022-11-05
 game: "Tomb Raider"
 platform: "PC"
 target: "dreamcast"
-authors: ["histat"]
+authors: [histat]
 stage: released
 status: "Alpha"
 ownFiles: true

@@ -5,7 +5,7 @@ updated: 2026-12-18
 game: "Tekken 3"
 platform: "PlayStation"
 target: "saturn"
-authors: ["celsowm (Celso Fontes)"]
+authors: [celsowm]
 stage: released
 status: "RC2"
 basedOn: "Reimplementation guided by n0madic/Tekken3Remake research, on LibSaturn"

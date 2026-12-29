@@ -5,7 +5,7 @@ updated: 2016-06-04
 game: "The Witness"
 platform: "PC"
 target: "nes"
-authors: ["Dustmop"]
+authors: [dustmop]
 stage: released
 status: "Demo"
 basedOn: "Demake (original 6502 code)"

@@ -5,7 +5,7 @@ updated: 2026-12-25
 game: "Daytona USA"
 platform: "Arcade"
 target: "n64"
-authors: ["windowWizard"]
+authors: [windowwizard]
 stage: released
 status: "Pre-release 1"
 basedOn: "daytona-arcade-recomp (static recompilation of the Model 2 program) on libdragon and tiny3d"

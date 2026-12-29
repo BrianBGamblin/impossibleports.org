@@ -4,7 +4,7 @@ description: "The Nintendo 64 brawler on wheels, statically recompiled."
 updated: 2026-12-20
 game: "Road Rash 64"
 platform: "Nintendo 64"
-authors: ["rpf16rj"]
+authors: [rpf16rj]
 stage: "released"
 status: "Playable, with rough edges; roughly 18 to 40 fps on a real console"
 ownFiles: true

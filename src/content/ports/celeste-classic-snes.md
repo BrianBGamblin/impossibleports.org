@@ -5,7 +5,7 @@ updated: 2026-05-24
 game: "Celeste Classic (Maddy Thorson & Noel Berry, 2015)"
 platform: "PICO-8"
 target: "snes"
-authors: ["flipphone22 (Phillip May)"]
+authors: [flipphone22]
 stage: released
 status: "V1 RC2"
 basedOn: "Clean C rewrite (llvm-mos)"

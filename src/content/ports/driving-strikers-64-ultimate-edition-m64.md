@@ -5,7 +5,7 @@ updated: 2026-12-10
 game: "Driving Strikers 64: Ultimate Edition"
 platform: "Dreamcast"
 target: m64
-authors: ["Luke Benstead (Reality Jump)"]
+authors: [luke-benstead]
 stage: released
 status: "Commercial cartridge"
 basedOn: "Driving Strikers for Dreamcast and an earlier N64 port"

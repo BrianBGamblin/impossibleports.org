@@ -4,7 +4,10 @@ description: "A NAOMI 2 emulator for the Wii that runs one game, Initial D Arcad
 updated: 2026-11-17
 emulates: ["Arcade"]
 target: "wii"
-authors: ["BenoitAdam (Xale00)", "distilledorion-sketch (PC recompilation it was forked from)"]
+authors:
+  - benoit-adam
+  - id: distilledorion-sketch
+    role: "Original PC recompilation"
 stage: released
 status: "Beta 1.00"
 technique: "dynarec (SH-4 to PowerPC), per-game emulation, GX rendering"

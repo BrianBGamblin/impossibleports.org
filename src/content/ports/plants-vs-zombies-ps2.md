@@ -5,7 +5,7 @@ updated: 2026-07-09
 game: "Plants vs. Zombies GOTY Edition"
 platform: "PC"
 target: "ps2"
-authors: ["OptiJuegos", "headshot2017"]
+authors: [optijuegos, headshot2017]
 stage: released
 status: "Work in progress (source only)"
 basedOn: "re-plants-vs-zombies (Patoke's PvZ GOTY decompilation), headshot2017 fork"

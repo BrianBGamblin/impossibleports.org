@@ -4,7 +4,7 @@ description: "Experimental NES emulator that runs a few early games on Game Boy 
 updated: 2000-09-03
 emulates: ["NES"]
 target: "gameboy"
-authors: ["KAMI"]
+authors: [kami]
 stage: released
 status: "Experimental, final version 0.02 (2000)"
 basedOn: "Original project, built with GBDK"

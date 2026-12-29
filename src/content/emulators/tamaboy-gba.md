@@ -4,7 +4,7 @@ description: "Runs the original 1996 Tamagotchi on a Game Boy Advance."
 updated: 2022-01-18
 emulates: ["Tamagotchi"]
 target: "gba"
-authors: ["Jeffrey Aylesworth"]
+authors: [jeffrey-aylesworth]
 stage: released
 status: "Release candidate 2"
 basedOn: "TamaLIB by jcrona"

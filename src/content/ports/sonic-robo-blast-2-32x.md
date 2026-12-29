@@ -5,7 +5,7 @@ updated: 2025-12-12
 game: "Sonic Robo Blast 2 (Sonic Team Junior, fangame)"
 platform: "PC"
 target: "32x"
-authors: ["SSNTails", "Saxman"]
+authors: [ssntails, saxman]
 stage: released
 status: "v0.2a demo"
 basedOn: "Rewrite on the Doom 32X Resurrection / Fusion engine"

@@ -5,7 +5,7 @@ updated: 2026-07-07
 game: "Minecraft (Mojang, 2011)"
 platform: "PC"
 target: "gameboy"
-authors: ["Tobias Friedly (Game of Tobi)"]
+authors: [brendan-tobias-friedly]
 stage: released
 status: "Released (free ROM)"
 basedOn: "Original reimplementation (no Minecraft code)"

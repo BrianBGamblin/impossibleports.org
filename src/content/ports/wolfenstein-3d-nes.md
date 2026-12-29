@@ -5,7 +5,7 @@ updated: 2026-07-23
 game: "Wolfenstein 3D (id Software, 1992)"
 platform: "PC"
 target: "nes"
-authors: ["Ronald Stoner (rstoner)"]
+authors: [ronald-stoner]
 stage: released
 status: "Tech demo (shareware E1M1)"
 basedOn: "New 6502 raycaster; data converted from the Wolfenstein 3D shareware (WL1) files"

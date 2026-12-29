@@ -5,7 +5,7 @@ updated: 2025-09-03
 game: "Cave Story (Doukutsu Monogatari)"
 platform: "PC"
 target: "megadrive"
-authors: ["Andrew DeRosier (andwn)"]
+authors: [andrew-derosier]
 stage: released
 status: "v0.8.8"
 basedOn: "Full rewrite (own engine) using converted freeware assets"

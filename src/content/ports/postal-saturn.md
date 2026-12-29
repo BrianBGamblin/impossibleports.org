@@ -5,7 +5,7 @@ updated: 2026-12-04
 game: "Postal (Running With Scissors, 1997)"
 platform: "PC"
 target: "saturn"
-authors: ["kitchen34"]
+authors: [kitchen34]
 stage: released
 status: "Early version (2026-12-04)"
 ownFiles: false

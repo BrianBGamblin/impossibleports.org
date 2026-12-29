@@ -5,7 +5,7 @@ updated: 2021-04-01
 game: "Mega Man 9"
 platform: "Wii"
 target: "nes"
-authors: ["lukaszkur", "tssf", "Chiyoko", "Banshaku"]
+authors: [lukaszkur, tssf, chiyoko, banshaku]
 stage: released
 status: "Single-stage demo"
 basedOn: "Original 6502 rewrite"

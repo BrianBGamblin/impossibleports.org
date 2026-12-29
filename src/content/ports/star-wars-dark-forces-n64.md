@@ -5,7 +5,7 @@ updated: 2026-10-13
 game: "Star Wars: Dark Forces"
 platform: "PC"
 target: "n64"
-authors: ["BigChat88"]
+authors: [bigchat88]
 stage: released
 status: "v0.8.0"
 basedOn: "The Force Engine (GPL-2.0 reimplementation), on libdragon"

@@ -5,7 +5,7 @@ updated: 2025-11-24
 game: "Quake (id Software, 1996)"
 platform: "PC"
 target: "ps1"
-authors: ["fgsfds (fgsfdsfgs)"]
+authors: [fgsfds]
 stage: released
 status: "WIP shareware build"
 basedOn: "id Software's GPL Quake source"

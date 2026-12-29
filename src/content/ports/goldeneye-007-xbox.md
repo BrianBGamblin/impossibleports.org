@@ -5,7 +5,7 @@ updated: 2026-11-12
 game: "GoldenEye 007"
 platform: "Nintendo 64"
 target: "xbox"
-authors: ["Darkone83"]
+authors: [darkone83]
 stage: released
 status: "Prebuilt XBE (own ROM)"
 basedOn: "GoldenEye 007 decompilation / GoldenEye PC port"

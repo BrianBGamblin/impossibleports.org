@@ -4,7 +4,7 @@ description: "Snes9x port using the DreamSNES CPU core, with themes and VMU save
 updated: 2004-01-30
 emulates: ["Super Nintendo"]
 target: "dreamcast"
-authors: ["Scherzo", "Snes9x Team"]
+authors: [scherzo, snes9x-team]
 stage: released
 status: "2.0, final release"
 technique: "Interpreter with an SH4 assembly CPU core"

@@ -5,7 +5,7 @@ updated: 2026-08-02
 game: "Duke Nukem 3D"
 platform: "PC"
 target: "3do"
-authors: ["Eyepatch Entertainment"]
+authors: [eyepatch-entertainment]
 stage: upcoming
 status: "Experimental, no public build"
 basedOn: "GPL Duke Nukem 3D / Build engine source"

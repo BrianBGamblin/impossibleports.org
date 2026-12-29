@@ -5,7 +5,7 @@ updated: 2026-09-29
 game: "Splatterhouse"
 platform: "Arcade"
 target: "megadrive"
-authors: ["Chris O (Monster Bath Games)"]
+authors: [chris-o]
 stage: upcoming
 status: "Feature complete; demo withdrawn"
 basedOn: "Scorpion Engine"

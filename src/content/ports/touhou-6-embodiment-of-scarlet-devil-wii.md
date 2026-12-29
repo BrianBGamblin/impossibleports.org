@@ -5,7 +5,7 @@ updated: 2026-09-14
 game: "Touhou Koumakyou ~ the Embodiment of Scarlet Devil"
 platform: "PC"
 target: "wii"
-authors: ["niko1official"]
+authors: [niko1official]
 stage: released
 status: "v1.0.2.1"
 basedOn: "GensokyoClub th06 decompilation"

@@ -4,7 +4,10 @@ description: "An experimental 2009 port of the Yabause Saturn emulator to the PS
 updated: 2009-08-09
 emulates: ["Saturn"]
 target: "psp"
-authors: ["Andrew Church (PSP port)", "Yabause Team"]
+authors:
+  - id: andrew-church
+    role: "PSP port"
+  - yabause-team
 stage: released
 status: "Experimental, discontinued"
 technique: "Dynamic recompilation of SH-2 code, PSP hardware renderer, Media Engine support"

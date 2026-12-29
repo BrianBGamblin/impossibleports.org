@@ -4,7 +4,7 @@ description: "An experimental MSX turbo R emulator that needs a DSi."
 updated: 2026-11-29
 emulates: ["MSX turbo R"]
 target: "nds"
-authors: ["Dave Bernazzani (wavemotion-dave)"]
+authors: [dave-bernazzani]
 stage: released
 status: "Released, v1.1a, experimental"
 technique: "Interpreter with speed-oriented CPU shortcuts and direct writes to video memory"

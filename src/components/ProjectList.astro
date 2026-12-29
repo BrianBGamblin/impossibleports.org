@@ -1,12 +1,13 @@
 ---
 import ProjectCard from './ProjectCard.astro';
-import { getConsoleNames, getProjects, origins, type Project } from '../lib';
+import { entryOf, getConsoleNames, getProfiles, getProjects, origins, type Project } from '../lib';
 import { buildIndex } from '../search';
 import { tally } from '../tally';
 
 /** Every port and emulator, searchable and filterable. */
 const projects = await getProjects();
 const consoles = await getConsoleNames();
+const profiles = await getProfiles();
 const shows = [
   ['', 'All'],
   ['emulators', 'All emulators'],
@@ -26,7 +27,10 @@ const index = (project: Project) => {
         data.status,
         data.basedOn ?? '',
         ('technique' in data && data.technique) || '',
-        ...data.authors,
+        ...data.authors.flatMap(({ id, role }) => {
+          const { name, aliases } = profiles.get(id)!.author.data;
+          return [name, ...aliases, role ?? ''];
+        }),
         body ?? '',
       ],
     ),
@@ -34,7 +38,7 @@ const index = (project: Project) => {
 };
 ---
 
-<form id="filters" role="search" hidden>
+<form id="filters" class="filters" role="search" hidden>
   <label class="wide">
     Search
     <input type="search" name="q" placeholder="Name, system, text or initials, like gta" autocomplete="off" />
@@ -63,7 +67,7 @@ const index = (project: Project) => {
   </label>
 </form>
 <p class="muted" id="count" role="status">
-  {tally(projects.map((project) => ({ kind: project.collection, target: project.data.target, platforms: origins(project) })))}
+  {tally(projects.map(entryOf))}
 </p>
 <div id="only" hidden></div>
 <ul class="grid" id="projects" data-consoles={JSON.stringify(consoles)}>
@@ -230,36 +234,3 @@ const index = (project: Project) => {
   form.hidden = false;
   update();
 </script>
-
-<style>
-  form {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin: 1rem 0;
-  }
-  label {
-    flex: 1 1 150px;
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
-    font-size: 0.8rem;
-    font-weight: bold;
-    color: var(--orange);
-  }
-  .wide {
-    flex: 2 1 260px;
-  }
-  input,
-  select {
-    box-sizing: border-box;
-    width: 100%;
-    height: 2.6rem;
-    padding: 0 0.6rem;
-    background: var(--panel);
-    color: var(--white);
-    border: 1px solid #862d06;
-    border-radius: 0;
-    font: 1rem Verdana, Arial, Helvetica, sans-serif;
-  }
-</style>

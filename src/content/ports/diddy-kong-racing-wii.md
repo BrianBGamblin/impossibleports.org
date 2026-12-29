@@ -5,7 +5,7 @@ updated: 2026-10-18
 game: "Diddy Kong Racing"
 platform: "Nintendo 64"
 target: "wii"
-authors: ["Ch1nguya"]
+authors: [ch1nguya]
 stage: released
 status: "v0.1.0 alpha"
 basedOn: "DKR-R (Diddy Kong Racing Recompiled) by ThatGuyMcd"

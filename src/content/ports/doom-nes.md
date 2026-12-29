@@ -5,7 +5,7 @@ updated: 2026-11-05
 game: "Doom (id Software, 1993)"
 platform: "PC"
 target: "nes"
-authors: ["KediKat Studios (Mehmet Kerem Turkcan)"]
+authors: [kedikat-studios]
 stage: released
 status: "Released (E1M1-E1M3)"
 basedOn: "Original 6502 engine; maps and graphics converted from the Doom shareware WAD"

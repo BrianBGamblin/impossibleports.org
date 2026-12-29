@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "Diablo (Blizzard North, 1996)"
 platform: "PC"
 target: "n64"
-authors: ["Vanar (VanarTechlab)"]
+authors: [vanar]
 stage: released
 status: "v1.0.3"
 basedOn: "DevilutionX, built with libdragon"

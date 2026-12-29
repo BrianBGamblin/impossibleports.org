@@ -1,0 +1,98 @@
+---
+import { render } from 'astro:content';
+import Heading from '../../components/Heading.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import Base from '../../layouts/Base.astro';
+import { LINKS } from '../../consts';
+import { entryOf, getConsoleNames, getProfiles, type Author, type Profile, type Project } from '../../lib';
+import { tally } from '../../tally';
+
+export const getStaticPaths = async () =>
+  [...(await getProfiles())].map(([id, profile]) => ({ params: { id }, props: { profile } }));
+
+interface Props {
+  profile: Profile;
+}
+const { author, works, members, memberWorks, teams, partners, consoles, communities } = Astro.props.profile;
+const { name, kind, aliases, website, blog, github } = author.data;
+const names = await getConsoleNames();
+const { Content } = await render(author);
+const team = kind === 'team';
+const sum =
+  tally(works.map(entryOf)) || (members.length > 0 && `${members.length} ${members.length === 1 ? 'member' : 'members'} listed here`);
+const lists: [title: string, projects: Project[]][] = [
+  ['Released', works.filter(({ data }) => data.stage === 'released')],
+  ['Upcoming', works.filter(({ data }) => data.stage === 'upcoming')],
+  ['By its members', memberWorks],
+];
+const short = (url: string) => url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+const link = ({ id, data }: Author) => ({ href: `/authors/${id}/`, text: data.name });
+type Link = { href: string; text: string; after?: string };
+const facts: [label: string, links: Link[]][] = [
+  ['Website', website ? [{ href: website, text: short(website) }] : []],
+  ['Blog', blog ? [{ href: blog, text: short(blog) }] : []],
+  ['GitHub', github ? [{ href: `https://github.com/${github}`, text: github }] : []],
+  [teams.length > 1 ? 'Teams' : 'Team', teams.map(link)],
+  ['Members', members.map(link)],
+  ['Active in', communities.map(({ community: { data }, profile }) => ({ href: profile ?? data.url, text: data.name }))],
+  ['Consoles', consoles.map((key) => ({ href: `/authors/?console=${key}`, text: names[key] }))],
+  ['Credited with', partners.map(({ author, count }) => ({ ...link(author), after: count > 1 ? ` (${count})` : '' }))],
+];
+---
+
+<Base title={name} description={`${name}: ${sum || 'homebrew'} on Impossible Ports Inc.`}>
+  <Heading level={1} text={name} />
+  <p class="section-sub">
+    {team && <span class="badge">Team</span>}{' '}
+    {sum || 'Nothing listed under this name yet'}
+  </p>
+  {aliases.length > 0 && <p class="muted">Also known as {aliases.join(', ')}</p>}
+  <div class="project">
+    <dl>
+      {
+        facts.filter(([, links]) => links.length > 0).map(([label, links]) => (
+          <>
+            <dt>{label}</dt>
+            <dd>{links.map(({ href, text, after }, i) => <Fragment>{i > 0 && ', '}<a href={href}>{text}</a>{after}</Fragment>)}</dd>
+          </>
+        ))
+      }
+    </dl>
+  </div>
+  <Content />
+  {
+    lists.filter(([, projects]) => projects.length > 0).map(([title, projects]) => (
+      <section>
+        <Heading level={2} text={title} />
+        <ul class="grid">
+          {projects.map((project) => {
+            const roles = project.data.authors.filter(({ id, role }) => id === author.id && role).map(({ role }) => role);
+            return <ProjectCard project={project} showStage={title === 'By its members'} note={roles.join(', ')} />;
+          })}
+        </ul>
+      </section>
+    ))
+  }
+  <p class="muted small">
+    Is this you, and is something wrong, missing or better left out?{' '}
+    <a href={LINKS.discord}>Tell us on Discord</a>, or <a href={LINKS.repo}>open a Pull Request</a>.
+  </p>
+  <p><a href="/authors/">&laquo; All authors</a></p>
+</Base>
+
+<style>
+  dl {
+    max-width: 720px;
+    box-sizing: border-box;
+  }
+  dd {
+    overflow-wrap: anywhere;
+  }
+  section {
+    margin-top: 2rem;
+  }
+  .small {
+    margin-top: 2rem;
+    font-size: 0.85rem;
+  }
+</style>

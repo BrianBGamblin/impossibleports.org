@@ -4,7 +4,19 @@ description: "CPS-3 arcade emulator for the PSP, covering Street Fighter III and
 updated: 2026-12-20
 emulates: ["Arcade"]
 target: "psp"
-authors: ["kiwanowski", "NJ, phoe-nix and fjtrujy (NJEMU)", "FinalBurn Neo team", "notaz and irixxxx (PicoDrive SH-2 recompiler)"]
+authors:
+  - kiwanowski
+  - id: nj
+    role: "NJEMU"
+  - id: phoe-nix
+    role: "NJEMU"
+  - id: francisco-javier-trujillo-mata
+    role: "NJEMU"
+  - finalburn-neo-team
+  - id: notaz
+    role: "PicoDrive SH-2 recompiler"
+  - id: irixxxx
+    role: "PicoDrive SH-2 recompiler"
 stage: released
 status: "Released, active"
 technique: "SH-2 dynarec with a MIPS back end; the Media Engine draws about half of each frame"

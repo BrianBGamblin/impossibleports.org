@@ -3,7 +3,7 @@ import Heading from './Heading.astro';
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import FormattedDate from './FormattedDate.astro';
-import { getCommunities, type Project } from '../lib';
+import { getCommunities, getProfiles, type Project } from '../lib';
 
 /** Page of one port or emulator. The slots hold what only one of them has. */
 interface Props {
@@ -12,6 +12,7 @@ interface Props {
 const { project } = Astro.props;
 const p = project.data;
 const community = (await getCommunities()).find(({ data }) => data.consoles.includes(p.target))?.data;
+const profiles = await getProfiles();
 const { Content } = await render(project);
 ---
 
@@ -36,7 +37,11 @@ const { Content } = await render(project);
       <dd>{p.status}</dd>
       <slot name="about" />
       <dt>By</dt>
-      <dd>{p.authors.join(', ')}</dd>
+      <dd>
+        {p.authors.map(({ id, role }, i) => (
+          <Fragment>{i > 0 && ', '}<a href={`/authors/${id}/`}>{profiles.get(id)!.author.data.name}</a>{role && ` (${role})`}</Fragment>
+        ))}
+      </dd>
       {p.basedOn && <><dt>Based on</dt><dd>{p.basedOn}</dd></>}
       <slot name="needs" />
       {community && <><dt>Community</dt><dd><a href={community.url}>{community.name}</a></dd></>}

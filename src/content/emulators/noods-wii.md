@@ -4,7 +4,12 @@ description: "A Wii port of the NooDS Nintendo DS emulator with a recompiler and
 updated: 2026-12-20
 emulates: ["Nintendo DS", "Game Boy Advance"]
 target: "wii"
-authors: ["radicalten", "cmyksoda", "quatric", "Hydr8gon (original NooDS)"]
+authors:
+  - radicalten
+  - cmyksoda
+  - quatric
+  - id: hydr8gon
+    role: "Original NooDS"
 stage: released
 status: "Released, v3.1, in active development"
 technique: "Dynamic recompilation (JIT) with an interpreter, and GX hardware rendering"

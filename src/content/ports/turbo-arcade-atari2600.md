@@ -5,7 +5,7 @@ updated: 2023-12-07
 game: "Turbo"
 platform: "Arcade"
 target: "atari2600"
-authors: ["John Champeau", "Nathan Strum"]
+authors: [john-champeau, nathan-strum]
 stage: released
 status: "Released (cartridge and ROM)"
 basedOn: "New code"

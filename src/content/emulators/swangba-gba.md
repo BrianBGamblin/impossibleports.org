@@ -4,7 +4,7 @@ description: "WonderSwan and WonderSwan Color emulator for Game Boy Advance."
 updated: 2026-12-08
 emulates: ["WonderSwan", "WonderSwan Color", "Pocket Challenge V2"]
 target: "gba"
-authors: ["Fredrik Ahlström (FluBBa)"]
+authors: [fredrik-ahlstrom]
 stage: released
 status: "Released, active (v0.7.8)"
 basedOn: "Original code; the author credits PocketNES by Loopy"

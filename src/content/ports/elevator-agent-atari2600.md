@@ -5,7 +5,7 @@ updated: 2023-12-03
 game: "Elevator Action (Taito, 1983)"
 platform: "Arcade"
 target: "atari2600"
-authors: ["John Champeau", "Nathan Strum", "Pat Brady"]
+authors: [john-champeau, nathan-strum, pat-brady]
 stage: released
 status: "v1.0 (cartridge and ROM)"
 basedOn: "Original 6502 code written against the arcade game's design"

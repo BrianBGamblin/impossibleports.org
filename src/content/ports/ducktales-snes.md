@@ -5,7 +5,7 @@ updated: 2025-10-12
 game: "DuckTales (Capcom, 1989)"
 platform: "NES"
 target: "snes"
-authors: ["infidelity"]
+authors: [infidelity]
 stage: released
 status: "Released"
 basedOn: "Original NES ROM code, hand-modified for SNES hardware"

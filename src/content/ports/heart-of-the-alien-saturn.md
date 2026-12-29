@@ -5,7 +5,7 @@ updated: 2026-10-05
 game: "Heart of the Alien (Interplay, 1994)"
 platform: "Sega CD"
 target: saturn
-authors: ["Suinevere Pendragon"]
+authors: [suinevere-pendragon]
 stage: "released"
 status: "v1.0.0. Both parts on one disc, with the 41-track CD soundtrack, saves and a level select."
 basedOn: "Heart of the Alien Redux (Gil Megidish) with M-HT's edits; SaturnRingLib"

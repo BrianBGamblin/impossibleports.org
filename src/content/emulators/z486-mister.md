@@ -4,7 +4,7 @@ description: "A 486-class PC core for MiSTer with a built-in floating-point unit
 updated: 2026-12-28
 emulates: ["DOS PC"]
 target: mister
-authors: ["nand2mario"]
+authors: [nand2mario]
 stage: released
 status: "Released"
 basedOn: "The author's own z486 CPU, previously named z386x"

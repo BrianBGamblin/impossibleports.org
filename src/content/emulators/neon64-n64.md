@@ -4,7 +4,7 @@ description: "A NES emulator for the N64, written in MIPS assembly."
 updated: 2025-01-06
 emulates: ["NES"]
 target: "n64"
-authors: ["Adam Gashlin (hcs, Halley's Comet Software)"]
+authors: [adam-gashlin]
 stage: released
 status: "Released; 2.0 is a work in progress"
 technique: "Assembly interpreter with RSP graphics and audio tasks"

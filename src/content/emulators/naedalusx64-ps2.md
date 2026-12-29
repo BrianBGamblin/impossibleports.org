@@ -4,7 +4,7 @@ description: "A Nintendo 64 emulator for the PlayStation 2, based on DaedalusX64
 updated: 2026-10-21
 emulates: ["Nintendo 64"]
 target: "ps2"
-authors: ["belek666", "Eclipse Blade Studio", "DaedalusX64 team"]
+authors: [belek666, eclipse-blade-studio, daedalusx64-team]
 stage: released
 status: "Released, work in progress (v1.6)"
 basedOn: "DaedalusX64 (PS2 port by belek666)"

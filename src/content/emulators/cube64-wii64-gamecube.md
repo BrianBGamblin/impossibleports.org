@@ -4,7 +4,7 @@ description: "Nintendo 64 emulator for GameCube and Wii with a PowerPC dynamic r
 updated: 2026-09-23
 emulates: ["Nintendo 64"]
 target: "gamecube"
-authors: ["tehpola", "sepp256", "emu_kidid"]
+authors: [tehpola, sepp256, emu-kidid]
 stage: released
 status: "Released, active (1.5.0)"
 technique: "Dynamic recompiler (MIPS to PowerPC) with an interpreter option; glN64 and Rice graphics plugins ported to GX"

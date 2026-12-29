@@ -5,7 +5,7 @@ updated: 2026-09-28
 game: "Castlevania (Konami, 1986)"
 platform: "NES"
 target: "snes"
-authors: ["Rumbleminze"]
+authors: [rumbleminze]
 stage: released
 status: "v1.3"
 basedOn: "Disassembly of the NES ROM, hand-ported to 65816 (cc65)"

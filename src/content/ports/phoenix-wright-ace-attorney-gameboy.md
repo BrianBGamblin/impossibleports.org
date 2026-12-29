@@ -5,7 +5,7 @@ updated: 2026-03-18
 game: "Phoenix Wright: Ace Attorney (Gyakuten Saiban)"
 platform: "Game Boy Advance"
 target: "gameboy"
-authors: ["2bitcrook"]
+authors: ['2bitcrook']
 stage: released
 status: "Case 1 complete"
 basedOn: "GB Studio 4.1.3 demake (rebuilt from scratch)"

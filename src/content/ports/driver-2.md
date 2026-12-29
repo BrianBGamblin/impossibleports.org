@@ -4,7 +4,7 @@ description: "Driver 2, all 40 campaign missions."
 updated: 2026-11-28
 game: "Driver 2"
 platform: "PlayStation"
-authors: ["pedrobatistalopes"]
+authors: [pedrobatistalopes]
 stage: "released"
 status: "Campaign works; Take a Ride, Driving Games, multiplayer and replays are not available yet"
 ownFiles: true

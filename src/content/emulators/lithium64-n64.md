@@ -4,7 +4,10 @@ description: "A fork of the sodium64 SNES emulator aimed at the ModRetro M64."
 updated: 2026-08-14
 emulates: ["Super Nintendo"]
 target: "n64"
-authors: ["UsaRandom", "Hydr8gon (original sodium64)"]
+authors:
+  - usarandom
+  - id: hydr8gon
+    role: "Original sodium64"
 stage: released
 status: "Released, v1.0"
 technique: "Hand-written assembly, RSP rendering, HLE DSP-1"

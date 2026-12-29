@@ -5,7 +5,7 @@ updated: 2026-03-22
 game: "Alone in the Dark"
 platform: "PC"
 target: "dreamcast"
-authors: ["Corbin (Corbachu, Isotope Softworks)"]
+authors: [corbin]
 stage: released
 status: "Preview build"
 ownFiles: true

@@ -4,7 +4,7 @@ description: "LucasArts' 3D adventure, from the first act to the credits."
 updated: 2026-12-20
 game: "Escape from Monkey Island"
 platform: "PC"
-authors: ["C-DCPort"]
+authors: [c-dcport]
 stage: "released"
 status: "Playable from start to finish, according to the project"
 ownFiles: true

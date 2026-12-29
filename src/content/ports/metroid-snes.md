@@ -5,7 +5,7 @@ updated: 2023-11-30
 game: "Metroid (Nintendo, 1986)"
 platform: "NES"
 target: "snes"
-authors: ["infidelity"]
+authors: [infidelity]
 stage: released
 status: "Released"
 basedOn: "Original NES game code, ported by hand"

@@ -5,7 +5,7 @@ updated: 2025-07-15
 game: "Wolfenstein 3D (1992)"
 platform: "32X"
 target: "ps1"
-authors: ["Old Pirate (old_pirate)"]
+authors: [old-pirate]
 stage: released
 status: "v0.1 (Episode 1, no sound)"
 basedOn: "Chilly Willy's Sega 32X Wolfenstein 3D port"

@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "StarCraft 64"
 platform: "Nintendo 64"
 target: "ps2"
-authors: ["Santolege"]
+authors: [santolege]
 stage: released
 status: "v0.4.0 Stage 4 preview"
 basedOn: "StarCraft64-recomp / N64Recomp (static recompilation)"

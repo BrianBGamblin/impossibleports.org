@@ -5,7 +5,7 @@ updated: 2026-10-28
 game: "Screamer and Screamer 2"
 platform: "PC"
 target: mister
-authors: ["ItsDanik"]
+authors: [itsdanik]
 stage: released
 status: "Released as a beta"
 basedOn: "OpenScreamer, ItsDanik's own reimplementation"

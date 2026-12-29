@@ -4,7 +4,7 @@ description: "Gradius IV's arcade board on MiSTer, including its 3dfx Voodoo gra
 updated: 2026-12-12
 emulates: ["Arcade"]
 target: mister
-authors: ["Paul Priest (PsikyoFan)"]
+authors: [paul-priest]
 stage: released
 status: "Beta"
 basedOn: "MAME"

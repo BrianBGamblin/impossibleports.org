@@ -4,7 +4,13 @@ description: "A Saturn port of the SMS Plus Master System emulator."
 updated: 2008-06-02
 emulates: ["Master System", "Game Gear"]
 target: "saturn"
-authors: ["vbt (Saturn port)", "Charles MacDonald (SMS Plus)", "Fox68k (Faze/Raze Z80 core)"]
+authors:
+  - id: vbt
+    role: "Saturn port"
+  - id: charles-macdonald
+    role: "SMS Plus"
+  - id: fox68k
+    role: "Z80 core"
 stage: released
 status: "Beta, no final version"
 technique: "Assembly Z80 core, sound updates on the second SH-2"

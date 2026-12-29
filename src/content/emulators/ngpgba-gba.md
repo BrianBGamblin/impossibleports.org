@@ -4,7 +4,7 @@ description: "Neo Geo Pocket and Neo Geo Pocket Color emulator for Game Boy Adva
 updated: 2026-08-19
 emulates: ["Neo Geo Pocket", "Neo Geo Pocket Color"]
 target: "gba"
-authors: ["Fredrik Ahlström (FluBBa)"]
+authors: [fredrik-ahlstrom]
 stage: released
 status: "Released, active (v0.6.0)"
 technique: "High-level BIOS replacement; CPU emulation method not stated"

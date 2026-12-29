@@ -5,7 +5,7 @@ updated: 2026-12-18
 game: "Duke Nukem 3D (3D Realms, 1996)"
 platform: "PC"
 target: "n64"
-authors: ["BigChat88"]
+authors: [bigchat88]
 stage: released
 status: "v0.10.0"
 basedOn: "Chocolate Duke3D (GPL Build engine port)"

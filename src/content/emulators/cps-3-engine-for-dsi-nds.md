@@ -4,7 +4,7 @@ description: "Runs the arcade version of Street Fighter III: 3rd Strike on a Nin
 updated: 2026-12-25
 emulates: ["Arcade"]
 target: "nds"
-authors: ["Yagami-Murakami"]
+authors: [yagami-murakami]
 stage: released
 status: "V0.7, source only"
 technique: "Static recompilation (SH-2 to ARMv5) of the most used code, with an interpreter for the rest; graphics drawn as textured quads by the DS 3D hardware"

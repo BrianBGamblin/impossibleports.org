@@ -5,7 +5,7 @@ updated: 2026-07-11
 game: "Celeste Classic (Maddy Thorson and Noel Berry, PICO-8, 2015)"
 platform: "PICO-8"
 target: "gameboy"
-authors: ["joshop"]
+authors: [joshop]
 stage: released
 status: "Released (free, source included)"
 basedOn: "Assembly rewrite of the PICO-8 original"

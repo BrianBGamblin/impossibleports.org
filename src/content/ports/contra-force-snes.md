@@ -5,7 +5,7 @@ updated: 2026-11-23
 game: "Contra Force (Konami, 1992)"
 platform: "NES"
 target: "snes"
-authors: ["infidelity"]
+authors: [infidelity]
 stage: released
 status: "SA-1 build Rev-1"
 basedOn: "Original NES ROM code, hand-modified for SNES hardware with SA-1"

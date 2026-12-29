@@ -26,7 +26,7 @@ updated: 2026-12-21        # latest release, not last commit; sets the order
 game: The Original Game
 platform: Nintendo 64      # optional, platform of the version it is ported from
 target: saturn             # optional, the console it runs on; dreamcast if left out. A file name from src/content/consoles/
-authors: [someone]
+authors: [someone]         # file names from src/content/authors/, see below
 stage: released            # or upcoming: announced, or still early in development
 status: Playable
 basedOn: some decompilation # optional
@@ -56,6 +56,35 @@ technique: Dynamic recompiler # optional
 bios: required             # optional; required, optional or none
 ```
 
+## Add an author
+
+People and teams are in `src/content/authors/`; the file name is what `authors` refers to, and becomes the URL. Everything else on their page follows from the other files: what they made, who they work with, their consoles, and the members of a team.
+
+```yaml
+name: someone
+kind: team                 # only for a team
+aliases: [other name]      # optional, only names they use in public themselves
+website: https://example.com # optional
+blog: https://example.com/blog # optional
+github: someone            # optional, user or organisation name
+teams: [some-team]         # optional, file names of the teams they are in
+communities:               # optional, where they are active; file names from src/content/communities/
+  - segaxtreme
+  - id: atariage
+    profile: https://example.com/their-page-there
+```
+
+When someone did a part of the work, say which:
+
+```yaml
+authors:
+  - someone
+  - id: someone-else
+    role: Sound
+```
+
+Do not connect a nickname to a real name unless that person does so in public. We change or remove a page when its author asks.
+
 ## Add a console or a community
 
 Consoles are in `src/content/consoles/`; the file name is what `target` refers to.
@@ -66,7 +95,7 @@ order: 20                  # place in lists, lowest first
 home: true                 # optional, gives it its own sections on the home page
 ```
 
-The community at the centre of each console is in `src/content/communities/`, with a one line note as the text. A console has one community. It is shown on the leaderboard, and on every port and emulator page.
+The community at the centre of each console is in `src/content/communities/`, with a one line note as the text. A console has one community. Leave out `consoles` for a general one, which only shows on author pages. The others are shown on the leaderboard, and on every port and emulator page.
 
 ```md
 ---

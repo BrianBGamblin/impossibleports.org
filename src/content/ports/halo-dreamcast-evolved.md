@@ -4,7 +4,7 @@ description: The full Halo campaign and online multiplayer, with new graphics ef
 updated: 2026-12-22
 game: "Halo: Combat Evolved"
 platform: Xbox
-authors: [Jilted Valkyrie]
+authors: [jilted-valkyrie]
 stage: released
 status: Campaign v0.90, multiplayer 0.80
 ownFiles: true

@@ -4,7 +4,7 @@ description: "DreamFactory's PlayStation fighter, Quest mode included."
 updated: 2026-11-21
 game: "Tobal No. 1"
 platform: "PlayStation"
-authors: ["StiffPeaks"]
+authors: [stiffpeaks]
 stage: "upcoming"
 status: "In development"
 website: "https://www.youtube.com/@StiffPeak"

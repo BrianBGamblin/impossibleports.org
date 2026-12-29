@@ -4,7 +4,7 @@ description: "A ColecoVision emulator for the DS that also covers a dozen relate
 updated: 2026-12-11
 emulates: ["ColecoVision", "Coleco ADAM", "MSX", "SG-1000", "SC-3000", "Sord M5", "Memotech MTX", "Spectravideo SVI", "CreatiVision", "Tatung Einstein", "Casio PV-1000", "Casio PV-2000", "Hanimex Pencil II"]
 target: "nds"
-authors: ["Alekmaul", "Dave Bernazzani (wavemotion-dave)"]
+authors: [alekmaul, dave-bernazzani]
 stage: released
 status: "Released, active, v11.2"
 technique: "Interpreter; Screen 1 and Screen 2 drawing in ARM9 assembly since v11.2"

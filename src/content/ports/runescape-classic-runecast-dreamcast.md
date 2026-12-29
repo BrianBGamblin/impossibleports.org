@@ -5,7 +5,7 @@ updated: 2026-07-01
 game: "RuneScape Classic (Jagex, 2001)"
 platform: "PC"
 target: "dreamcast"
-authors: ["Lobotomy"]
+authors: [lobotomy]
 stage: released
 status: "v1.0.0"
 basedOn: "rsc-c (C99 port of the refactored mudclient204 RuneScape Classic client)"

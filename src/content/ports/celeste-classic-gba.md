@@ -5,7 +5,7 @@ updated: 2021-11-28
 game: "Celeste Classic"
 platform: "PICO-8"
 target: "gba"
-authors: ["JeffRuLz"]
+authors: [jeffrulz]
 stage: released
 status: "v1.2"
 basedOn: "Reimplementation of the PICO-8 original"

@@ -4,7 +4,15 @@ description: "A Virtual Boy emulator for the Wii that adds colour to every game.
 updated: 2026-12-12
 emulates: ["Virtual Boy"]
 target: "wii"
-authors: ["cmyksoda (Wii port)", "yuk27 (VBoy Color)", "Ryphecha and Mednafen contributors (Beetle VB core)"]
+authors:
+  - id: cmyksoda
+    role: "Wii port"
+  - id: yuk27
+    role: "Original VBoy Color"
+  - id: ryphecha
+    role: "Beetle VB core"
+  - id: mednafen-team
+    role: "Beetle VB core"
 stage: released
 status: "v2.1.0, active"
 technique: "dynarec (V810 to PowerPC)"

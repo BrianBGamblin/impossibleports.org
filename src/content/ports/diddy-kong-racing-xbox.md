@@ -5,7 +5,7 @@ updated: 2026-10-24
 game: "Diddy Kong Racing (1997)"
 platform: "Nintendo 64"
 target: "xbox"
-authors: ["Team Resurgent", "HoRnEyDvL"]
+authors: [team-resurgent, horneydvl]
 stage: released
 status: "Source release, builds from your own ROM"
 basedOn: "Bruceleeto/Diddy-Kong-Racing decompilation and its Dreamcast/Linux ports, RXDK"

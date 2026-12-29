@@ -5,7 +5,7 @@ updated: 2026-04-14
 game: "Jetpac"
 platform: "ZX Spectrum"
 target: "nes"
-authors: ["mssola (Miquel Sabaté Solà)"]
+authors: [miquel-sabate-sola]
 stage: released
 status: "v1.0"
 basedOn: "Original 6502 rewrite"

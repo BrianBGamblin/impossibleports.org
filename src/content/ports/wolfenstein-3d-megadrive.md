@@ -5,7 +5,7 @@ updated: 2026-11-14
 game: "Wolfenstein 3D (id Software, 1992)"
 platform: "PC"
 target: "megadrive"
-authors: ["Haroldo Pinheiro (haroldo-ok)"]
+authors: [haroldo-pinheiro]
 stage: released
 status: "v0.1.1, work in progress"
 basedOn: "Native SGDK raycaster in C that loads converted id data files"

@@ -4,7 +4,7 @@ description: "Experimental Nintendo DS core for MiSTer, available as a hybrid ve
 updated: 2026-12-28
 emulates: ["Nintendo DS"]
 target: mister
-authors: ["SplashDev88", "GuardianSoul"]
+authors: [splashdev88, guardiansoul]
 stage: released
 status: "Experimental"
 basedOn: "GuardianSoul's openfpga-NintendoDS v0.6.0 (2.x)"

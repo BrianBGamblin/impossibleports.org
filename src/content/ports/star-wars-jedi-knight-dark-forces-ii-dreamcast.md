@@ -5,7 +5,7 @@ updated: 2026-07-05
 game: "Star Wars Jedi Knight: Dark Forces II (LucasArts, 1997)"
 platform: "PC"
 target: "dreamcast"
-authors: ["shinyquagsire23"]
+authors: [shinyquagsire23]
 stage: released
 status: "WIP target (v0.9.9)"
 basedOn: "OpenJKDF2 (decompilation-based reimplementation)"

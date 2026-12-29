@@ -5,7 +5,7 @@ updated: 2026-12-17
 game: "Quake (id Software, 1996)"
 platform: "PC"
 target: "snes"
-authors: ["pisiiki"]
+authors: [pisiiki]
 stage: released
 status: "v0.1.2, E1M1-E1M4, emulator only"
 basedOn: "id Software's GPL Quake source and QuakeC"

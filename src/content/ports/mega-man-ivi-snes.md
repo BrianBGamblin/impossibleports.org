@@ -5,7 +5,7 @@ updated: 2025-10-12
 game: "Mega Man 1–6 (Capcom, 1987–1993)"
 platform: "NES"
 target: "snes"
-authors: ["infidelity"]
+authors: [infidelity]
 stage: released
 status: "All six released"
 basedOn: "Original NES ROM code, hand-modified for SNES hardware"

@@ -4,7 +4,7 @@ description: "A 2010 port of the DeSmuME Nintendo DS emulator to the Wii."
 updated: 2010-06-27
 emulates: ["Nintendo DS"]
 target: "wii"
-authors: ["Arikado", "Dancinninja", "scanff", "firnis", "baby.lueshi"]
+authors: [arikado, dancinninja, scanff, firnis, baby-lueshi]
 stage: released
 status: "Released in 2010, discontinued"
 basedOn: "DeSmuME 0.95"

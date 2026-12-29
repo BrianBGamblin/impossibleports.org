@@ -5,7 +5,7 @@ updated: 2026-12-09
 game: "Grand Theft Auto 2 (1999)"
 platform: "PC"
 target: "xbox"
-authors: ["MrMilenko"]
+authors: [mrmilenko]
 stage: released
 status: "Test build v0.9.0-xbox.1"
 basedOn: "reG2 (reG2-project), gta2_re decompilation (CriminalRETeam), RXDK-SDL3"

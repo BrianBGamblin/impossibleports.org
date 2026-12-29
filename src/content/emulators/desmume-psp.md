@@ -4,7 +4,7 @@ description: "An experimental Nintendo DS emulator for the PSP-2000 and later."
 updated: 2021-08-24
 emulates: ["Nintendo DS"]
 target: "psp"
-authors: ["HCFcoder", "TheMrIron2", "Xiro (Lorenzo Grillo)"]
+authors: [hcfcoder, themriron2, xiro]
 stage: released
 status: "Experimental, most games too slow to play"
 technique: "Dynamic recompilation"

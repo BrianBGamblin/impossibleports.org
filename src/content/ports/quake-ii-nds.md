@@ -5,7 +5,7 @@ updated: 2008-02-10
 game: "Quake II"
 platform: "PC"
 target: "nds"
-authors: ["Simon Hall (simonjhall)"]
+authors: [simon-hall]
 stage: released
 status: "Prerelease 1"
 basedOn: "Quake II engine (GPL source release)"

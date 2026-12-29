@@ -4,7 +4,7 @@ description: "Super Nintendo emulator for the Game Boy Advance, written almost e
 updated: 2005-01-20
 emulates: ["Super Nintendo"]
 target: "gba"
-authors: ["Loopy", "Fredrik Ahlström (FluBBa)"]
+authors: [loopy, fredrik-ahlstrom]
 stage: released
 status: "v0.1F, discontinued"
 technique: "ARM assembly interpreter with per-game speed hacks; graphics mapped onto GBA tile hardware"

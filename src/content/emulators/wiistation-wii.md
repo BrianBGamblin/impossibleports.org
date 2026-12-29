@@ -4,7 +4,12 @@ description: "A PlayStation emulator for Wii that adds the Lightrec recompiler t
 updated: 2024-03-20
 emulates: ["PlayStation"]
 target: "wii"
-authors: ["xjsxjs197", "NiuuS (WiiSXRX)", "pcercuei (Lightrec)"]
+authors:
+  - xjsxjs197
+  - id: niuus
+    role: "WiiSXRX"
+  - id: paul-cercueil
+    role: "Lightrec recompiler"
 stage: released
 status: "Released, v3.2; repo still active"
 technique: "Dynamic recompilation (Lightrec, with an older PowerPC dynarec as an option)"

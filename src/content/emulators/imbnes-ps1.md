@@ -4,7 +4,12 @@ description: "The best-known NES emulator for the original PlayStation."
 updated: 2023-03-27
 emulates: ["NES"]
 target: "ps1"
-authors: ["Allan Blomquist", "nextvolume (1.3.4)", "Josh Byrnes (current repository)"]
+authors:
+  - allan-blomquist
+  - id: nextvolume
+    role: "Version 1.3.4"
+  - id: josh-byrnes
+    role: "Current repository"
 stage: released
 status: "Finished, no longer developed"
 bios: none

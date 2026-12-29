@@ -5,7 +5,7 @@ updated: 2026-12-03
 game: "Gran Turismo 2"
 platform: "PlayStation"
 target: "psp"
-authors: ["gutster95"]
+authors: [gutster95]
 stage: released
 status: "Converter v0.1"
 basedOn: "Static recompilation of the PS1 executable"

@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "OutRunners (Sega, 1993, arcade)"
 platform: "Arcade"
 target: saturn
-authors: ["johnMorgan42 (Ringo Dingo)"]
+authors: [johnmorgan42]
 stage: "released"
 status: "Released (v1.2)"
 basedOn: "A new Saturn program in C. Graphics, roads and sound are converted from the user's arcade, Mega Drive and 32X dumps."

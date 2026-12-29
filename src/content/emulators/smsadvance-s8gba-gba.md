@@ -4,7 +4,7 @@ description: "Sega 8-bit console emulators for the Game Boy Advance, updated in 
 updated: 2026-12-09
 emulates: ["Master System", "Game Gear", "SG-1000", "SC-3000", "ColecoVision"]
 target: "gba"
-authors: ["Fredrik Ahlström (FluBBa)"]
+authors: [fredrik-ahlstrom]
 stage: released
 status: "S8GBA v1.1.9, active"
 technique: "ARM assembly interpreter; graphics mapped onto GBA tile hardware"

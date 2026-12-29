@@ -4,7 +4,7 @@ description: "Sega 32X and Mega Drive games running on the Analogue Pocket."
 updated: 2026-12-28
 emulates: ["32X", "Mega Drive / Genesis"]
 target: analoguepocket
-authors: ["armyofgnomes", "srg320 (Sergey Dvodnenko)"]
+authors: [armyofgnomes, sergiy-dvodnenko]
 stage: released
 status: "v0.4.4, work in progress"
 basedOn: "S32X_MiSTer"

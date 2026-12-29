@@ -5,7 +5,7 @@ updated: 2023-08-06
 game: "Myst (Cyan, 1993)"
 platform: "PC"
 target: "atari2600"
-authors: ["Vince Weaver"]
+authors: [vince-weaver]
 stage: released
 status: "v2.6"
 basedOn: "Original 6502 code (cc65), with scenes redrawn by hand from the original game"

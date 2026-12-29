@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Street Fighter III: 3rd Strike"
 platform: "Arcade"
 target: "saturn"
-authors: ["GMRemixJCZ (BARCADE)"]
+authors: [gmremixjcz]
 stage: upcoming
 status: "Work in progress"
 youtube:

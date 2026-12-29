@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Daytona USA 2: Power Edition (Sega AM2, 1998, arcade)"
 platform: "Arcade"
 target: "saturn"
-authors: ["Ziimbiian"]
+authors: [ziimbiian]
 stage: upcoming
 status: "Prototype shown on real hardware; no build"
 basedOn: "A new Saturn renderer and game code, written with AI assistance, with the car and track remade in Blender from the arcade game"

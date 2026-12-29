@@ -4,7 +4,14 @@ description: "2026 continuation of the 2008 Nintendo 64 emulator for Dreamcast."
 updated: 2026-12-28
 emulates: ["Nintendo 64"]
 target: "dreamcast"
-authors: ["oreldes62-star", "Simpson474 (2008 Dreamcast port)", "StrmnNrmn (Daedalus)", "Azimer (HLE audio)"]
+authors:
+  - oreldes62-star
+  - id: simpson474
+    role: "2008 Dreamcast port"
+  - id: strmnnrmn
+    role: "Original Daedalus author"
+  - id: azimer
+    role: "HLE audio"
 stage: released
 status: "v32, tested in Flycast only"
 technique: "MIPS to SH-4 dynarec, HLE audio, PowerVR rendering, native replacements for some game routines"

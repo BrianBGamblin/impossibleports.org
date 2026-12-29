@@ -4,7 +4,7 @@ description: "The arcade version of Sega Rally 2, not the 1999 Dreamcast release
 updated: 2026-12-20
 game: "Sega Rally 2"
 platform: "Arcade"
-authors: ["StiffPeaks"]
+authors: [stiffpeaks]
 stage: "upcoming"
 status: "In development; arcade mode shown running"
 website: "https://www.youtube.com/@StiffPeak"

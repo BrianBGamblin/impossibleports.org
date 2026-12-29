@@ -5,7 +5,7 @@ updated: 2026-12-26
 game: "World Rally 2: Twin Racing (Gaelco, 1995)"
 platform: "Arcade"
 target: saturn
-authors: ["Stratoslava"]
+authors: [stratoslava]
 stage: "released"
 status: "v1.1"
 basedOn: "Undocumented; a browser patcher builds the disc from your own wrally2 ROM set"

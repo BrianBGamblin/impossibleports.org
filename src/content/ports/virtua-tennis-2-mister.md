@@ -5,7 +5,7 @@ updated: 2026-12-24
 game: "Virtua Tennis 2"
 platform: "Arcade"
 target: mister
-authors: ["Tourniquet (DecompRecomp)"]
+authors: [tourniquet]
 stage: released
 status: "Released, version 0.9.6"
 basedOn: "The arcade program, translated by Tourniquet's tools"

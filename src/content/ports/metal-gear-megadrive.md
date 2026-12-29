@@ -5,7 +5,7 @@ updated: 2025-12-01
 game: "Metal Gear"
 platform: "MSX"
 target: "megadrive"
-authors: ["h0ffman"]
+authors: [h0ffman]
 stage: released
 status: "v1.2"
 basedOn: "Reverse-engineered MSX2 code via h0ffman's Amiga port"

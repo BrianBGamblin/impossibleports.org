@@ -5,7 +5,7 @@ updated: 2026-12-06
 game: "Super Mario Galaxy (Wii, 2007)"
 platform: "Wii"
 target: "ps2"
-authors: ["danielnuld"]
+authors: [danielnuld]
 stage: released
 status: "Playable start to finish (source build)"
 basedOn: "Petari (SMGCommunity Super Mario Galaxy decompilation)"

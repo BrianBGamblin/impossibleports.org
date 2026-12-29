@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "OutRun (Sega, 1986)"
 platform: "Arcade"
 target: "neogeo"
-authors: ["BenDk97"]
+authors: [bendk97]
 stage: released
 status: "v2.4.0 (work in progress)"
 basedOn: "Sega's original arcade 68000 program runs natively on the Neo Geo, with the road and scenery pre-computed and drawn with Neo Geo sprites"

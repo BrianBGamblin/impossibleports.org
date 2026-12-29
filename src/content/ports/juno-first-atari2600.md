@@ -5,7 +5,7 @@ updated: 2024-10-13
 game: "Juno First (Konami, 1983)"
 platform: "Arcade"
 target: "atari2600"
-authors: ["Chris Walton"]
+authors: [chris-walton]
 stage: released
 status: "Released (Champ Games Presents reissue)"
 basedOn: "Original 6502 code written against the arcade game's design"

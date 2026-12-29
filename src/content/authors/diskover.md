@@ -1,0 +1,5 @@
+---
+name: Diskover
+aliases:
+  - RetroNES
+---

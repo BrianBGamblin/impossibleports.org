@@ -4,7 +4,7 @@ description: "Konami's mid-1990s 3D racing arcade games as MiSTer cores."
 updated: 2026-11-16
 emulates: ["Arcade"]
 target: mister
-authors: ["Jose Luis Rodriguez (jlrh)"]
+authors: [jose-luis-rodriguez]
 stage: released
 status: "Work in progress"
 technique: "FPGA recreation of the PowerPC 403GA, SHARC and Konami 3D chips, written new for these cores"

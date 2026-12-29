@@ -5,7 +5,7 @@ updated: 2026-12-22
 game: "F-Zero X (Nintendo, 1998)"
 platform: "Nintendo 64"
 target: saturn
-authors: ["lamb2k"]
+authors: [lamb2k]
 stage: "upcoming"
 status: "Work in progress. The demo build runs the menus and a full three-lap Mute City 1 Grand Prix with rivals, music and sound. It has run in the Ymir emulator only, below the 60 fps target. No playable release yet."
 basedOn: "G-Diffuser (Zorkats), a PC port built on the inspectredc/fzerox decompilation; SH2ZAM; Yaul"

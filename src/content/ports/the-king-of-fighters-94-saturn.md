@@ -5,7 +5,7 @@ updated: 2026-12-20
 game: "The King of Fighters '94 (1994)"
 platform: "Neo Geo"
 target: "saturn"
-authors: ["Pep Alacant (PepAlacant)"]
+authors: [pep-alacant]
 stage: released
 status: "Released (builder updated with fixes)"
 ownFiles: true

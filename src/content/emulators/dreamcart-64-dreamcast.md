@@ -4,7 +4,7 @@ description: "Plays real Nintendo 64 cartridges on a Dreamcast through a home-bu
 updated: 2026-11-14
 emulates: ["Nintendo 64"]
 target: "dreamcast"
-authors: ["Throaty Mumbo"]
+authors: [throaty-mumbo]
 stage: released
 status: "Public source and board files, no binary"
 technique: "Dynamic recompiler (MIPS to SH-4) with a translation cache and high-level audio emulation"

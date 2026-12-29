@@ -4,7 +4,7 @@ description: "A Neo Geo CD emulator for the Dreamcast that runs the original con
 updated: 2026-10-14
 emulates: ["Neo Geo CD"]
 target: "dreamcast"
-authors: ["andruxaster"]
+authors: [andruxaster]
 stage: released
 status: "Experimental, source only"
 technique: "Low-level emulation with SH-4 assembly CPU cores (FAME and RAZE) and PowerVR rendering"

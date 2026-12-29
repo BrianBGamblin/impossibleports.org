@@ -4,7 +4,7 @@ description: "An early Sega Saturn emulator for the Dreamcast that already start
 updated: 2026-12-19
 emulates: ["Saturn"]
 target: "dreamcast"
-authors: ["DerPlayer", "an unnamed friend"]
+authors: [derplayer]
 stage: upcoming
 status: "In development; a test build without games is public"
 technique: "Emulator/hypervisor hybrid (author's words); the on-screen display shows a JIT and mentions an interpreter"

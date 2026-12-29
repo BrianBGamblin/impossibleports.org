@@ -5,7 +5,7 @@ updated: 2026-11-12
 game: "The Legend of Zelda: Majora's Mask"
 platform: "Nintendo 64"
 target: "psp"
-authors: ["z2442"]
+authors: [z2442]
 stage: released
 status: "Work-in-progress CI build"
 basedOn: "The zeldaret Majora's Mask decompilation, with the oot-PSP backend"

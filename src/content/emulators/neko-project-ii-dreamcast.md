@@ -4,7 +4,10 @@ description: "Port of the Neko Project II PC-9801 emulator to the Dreamcast."
 updated: 2013-05-11
 emulates: ["PC-98"]
 target: "dreamcast"
-authors: ["histat", "NP2 developer team (original emulator)"]
+authors:
+  - histat
+  - id: np2-developer-team
+    role: "Original emulator"
 stage: released
 status: "Released, inactive since 2013"
 basedOn: "Neko Project II"

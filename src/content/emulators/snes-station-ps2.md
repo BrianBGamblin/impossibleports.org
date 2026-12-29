@@ -4,7 +4,7 @@ description: "An early Super Nintendo emulator for the PlayStation 2, based on S
 updated: 2004-01-24
 emulates: ["Super Nintendo"]
 target: "ps2"
-authors: ["Hiryu", "Snes9x team"]
+authors: [hiryu, snes9x-team]
 stage: released
 status: "Discontinued"
 basedOn: "Snes9x 1.41"

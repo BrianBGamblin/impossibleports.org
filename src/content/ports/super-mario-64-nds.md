@@ -5,7 +5,7 @@ updated: 2026-06-14
 game: "Super Mario 64"
 platform: "Nintendo 64"
 target: "nds"
-authors: ["Tobi Friedly", "Hydr8gon"]
+authors: [brendan-tobias-friedly, hydr8gon]
 stage: released
 status: "Released, build from source"
 basedOn: "sm64 decompilation via Hydr8gon's DSi port"

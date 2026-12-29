@@ -5,7 +5,7 @@ updated: 2026-10-31
 game: "Sonic the Hedgehog (2013)"
 platform: "Mobile"
 target: "dreamcast"
-authors: ["DCRSDK"]
+authors: [dcrsdk]
 stage: released
 status: "Released"
 ownFiles: true

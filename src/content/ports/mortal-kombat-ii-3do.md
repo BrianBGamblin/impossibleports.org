@@ -5,7 +5,7 @@ updated: 2026-04-04
 game: "Mortal Kombat II"
 platform: "Arcade"
 target: "3do"
-authors: ["3DO HD (Shaun)"]
+authors: ['3do-hd']
 stage: released
 status: "V12.0 (final planned update)"
 basedOn: "New 3DO code using arcade assets"

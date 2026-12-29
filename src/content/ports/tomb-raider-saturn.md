@@ -4,7 +4,7 @@ description: "Tomb Raider on a new Saturn engine built from OpenLara, at 30fps."
 updated: 2026-11-10
 game: "Tomb Raider (Core Design, 1996)"
 target: saturn
-authors: ["AJBats"]
+authors: [ajbats]
 stage: "released"
 status: "Engineering sample 1 (WIP)"
 basedOn: "OpenLara's game logic, with a new Saturn renderer"

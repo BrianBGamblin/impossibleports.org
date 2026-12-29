@@ -4,7 +4,10 @@ description: "A PC tool that recompiles a user's own N64 ROM into a program for 
 updated: 2026-11-08
 emulates: ["Nintendo 64"]
 target: "xbox"
-authors: ["TechProGabe (Gabe Conway)", "Wiseguy (N64Recomp)"]
+authors:
+  - techprogabe
+  - id: wiseguy
+    role: "N64Recomp"
 stage: released
 status: "Experimental release"
 technique: "static recompilation with a high-level runtime and an interpreter for code not recompiled"

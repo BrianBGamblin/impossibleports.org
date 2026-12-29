@@ -5,7 +5,7 @@ updated: 2026-12-15
 game: "Shadow of the Beast (Psygnosis, 1989)"
 platform: "Amiga"
 target: "neogeo"
-authors: ["BenDk97"]
+authors: [bendk97]
 stage: released
 status: "v1.0.6"
 basedOn: "Original Amiga 68000 game code with a rebuilt Neo Geo hardware layer"

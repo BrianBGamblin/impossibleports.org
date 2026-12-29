@@ -5,7 +5,7 @@ updated: 2026-09-07
 game: "Diddy Kong Racing"
 platform: "Nintendo 64"
 target: "gamecube"
-authors: ["RyoSaeba89"]
+authors: [ryosaeba89]
 stage: released
 status: "v0.5.0"
 basedOn: "DavidSM64/Diddy-Kong-Racing decompilation"

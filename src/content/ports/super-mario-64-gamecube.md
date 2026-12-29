@@ -5,7 +5,7 @@ updated: 2026-06-05
 game: "Super Mario 64"
 platform: "Nintendo 64"
 target: "gamecube"
-authors: ["mkst (Mark Street)", "PalindromicBreadLoaf"]
+authors: [mark-street, palindromicbreadloaf]
 stage: released
 status: "Source only, WIP"
 basedOn: "n64decomp SM64 decompilation (sm64-port)"

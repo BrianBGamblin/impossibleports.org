@@ -4,7 +4,7 @@ description: "A Neo Geo emulator for the Nintendo DS."
 updated: 2020-08-26
 emulates: ["Neo Geo"]
 target: "nds"
-authors: ["Ben Ingram (Ingramb)"]
+authors: [ben-ingram]
 stage: released
 status: "Original at 0.2.0; community builds up to 0.2.1b, source fork still maintained"
 technique: "Graphics are mostly drawn as textured quads on the DS 3D hardware"

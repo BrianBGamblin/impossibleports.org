@@ -5,7 +5,7 @@ updated: 2026-03-09
 game: "Super C (Konami, 1990)"
 platform: "NES"
 target: "snes"
-authors: ["infidelity"]
+authors: [infidelity]
 stage: released
 status: "Rev-B"
 basedOn: "Original NES ROM code, hand-modified for SNES hardware"

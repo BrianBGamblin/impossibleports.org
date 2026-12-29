@@ -4,7 +4,10 @@ description: "Amiga 500 emulator for Dreamcast with a 68000 core written for the
 updated: 2011-04-05
 emulates: ["Amiga"]
 target: "dreamcast"
-authors: ["Chui", "Fox68k (FAME 68000 core)"]
+authors:
+  - chui
+  - id: fox68k
+    role: "68000 core"
 stage: released
 status: "Released (RC3), inactive"
 technique: "SH4 68000 core (FAME), auto frameskip"

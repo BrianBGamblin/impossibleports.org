@@ -5,7 +5,7 @@ updated: 2026-12-24
 game: "Super Metroid"
 platform: "Super Nintendo"
 target: saturn
-authors: ["stratoslava"]
+authors: [stratoslava]
 stage: "released"
 status: "Patch 1.2.1, near 60fps"
 basedOn: "snesrev's C reimplementation (snesrev/sm)"

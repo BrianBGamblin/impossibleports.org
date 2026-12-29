@@ -4,7 +4,7 @@ description: "A Z80 recompiler for the PlayStation, running a Master System and 
 updated: 2026-12-22
 emulates: ["Master System", "ZX Spectrum"]
 target: "ps1"
-authors: ["Rix (rixnobis)"]
+authors: [rix]
 stage: released
 status: "Source only; limited to 48K games"
 technique: "Z80 to MIPS dynamic recompilation, with an interpreter"

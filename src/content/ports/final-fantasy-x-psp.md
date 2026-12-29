@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Final Fantasy X"
 platform: "PlayStation 2"
 target: "psp"
-authors: ["nex86"]
+authors: [nex86]
 stage: released
 status: "v0.1.3 development build"
 basedOn: "khasinski/final-fantasy-x-decomp"

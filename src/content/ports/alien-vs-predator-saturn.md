@@ -5,7 +5,7 @@ updated: 2026-11-23
 game: "Alien vs. Predator (Capcom, 1994, arcade)"
 platform: "Arcade"
 target: saturn
-authors: ["lamb2k (Steven Lamb)"]
+authors: [lamb2k]
 stage: "released"
 status: "Beta (v0.1.3)"
 basedOn: "The arcade's 68000 code translated to C and checked against MAME, using lamb2k's CPS2-to-Saturn porting kit"

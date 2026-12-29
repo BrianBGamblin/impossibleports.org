@@ -5,7 +5,7 @@ updated: 2026-03-27
 game: "Road Fighter (Konami, 1984)"
 platform: "Arcade"
 target: "mastersystem"
-authors: ["badcomputer", "chirinea"]
+authors: [badcomputer, chirinea]
 stage: released
 status: "v1.2"
 basedOn: "New code; assets and design converted from the arcade game"

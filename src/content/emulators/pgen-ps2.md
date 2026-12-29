@@ -4,7 +4,12 @@ description: "Mega Drive / Genesis emulator for the PlayStation 2, first release
 updated: 2007-03-18
 emulates: ["Mega Drive / Genesis"]
 target: "ps2"
-authors: ["Nick Van Veen (Sjeep)", "James Ponder (Generator)", "AKuHAK (later readaptation)"]
+authors:
+  - nick-van-veen
+  - id: james-ponder
+    role: "Original Generator emulator"
+  - id: akuhak
+    role: "Later readaptation"
 stage: released
 status: "Released, no longer developed"
 basedOn: "Generator by James Ponder"

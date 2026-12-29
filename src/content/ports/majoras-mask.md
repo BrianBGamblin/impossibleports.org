@@ -4,7 +4,7 @@ description: "The three-day cycle, compiled for the Dreamcast."
 updated: 2026-12-16
 game: "The Legend of Zelda: Majora's Mask"
 platform: "Nintendo 64"
-authors: ["EvilFrenchie"]
+authors: [evilfrenchie]
 stage: "released"
 status: "In active development; build it from source"
 ownFiles: true

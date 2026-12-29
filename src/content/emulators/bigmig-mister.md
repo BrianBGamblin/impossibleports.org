@@ -4,7 +4,7 @@ description: "An Amiga for MiSTer with its processor on the ARM chip and a 3D ca
 updated: 2026-12-27
 emulates: ["Amiga"]
 target: mister
-authors: ["Ruben Aparicio (raparici)"]
+authors: [ruben-aparicio]
 stage: released
 status: "Released and updated often"
 basedOn: "Minimig for MiSTer, Emu68, RasterIX"

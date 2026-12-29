@@ -5,7 +5,7 @@ updated: 2020-09-08
 game: "Another World / Out of This World (Delphine Software, 1991)"
 platform: "PC"
 target: "n64"
-authors: ["jnmartin84"]
+authors: [jnmartin84]
 stage: released
 status: "Source release, build from own data"
 basedOn: "Another-World-Bytecode-Interpreter (Fabien Sanglard)"

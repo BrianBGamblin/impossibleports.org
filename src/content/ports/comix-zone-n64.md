@@ -5,7 +5,7 @@ updated: 2026-10-10
 game: "Comix Zone (Sega Technical Institute, 1995)"
 platform: "Mega Drive / Genesis"
 target: "n64"
-authors: ["Frogbull"]
+authors: [frogbull]
 stage: upcoming
 status: "Early build; first two pages playable"
 ownFiles: false

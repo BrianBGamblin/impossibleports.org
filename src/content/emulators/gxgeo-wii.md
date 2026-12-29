@@ -4,7 +4,10 @@ description: "A Wii port of the GnGeo Neo Geo emulator."
 updated: 2010-11-19
 emulates: ["Neo Geo"]
 target: "wii"
-authors: ["Matt Jeffery (blizzo)", "Mathieu Peponas (original GnGeo)"]
+authors:
+  - matt-jeffery
+  - id: mathieu-peponas
+    role: "Original GnGeo"
 stage: released
 status: "Abandoned; last build r23"
 basedOn: "GnGeo 0.7"

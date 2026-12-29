@@ -4,7 +4,7 @@ description: "A Super Nintendo emulator for PSP that draws most SNES graphics wi
 updated: 2018-04-05
 emulates: ["Super Nintendo"]
 target: "psp"
-authors: ["YoyoFR", "Laxer3a", "esmjanus"]
+authors: [yoyofr, laxer3a, esmjanus]
 stage: released
 status: "Released, last build 2018"
 technique: "Hardware-accelerated rendering on the PSP GU, Media Engine sound, per-game speed hacks"

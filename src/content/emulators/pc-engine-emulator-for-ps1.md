@@ -4,7 +4,7 @@ description: "Runs PC Engine and SuperGrafx cartridge games on the original Play
 updated: 2026-12-17
 emulates: ["PC Engine / TurboGrafx-16", "SuperGrafx"]
 target: "ps1"
-authors: ["old_pirate (itch.io)", "TZAR (name shown in the program)"]
+authors: [old-pirate, tzar]
 stage: released
 status: "Released, 1.0"
 bios: none

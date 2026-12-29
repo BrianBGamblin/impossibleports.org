@@ -5,7 +5,7 @@ updated: 2026-12-24
 game: "Giga Wing 2"
 platform: "Arcade"
 target: mister
-authors: ["Tourniquet (DecompRecomp)"]
+authors: [tourniquet]
 stage: released
 status: "Released, version 1.0.1"
 basedOn: "Tourniquet's own decompilation of the arcade program"

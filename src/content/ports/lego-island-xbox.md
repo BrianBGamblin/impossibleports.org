@@ -5,7 +5,7 @@ updated: 2026-10-20
 game: "LEGO Island"
 platform: "PC"
 target: "xbox"
-authors: ["Team Resurgent", "EqUiNoX"]
+authors: [team-resurgent, equinox]
 stage: upcoming
 status: "Work in progress"
 basedOn: "isle-portable (isledecomp decompilation)"

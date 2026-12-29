@@ -4,7 +4,7 @@ description: "A hybrid Dreamcast emulator for MiSTer that recompiles the console
 updated: 2026-10-24
 emulates: ["Dreamcast"]
 target: "mister"
-authors: ["skmp"]
+authors: [skmp]
 stage: released
 status: "Release r6b, experimental"
 technique: "Dynamic recompiler (JIT) on the ARM, PowerVR2 graphics in the FPGA"

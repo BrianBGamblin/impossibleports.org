@@ -4,7 +4,7 @@ description: "A SNES emulator for the N64, written in assembly."
 updated: 2025-07-11
 emulates: ["Super Nintendo"]
 target: "n64"
-authors: ["Hydr8gon"]
+authors: [hydr8gon]
 stage: released
 status: "Released, last build July 2025"
 technique: "Hand-written assembly, RSP rendering, HLE DSP-1"

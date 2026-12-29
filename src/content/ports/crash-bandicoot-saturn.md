@@ -5,7 +5,7 @@ updated: 2026-11-16
 game: "Crash Bandicoot"
 platform: "PlayStation"
 target: saturn
-authors: ["Frogbull"]
+authors: [frogbull]
 stage: "upcoming"
 status: "First level playable in a Patreon-only demo"
 basedOn: "wurlyfox's c1 decompilation and PC port"

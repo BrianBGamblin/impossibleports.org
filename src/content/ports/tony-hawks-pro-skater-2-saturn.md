@@ -5,7 +5,7 @@ updated: 2026-12-05
 game: "Tony Hawk's Pro Skater 2"
 platform: "PlayStation"
 target: "saturn"
-authors: ["Falador321"]
+authors: [falador321]
 stage: upcoming
 status: "Work in progress"
 youtube:

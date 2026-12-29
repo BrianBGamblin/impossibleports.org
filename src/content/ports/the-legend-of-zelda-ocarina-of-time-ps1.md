@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "The Legend of Zelda: Ocarina of Time (Nintendo, 1998)"
 platform: "Nintendo 64"
 target: "ps1"
-authors: ["Bonnie Studios (EBonura / izzy88izzy)"]
+authors: [bonnie-studios]
 stage: released
 status: "v0.5.0, WIP (Deku Tree to Hyrule Field)"
 basedOn: "zeldaret/oot decompilation (reference)"

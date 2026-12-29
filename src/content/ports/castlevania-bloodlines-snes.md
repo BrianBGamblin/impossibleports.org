@@ -5,7 +5,7 @@ updated: 2025-11-22
 game: "Castlevania: Bloodlines (Konami, 1994)"
 platform: "Mega Drive / Genesis"
 target: "snes"
-authors: ["Proteus Resurrection (Super Proteus)"]
+authors: [proteus-resurrection]
 stage: upcoming
 status: "In development, no public demo"
 youtube:

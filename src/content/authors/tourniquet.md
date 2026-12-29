@@ -1,0 +1,5 @@
+---
+name: Tourniquet
+aliases:
+  - DecompRecomp
+---

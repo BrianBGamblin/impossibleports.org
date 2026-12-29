@@ -4,7 +4,7 @@ description: "Open source Super Nintendo emulator for the Game Boy Advance."
 updated: 2006-08-15
 emulates: ["Super Nintendo"]
 target: "gba"
-authors: ["bubble2k"]
+authors: [bubble2k]
 stage: released
 status: "v0.26 beta, inactive"
 technique: "ARM assembly interpreter with per-game speed hacks; graphics mapped onto GBA tile hardware"

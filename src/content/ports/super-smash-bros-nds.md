@@ -5,7 +5,7 @@ updated: 2026-12-19
 game: "Super Smash Bros."
 platform: "Nintendo 64"
 target: "nds"
-authors: ["rockenrooster"]
+authors: [rockenrooster]
 stage: released
 status: "Released (Versions A and B), build from source"
 basedOn: "BattleShip / ssb-decomp-re decompilation"

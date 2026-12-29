@@ -5,7 +5,7 @@ updated: 2026-12-23
 game: "Diablo"
 platform: "PC"
 target: "gba"
-authors: ["Bangoo (bangooh)"]
+authors: [bangoo]
 stage: released
 status: "v0.9.7.11"
 basedOn: "Original GBA engine referencing Devilution/DevilutionX"

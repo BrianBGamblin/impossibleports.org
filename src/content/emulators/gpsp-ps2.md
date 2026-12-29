@@ -4,7 +4,7 @@ description: "The gpSP Game Boy Advance emulator, adapted for the PlayStation 2 
 updated: 2025-11-20
 emulates: ["Game Boy Advance"]
 target: "ps2"
-authors: ["Exophase", "David Guillen Fandos (davidgfnet)", "Francisco Javier Trujillo Mata (fjtrujy)", "libretro"]
+authors: [exophase, david-guillen-fandos, francisco-javier-trujillo-mata, libretro]
 stage: released
 status: "Released, included in RetroArch for PS2"
 technique: "Dynamic recompiler (ARM to MIPS)"

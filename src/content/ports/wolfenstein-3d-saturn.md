@@ -5,7 +5,7 @@ updated: 2022-12-30
 game: "Wolfenstein 3D (id Software, 1992)"
 platform: "PC"
 target: saturn
-authors: ["vbt"]
+authors: [vbt]
 stage: "released"
 status: "2022 competition build (multiboot)"
 basedOn: "Wolf4SDL (from id's released Wolfenstein 3D source)"

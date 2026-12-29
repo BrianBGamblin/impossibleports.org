@@ -5,7 +5,7 @@ updated: 2026-11-12
 game: "The Legend of Zelda: Majora's Mask"
 platform: "Nintendo 64"
 target: "xbox"
-authors: ["Team Resurgent"]
+authors: [team-resurgent]
 stage: released
 status: "Source release (build with own ROM)"
 basedOn: "2Ship2Harkinian (zeldaret MM decompilation)"

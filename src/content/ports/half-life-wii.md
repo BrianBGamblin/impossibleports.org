@@ -5,7 +5,7 @@ updated: 2026-12-09
 game: "Half-Life"
 platform: "PC"
 target: "wii"
-authors: ["MintFerret", "Gerardo-Hub17", "twixerisss"]
+authors: [mintferret, gerardo-hub17, twixerisss]
 stage: released
 status: "v1.0.3"
 basedOn: "Xash3D FWGS, hlsdk-portable, SDL2 and OpenGX"

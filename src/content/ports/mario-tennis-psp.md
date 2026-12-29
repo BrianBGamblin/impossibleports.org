@@ -5,7 +5,7 @@ updated: 2026-12-16
 game: "Mario Tennis"
 platform: "Nintendo 64"
 target: "psp"
-authors: ["Sanabrea"]
+authors: [sanabrea]
 stage: released
 status: "v1.0.0"
 basedOn: "N64Recomp static recompilation"

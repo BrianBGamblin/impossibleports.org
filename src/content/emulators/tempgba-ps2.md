@@ -4,7 +4,7 @@ description: "A standalone Game Boy Advance emulator for the PlayStation 2, deri
 updated: 2026-10-03
 emulates: ["Game Boy Advance"]
 target: "ps2"
-authors: ["belek666", "andymcca", "Nebuleon", "Normmatt", "BassAceGold", "Exophase"]
+authors: [belek666, andymcca, nebuleon, normmatt, bassacegold, exophase]
 stage: released
 status: "Released, updated in 2026"
 technique: "Dynamic recompiler (ARM to MIPS)"

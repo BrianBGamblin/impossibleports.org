@@ -5,7 +5,12 @@ updated: 2026-11-20
 game: "Plants vs. Zombies GOTY Edition"
 platform: "PC"
 target: "wii"
-authors: ["OptiJuegos", "headshot2017 (base fork)", "Patoke (decompilation)"]
+authors:
+  - optijuegos
+  - id: headshot2017
+    role: "Base fork"
+  - id: patoke
+    role: "Decompilation"
 stage: released
 status: "Source release, playable"
 basedOn: "re-plants-vs-zombies decompilation (Patoke) via headshot2017's fork"

@@ -4,7 +4,7 @@ description: "A CHIP-8 emulator for the ColecoVision that fits in a 2 KB ROM."
 updated: 1997-06-12
 emulates: ["CHIP-8"]
 target: "colecovision"
-authors: ["Marcel de Kogel"]
+authors: [marcel-de-kogel]
 stage: released
 status: "1.0, final"
 technique: "Z80 assembly engine"

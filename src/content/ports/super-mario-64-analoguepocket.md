@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Super Mario 64"
 platform: "Nintendo 64"
 target: analoguepocket
-authors: ["ThinkElastic"]
+authors: [thinkelastic]
 stage: released
 status: "v1.1.1, source only"
 basedOn: "The SM64 PC port and the n64decomp decompilation"

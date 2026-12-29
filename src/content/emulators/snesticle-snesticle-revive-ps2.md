@@ -4,7 +4,7 @@ description: "A Super Nintendo emulator from about 2004, revived for the PlaySta
 updated: 2026-12-27
 emulates: ["Super Nintendo", "NES"]
 target: "ps2"
-authors: ["Icer Addis", "ReyFxck"]
+authors: [icer-addis, reyfxck]
 stage: released
 status: "Released, in active development"
 technique: "Assembly-language 65816 CPU core; an experimental R5900 dynamic recompiler for the Super FX chip exists in test builds"

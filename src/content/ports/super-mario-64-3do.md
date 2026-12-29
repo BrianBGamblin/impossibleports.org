@@ -5,7 +5,7 @@ updated: 2026-07-20
 game: "Super Mario 64"
 platform: "Nintendo 64"
 target: "3do"
-authors: ["Eyepatch Entertainment"]
+authors: [eyepatch-entertainment]
 stage: upcoming
 status: "Tech demo (v107), no public build"
 basedOn: "Assets and level data from the Super Mario 64 decompilation, with a new 3DO cel-engine renderer"

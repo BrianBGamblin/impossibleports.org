@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "Marvel vs. Capcom 2"
 platform: "Arcade"
 target: mister
-authors: ["gibletto"]
+authors: [gibletto]
 stage: released
 status: "Released, version 1.1.4"
 basedOn: "gibletto's byte-matching decompilation of the NAOMI and Dreamcast versions"

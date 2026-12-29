@@ -5,7 +5,7 @@ updated: 2026-09-04
 game: "Mario Kart 64 (1996)"
 platform: "Nintendo 64"
 target: "xbox"
-authors: ["Team Resurgent", "EqUiNoX", "HoRnEyDvL"]
+authors: [team-resurgent, equinox, horneydvl]
 stage: released
 status: "Source release, builds from your own ROM"
 basedOn: "n64decomp mk64 decompilation, jnmartin84's Dreamcast port, RXDK"

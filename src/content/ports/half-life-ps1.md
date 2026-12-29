@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "Half-Life (Valve, 1998)"
 platform: "PC"
 target: "ps1"
-authors: ["Bonnie Studios (EBonura / izzy88izzy)"]
+authors: [bonnie-studios]
 stage: released
 status: "v0.5.0, WIP"
 basedOn: "Original Rust reimplementation informed by Valve's public Half-Life SDK"

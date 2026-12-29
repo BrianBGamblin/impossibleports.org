@@ -5,7 +5,7 @@ updated: 2026-12-26
 game: "Grand Theft Auto 2"
 platform: "PC"
 target: "n64"
-authors: ["Sunshinin11", "BigChat88"]
+authors: [sunshinin11, bigchat88]
 stage: released
 status: "v0.12.0"
 basedOn: "gta2_re decompilation (CriminalRETeam), on libdragon"

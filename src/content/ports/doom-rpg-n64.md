@@ -5,7 +5,7 @@ updated: 2026-10-14
 game: "Doom RPG (id Software / Fountainhead, 2005)"
 platform: "Mobile"
 target: "n64"
-authors: ["BigChat88"]
+authors: [bigchat88]
 stage: released
 status: "v1.1.0"
 basedOn: "DoomRPG-RE (Erick194)"

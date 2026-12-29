@@ -5,7 +5,7 @@ updated: 2026-12-07
 game: "Halo: Combat Evolved"
 platform: "Xbox"
 target: "n64"
-authors: ["JackTulli"]
+authors: [jacktulli]
 stage: released
 status: "v0.8.0"
 basedOn: "halo-ce-universal / OpenCE decompilation of the Xbox game, on libdragon and tiny3d"

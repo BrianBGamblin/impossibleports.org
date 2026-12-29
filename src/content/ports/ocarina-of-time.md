@@ -4,7 +4,7 @@ description: "Hyrule, drawn by the PowerVR."
 updated: 2026-09-04
 game: "The Legend of Zelda: Ocarina of Time"
 platform: "GameCube"
-authors: ["Bruce", "jnmartin84"]
+authors: [bruce, jnmartin84]
 stage: "released"
 status: "Build it from source"
 ownFiles: true

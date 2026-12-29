@@ -5,7 +5,7 @@ updated: 2026-12-17
 game: "The Legend of Zelda: Ocarina of Time"
 platform: "Nintendo 64"
 target: saturn
-authors: ["Costenaro Play"]
+authors: [costenaro-play]
 stage: "upcoming"
 status: "Experimental, in development"
 basedOn: "Costenaro Play's earlier Sega 32X adaptation"

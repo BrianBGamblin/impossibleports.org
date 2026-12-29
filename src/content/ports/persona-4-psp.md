@@ -5,7 +5,7 @@ updated: 2026-12-25
 game: "Shin Megami Tensei: Persona 4"
 platform: "PlayStation 2"
 target: "psp"
-authors: ["dreikk91"]
+authors: [dreikk91]
 stage: released
 status: "Pre-release b959"
 basedOn: "Raikaru/Persona4-Decompilation"

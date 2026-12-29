@@ -5,7 +5,7 @@ updated: 2026-09-25
 game: "Banjo-Kazooie"
 platform: "Nintendo 64"
 target: "dreamcast"
-authors: ["DCRSDK"]
+authors: [dcrsdk]
 stage: upcoming
 status: "Teaser footage"
 basedOn: "Presumably the Banjo-Kazooie N64 decompilation (not confirmed by the author)"

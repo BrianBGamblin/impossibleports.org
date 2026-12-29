@@ -5,7 +5,7 @@ updated: 2026-11-14
 game: "Geometry Wars: Retro Evolved 2 (2008)"
 platform: "Xbox 360"
 target: "xbox"
-authors: ["GTTeancum"]
+authors: [gtteancum]
 stage: released
 status: "v0.9.0"
 basedOn: "Geometry Wars: Retro Evolved 2 PC port by saulob (ReXGlue static recompilation), nxdk"

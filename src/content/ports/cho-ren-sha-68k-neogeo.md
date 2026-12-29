@@ -5,7 +5,7 @@ updated: 2026-12-25
 game: "Cho Ren Sha 68K (Famibe no Yosshin, 1995)"
 platform: "Sharp X68000"
 target: "neogeo"
-authors: ["Todd Gill (Retro Frog)"]
+authors: [todd-gill]
 stage: released
 status: "v1"
 basedOn: "Original freeware X68000 code"

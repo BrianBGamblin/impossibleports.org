@@ -5,7 +5,7 @@ updated: 2026-11-25
 game: "Parodius Da!"
 platform: "Arcade"
 target: "megadrive"
-authors: ["Gabriel Pyron", "Shannon Birt", "Vector Orbit"]
+authors: [gabriel-pyron, shannon-birt, vector-orbit]
 stage: upcoming
 status: "In development (2 stages, footage only)"
 basedOn: "Homebrew conversion"

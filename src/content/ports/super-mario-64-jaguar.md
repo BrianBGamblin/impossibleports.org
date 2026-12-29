@@ -5,7 +5,7 @@ updated: 2026-10-26
 game: "Super Mario 64"
 platform: "Nintendo 64"
 target: "jaguar"
-authors: ["Budfolk"]
+authors: [budfolk]
 stage: upcoming
 status: "Tech demo, author says it will not be released"
 basedOn: "New assembly engine using data converted from the original game"

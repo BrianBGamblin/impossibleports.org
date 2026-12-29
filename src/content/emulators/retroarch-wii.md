@@ -4,7 +4,10 @@ description: "The libretro multi-system emulator suite, with official builds for
 updated: 2025-11-20
 emulates: ["Arcade", "Neo Geo", "32X", "Mega Drive / Genesis", "Sega CD", "Super Nintendo", "NES", "Game Boy Advance", "PC Engine / TurboGrafx-16"]
 target: "wii"
-authors: ["libretro team", "SuperrSonic (RA-SS and RA-GCN forks)"]
+authors:
+  - libretro
+  - id: superrsonic
+    role: "RA-SS and RA-GCN forks"
 stage: released
 status: "Active; official Wii build in 1.22.2"
 basedOn: "libretro cores, including FinalBurn Alpha / Neo, PicoDrive, Genesis Plus GX and Snes9x"

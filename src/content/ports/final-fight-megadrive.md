@@ -5,7 +5,7 @@ updated: 2026-09-09
 game: "Final Fight (Capcom, 1989 arcade)"
 platform: "Arcade"
 target: "megadrive"
-authors: ["Mauro Xavier (MXRetroDev)", "Edmo Caldas", "Master Linkuei"]
+authors: [mauro-xavier, edmo-caldas, master-linkuei]
 stage: released
 status: "v0.95b public beta"
 basedOn: "New Mega Drive engine with graphics ripped from the arcade game"

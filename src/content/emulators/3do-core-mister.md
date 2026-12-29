@@ -4,7 +4,7 @@ description: "A 3DO core that works around the FPGA's shortage of internal memor
 updated: 2026-07-17
 emulates: ["3DO"]
 target: mister
-authors: ["Sergiy Dvodnenko (srg320)"]
+authors: [sergiy-dvodnenko]
 stage: released
 status: "Work in progress / beta"
 technique: "FPGA recreation. About a third of VRAM is in FPGA memory, placed where the framebuffers are"

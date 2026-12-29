@@ -4,7 +4,7 @@ description: "A Fairchild Channel F emulator for the Nintendo 64."
 updated: 2025-08-09
 emulates: ["Fairchild Channel F"]
 target: "n64"
-authors: ["celerizer"]
+authors: [celerizer]
 stage: released
 status: "Released, r5"
 basedOn: "libpressf, by the same author"

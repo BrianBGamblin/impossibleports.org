@@ -5,7 +5,7 @@ updated: 2026-10-02
 game: "Samurai Shodown (SNK, 1993)"
 platform: "Neo Geo"
 target: "jaguar"
-authors: ["NEONBitchi"]
+authors: [neonbitchi]
 stage: upcoming
 status: "Early development"
 basedOn: "Conversion of the Neo Geo original's 68000 code to the Jaguar, with graphics and sound reworked for the Object Processor, GPU and DSP"

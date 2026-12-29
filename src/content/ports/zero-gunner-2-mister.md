@@ -5,7 +5,7 @@ updated: 2026-12-22
 game: "Zero Gunner 2"
 platform: "Arcade"
 target: mister
-authors: ["Tourniquet (DecompRecomp)"]
+authors: [tourniquet]
 stage: released
 status: "Released, version 1.0.0"
 basedOn: "Tourniquet's own decompilation of the arcade program"

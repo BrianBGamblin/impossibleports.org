@@ -4,7 +4,7 @@ description: "SNES emulator that uses the Dreamcast's MMU and draws tiles with t
 updated: 2011-12-30
 emulates: ["Super Nintendo"]
 target: "dreamcast"
-authors: ["Chui", "Snes9x Team"]
+authors: [chui, snes9x-team]
 stage: released
 status: "Beta 2, final release"
 technique: "SH4 assembly CPU core, MMU-mapped memory access, SNES tiles drawn as PowerVR textures"

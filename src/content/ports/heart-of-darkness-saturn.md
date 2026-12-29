@@ -5,7 +5,7 @@ updated: 2026-07-18
 game: "Heart of Darkness (Amazing Studio, 1998, PC)"
 platform: "PC"
 target: saturn
-authors: ["vbt"]
+authors: [vbt]
 stage: "released"
 status: "Proof of concept (v1.3); no sound"
 basedOn: "hode, Gregory Montoir's open-source reimplementation of the Heart of Darkness engine"

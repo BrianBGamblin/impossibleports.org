@@ -5,7 +5,7 @@ updated: 2026-10-05
 game: "Another World (Delphine Software, 1991)"
 platform: "PC"
 target: saturn
-authors: ["Suinevere Pendragon"]
+authors: [suinevere-pendragon]
 stage: "released"
 status: "v1.0.0"
 basedOn: "Fabien Sanglard's raw, from Gregory Montoir's reimplementation"

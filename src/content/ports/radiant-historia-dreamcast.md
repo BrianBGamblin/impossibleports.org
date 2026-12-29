@@ -5,7 +5,7 @@ updated: 2026-12-22
 game: "Radiant Historia"
 platform: "Nintendo DS"
 target: "dreamcast"
-authors: ["billymonks"]
+authors: [billy-monks]
 stage: released
 status: "Beta (0.3)"
 basedOn: "Static recompilation (ARM to C) with a DS hardware model"

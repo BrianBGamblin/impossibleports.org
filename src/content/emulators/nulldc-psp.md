@@ -4,7 +4,7 @@ description: "Experimental Dreamcast emulator for the PSP, started in 2008 and r
 updated: 2021-08-19
 emulates: ["Dreamcast"]
 target: "psp"
-authors: ["drk||Raziel (skmp)", "xiro", "hlide"]
+authors: [skmp, xiro, hlide]
 stage: released
 status: "Experimental, inactive since 2021"
 technique: "SH-4 dynarec, with an optional interpreter"

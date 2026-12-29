@@ -4,7 +4,7 @@ description: "Sharp X1 and X1 Turbo home computer emulator for the GBA."
 updated: 2004-10-02
 emulates: ["Sharp X1", "Sharp X1 Turbo"]
 target: "gba"
-authors: ["Yui"]
+authors: [yui]
 stage: released
 status: "v2.0, no longer updated"
 basedOn: "Related by name and site to the X millennium PC emulator hosted at turboz.to; exact code relationship not confirmed"

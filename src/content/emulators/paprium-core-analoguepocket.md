@@ -4,7 +4,7 @@ description: "A single-game Analogue Pocket core for WaterMelon's Mega Drive gam
 updated: 2026-11-02
 emulates: ["Mega Drive / Genesis"]
 target: analoguepocket
-authors: ["thekoalakoa (Koala_Koa)", "MisterPezz82", "drizzt"]
+authors: [thekoalakoa, misterpezz82, drizzt]
 stage: released
 status: "v0.3.0 with Little-Man Firmware 1.0"
 basedOn: "drizzt's openFPGA-MegaDrive, Paprium_MegaDrive_MiSTer by MisterPezz82, Nuked-MD-FPGA, and krikzz's mega-ppm"

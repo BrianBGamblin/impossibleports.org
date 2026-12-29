@@ -3,7 +3,7 @@ title: Resident Evil 4 (PH3NOM)
 description: Leon and Ashley on real hardware, with dynamic lighting and real-time cutscenes.
 updated: 2026-12-17
 game: Resident Evil 4
-authors: [PH3NOM]
+authors: [ph3nom]
 stage: upcoming
 status: Alpha 7 shown
 youtube:

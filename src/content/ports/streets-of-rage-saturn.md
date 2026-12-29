@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Streets of Rage, Streets of Rage 2, Streets of Rage 3 (Bare Knuckle I-III)"
 platform: "Mega Drive / Genesis"
 target: saturn
-authors: ["Colin (princeendo)"]
+authors: [colin]
 stage: "upcoming"
 status: "SoR2 feature-complete and SoR1 complete in Mednafen; SoR3 in progress"
 basedOn: "Native C decompiled from the retail 68000 code"

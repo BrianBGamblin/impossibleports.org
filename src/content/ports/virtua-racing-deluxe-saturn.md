@@ -5,7 +5,7 @@ updated: 2026-12-05
 game: "Virtua Racing Deluxe"
 platform: "32X"
 target: saturn
-authors: ["Ardiloso"]
+authors: [ardiloso]
 stage: "released"
 status: "v1.2, stable"
 basedOn: "Static recompilation of the 32X game"

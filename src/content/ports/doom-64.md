@@ -4,7 +4,7 @@ description: "Doom 64 with normal mapping, mostly at 60 fps."
 updated: 2025-02-16
 game: "Doom 64"
 platform: "Nintendo 64"
-authors: ["jnmartin84"]
+authors: [jnmartin84]
 stage: "released"
 status: "Released; described by its author as working and stable"
 ownFiles: true

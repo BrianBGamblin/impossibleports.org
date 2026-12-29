@@ -4,7 +4,7 @@ description: "Chromatic firmware that adds NES, Atari Lynx, Master System and ot
 updated: 2026-12-28
 emulates: ["Game Boy", "Game Boy Color", "Game Gear", "Master System", "SG-1000", "NES", "Atari Lynx", "Atari 2600", "Atari 5200", "Atari 7800", "Arduboy", "CHIP-8"]
 target: chromatic
-authors: ["Ryan Sag", "CursedToast (ChroMagic)", "MiSTer core authors"]
+authors: [ryan-sag, nate, mister-core-authors]
 stage: released
 status: "Public beta (1.0.0-beta.40)"
 basedOn: "ChroMagic and MiSTer cores"

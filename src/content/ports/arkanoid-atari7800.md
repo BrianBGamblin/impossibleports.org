@@ -5,7 +5,7 @@ updated: 2021-01-03
 game: "Arkanoid (Taito, 1986)"
 platform: "Arcade"
 target: "atari7800"
-authors: ["Matt Smith (mksmith)"]
+authors: [matt-smith]
 stage: released
 status: "WIP demo (10 levels + DOH)"
 basedOn: "New code; arcade-style conversion"

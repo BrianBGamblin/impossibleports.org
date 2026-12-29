@@ -5,7 +5,7 @@ updated: 2026-09-26
 game: "Grand Theft Auto: Vice City"
 platform: "PC"
 target: "gamecube"
-authors: ["Erasmo Bellumat (ebellumat)"]
+authors: [erasmo-bellumat]
 stage: released
 status: "Playable WIP (source only)"
 basedOn: "reVC (mrxenginner/reVC) with a librw GX backend; techniques adapted from dca3"

@@ -4,7 +4,7 @@ description: "Early Snes9x port whose SH4 CPU core was reused by later Dreamcast
 updated: 2002-10-31
 emulates: ["Super Nintendo"]
 target: "dreamcast"
-authors: ["Marcus Comstedt", "Peter Bortas", "Per Hedbor"]
+authors: [marcus-comstedt, peter-bortas, per-hedbor]
 stage: released
 status: "0.9.8, final release"
 technique: "Interpreter with the CPU core in SH4 assembly since 0.9.5"

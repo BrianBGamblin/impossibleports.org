@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Marvel vs. Capcom: Clash of Super Heroes (Capcom, 1998)"
 platform: "Arcade"
 target: saturn
-authors: ["lamb2k"]
+authors: [lamb2k]
 stage: "upcoming"
 status: "M10 test build, plays start to finish in Ymir; not yet tested on a real Saturn"
 basedOn: "Arcade 68000 code translated to C (lamb2k's cps2saturn kit), checked against MAME"

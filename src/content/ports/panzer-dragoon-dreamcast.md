@@ -5,7 +5,7 @@ updated: 2026-08-18
 game: "Panzer Dragoon"
 platform: "Saturn"
 target: "dreamcast"
-authors: ["Frogbull"]
+authors: [frogbull]
 stage: upcoming
 status: "v0.1 (Episode 1), Patreon-only"
 basedOn: "Reverse engineering of the Saturn game"

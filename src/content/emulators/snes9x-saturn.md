@@ -4,7 +4,10 @@ description: "A 2006 port of the Snes9x Super Nintendo emulator to the Saturn."
 updated: 2006-07-29
 emulates: ["Super Nintendo"]
 target: "saturn"
-authors: ["Rockin'-B (Saturn port)", "Snes9x team"]
+authors:
+  - id: rockin-b
+    role: "Saturn port"
+  - snes9x-team
 stage: released
 status: "Released 2006, no longer developed"
 technique: "interpreter (SH assembler core or C core)"

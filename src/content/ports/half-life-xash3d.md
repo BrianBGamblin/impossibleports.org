@@ -4,7 +4,7 @@ description: "The Half-Life compatible Xash3D engine, with online play."
 updated: 2024-09-08
 game: "Half-Life"
 platform: "PC"
-authors: ["maximqaxd"]
+authors: [maximqaxd]
 stage: "released"
 status: "Work in progress; some features may be unstable or missing"
 ownFiles: true

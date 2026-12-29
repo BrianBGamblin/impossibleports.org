@@ -5,7 +5,7 @@ updated: 2026-12-10
 game: "Hotel Mario (Fantasy Factory / Philips, 1994)"
 platform: "Philips CD-i"
 target: "n64"
-authors: ["BigChat88"]
+authors: [bigchat88]
 stage: released
 status: "v0.3.0"
 basedOn: "HotelMario-Decomp (antonretro) static recompilation"

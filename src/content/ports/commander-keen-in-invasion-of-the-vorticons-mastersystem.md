@@ -5,7 +5,7 @@ updated: 2026-11-01
 game: "Commander Keen in Invasion of the Vorticons: Marooned on Mars (id Software / Apogee, 1990)"
 platform: "PC"
 target: "mastersystem"
-authors: ["haroldo-ok"]
+authors: [haroldo-pinheiro]
 stage: released
 status: "v0.0.9"
 basedOn: "Rewrite against original shareware data; enemy AI from Commander Genius"

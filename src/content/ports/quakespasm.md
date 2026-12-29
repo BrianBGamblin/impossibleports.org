@@ -4,7 +4,7 @@ description: "Quake, with a native PowerVR renderer and dynamic lighting."
 updated: 2026-07-19
 game: "Quake"
 platform: "PC"
-authors: ["maximqaxd"]
+authors: [maximqaxd]
 stage: "released"
 status: "Build it from source"
 ownFiles: true

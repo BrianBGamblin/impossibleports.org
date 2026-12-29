@@ -5,7 +5,7 @@ updated: 2025-05-24
 game: "ZZT (1991)"
 platform: "PC"
 target: "gameboy"
-authors: ["Adrian Siekierka (asie)"]
+authors: [adrian-siekierka]
 stage: released
 status: "Released (engine builds, repo archived)"
 basedOn: "Reconstruction of ZZT (source port)"

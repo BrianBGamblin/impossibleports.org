@@ -4,7 +4,7 @@ description: "Nokia N-Gage games running on the Analogue Pocket."
 updated: 2026-10-27
 emulates: ["N-Gage"]
 target: analoguepocket
-authors: ["plasticbugs"]
+authors: [plasticbugs]
 stage: released
 status: "v1.4.1"
 basedOn: "Original CPU design and kernel; runs the N-Gage's own firmware"

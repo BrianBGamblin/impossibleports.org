@@ -5,7 +5,7 @@ updated: 2026-12-18
 game: "Virtua Fighter (Sega, Model 1, 1993)"
 platform: "Arcade"
 target: "snes"
-authors: ["Retro Lab Conversion"]
+authors: [retro-lab-conversion]
 stage: released
 status: "V2.1"
 basedOn: "New Super FX 2 engine with converted Virtua Fighter assets"

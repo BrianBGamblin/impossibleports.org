@@ -5,7 +5,7 @@ updated: 2026-10-22
 game: "Sonic the Hedgehog 2 (2013 remaster)"
 platform: "Mobile"
 target: "ps1"
-authors: ["Daniel G. Pinheiro (danielgpinheiro)"]
+authors: [daniel-g-pinheiro]
 stage: released
 status: "Full game (Oct 2026 build)"
 basedOn: "RSDKv4 (Retro Engine v4) decompilation"

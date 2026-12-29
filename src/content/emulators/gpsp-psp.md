@@ -4,7 +4,7 @@ description: "The Game Boy Advance emulator for PSP by Exophase, built around a 
 updated: 2007-04-07
 emulates: ["Game Boy Advance"]
 target: "psp"
-authors: ["Exophase"]
+authors: [exophase]
 stage: released
 status: "Released, original version no longer developed"
 technique: "Dynamic recompilation"

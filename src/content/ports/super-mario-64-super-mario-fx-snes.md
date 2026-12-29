@@ -5,7 +5,7 @@ updated: 2026-09-25
 game: "Super Mario 64 (Nintendo, 1996)"
 platform: "Nintendo 64"
 target: "snes"
-authors: ["Game of Tobi"]
+authors: [brendan-tobias-friedly]
 stage: upcoming
 status: "In development, a few levels shown"
 basedOn: "Custom Super FX engine using the original SM64 assets"

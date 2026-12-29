@@ -5,7 +5,7 @@ updated: 2026-12-21
 game: "Automobili Lamborghini"
 platform: "Nintendo 64"
 target: "dreamcast"
-authors: ["rpf16rj"]
+authors: [rpf16rj]
 stage: released
 status: "Playable, build from source"
 ownFiles: true

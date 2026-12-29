@@ -5,7 +5,7 @@ updated: 2026-12-19
 game: "Silent Hill"
 platform: "PlayStation"
 target: "xbox"
-authors: ["SlickAmogus"]
+authors: [slickamogus]
 stage: released
 status: "v0.95 Final Beta"
 basedOn: "Silent Hill decompilation (PsyCross)"

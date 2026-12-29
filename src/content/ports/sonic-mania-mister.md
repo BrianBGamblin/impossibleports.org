@@ -5,7 +5,13 @@ updated: 2026-04-30
 game: "Sonic Mania"
 platform: "PC"
 target: mister
-authors: ["kimchiman52 (MiSTer port)", "gibletto (3D special stage rendering)", "RSDKModding (decompilation)"]
+authors:
+  - id: kimchiman52
+    role: "MiSTer port"
+  - id: gibletto
+    role: "3D special stage rendering"
+  - id: rsdkmodding
+    role: "Decompilation"
 stage: released
 status: "Released, version 0.3.1"
 basedOn: "RSDKModding Sonic Mania Decompilation (RSDKv5U)"

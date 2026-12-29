@@ -5,7 +5,7 @@ updated: 2026-11-19
 game: "Grand Theft Auto III"
 platform: "PC"
 target: "jaguar"
-authors: ["Budfolk"]
+authors: [budfolk]
 stage: upcoming
 status: "Prototype, no release"
 basedOn: "New Jaguar engine using data converted from the original game"

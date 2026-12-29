@@ -4,7 +4,7 @@ description: "Capcom's CPS-3 arcade board, home of Street Fighter III, as a MiST
 updated: 2026-12-27
 emulates: ["Arcade"]
 target: mister
-authors: ["Jose Tejada (Jotego)"]
+authors: [jose-tejada]
 stage: released
 status: "Beta, early access for Patreon supporters as of December 2026"
 technique: "FPGA recreation built on the author's JTFRAME framework, with games loaded into SDRAM. Systems with less than 64 MB of SDRAM cannot run it"

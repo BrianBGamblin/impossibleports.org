@@ -4,7 +4,7 @@ description: "Sega's Saturn-based ST-V arcade board running on the Analogue Pock
 updated: 2026-12-20
 emulates: ["Arcade"]
 target: analoguepocket
-authors: ["EmDav", "defgenx", "srg320"]
+authors: [emdav, defgenx, sergiy-dvodnenko]
 stage: released
 status: "v0.1.2, early release"
 basedOn: "defgenx's Saturn core for Analogue Pocket and Saturn_MiSTer by srg320"

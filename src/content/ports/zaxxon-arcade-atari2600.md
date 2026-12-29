@@ -5,7 +5,7 @@ updated: 2026-11-26
 game: "Zaxxon (Sega, 1982)"
 platform: "Arcade"
 target: "atari2600"
-authors: ["John Champeau", "Nathan Strum", "Dave Dries"]
+authors: [john-champeau, nathan-strum, dave-dries]
 stage: released
 status: "v1.0 (cartridge and ROM)"
 basedOn: "Original 6502 code written against the arcade game's design"

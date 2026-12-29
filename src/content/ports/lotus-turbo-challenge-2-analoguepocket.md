@@ -5,7 +5,7 @@ updated: 2026-12-14
 game: "Lotus Turbo Challenge 2"
 platform: "Acorn Archimedes"
 target: analoguepocket
-authors: ["Buyukcaglar"]
+authors: [buyukcaglar]
 stage: released
 status: "v1.1"
 basedOn: "Static recompilation of the Archimedes program, running on openfpgaOS by ThinkElastic"

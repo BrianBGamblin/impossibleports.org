@@ -5,7 +5,7 @@ updated: 2023-12-12
 game: "Half-Life (1998)"
 platform: "PC"
 target: "xbox"
-authors: ["brentdc-nz (Marty)"]
+authors: [brentdc-nz]
 stage: released
 status: "Beta 0.90"
 basedOn: "Xash3D engine, Valve HL SDK 2.3, XashXT client"

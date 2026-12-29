@@ -5,7 +5,7 @@ updated: 2026-09-03
 game: "Undertale / Deltarune"
 platform: "PC"
 target: "wii"
-authors: ["Project Sunshine (casrielasriel)"]
+authors: [project-sunshine, casriel]
 stage: released
 status: "v0.9 beta"
 basedOn: "Cinnamon (fork of the Butterscotch GameMaker runner reimplementation)"

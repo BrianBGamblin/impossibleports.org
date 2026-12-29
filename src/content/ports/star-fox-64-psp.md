@@ -5,7 +5,7 @@ updated: 2026-12-27
 game: "Star Fox 64"
 platform: "Nintendo 64"
 target: "psp"
-authors: ["TheMrIron2"]
+authors: [themriron2]
 stage: upcoming
 status: "Work in progress, no release yet"
 basedOn: "The sonicdcer/sf64 decompilation"

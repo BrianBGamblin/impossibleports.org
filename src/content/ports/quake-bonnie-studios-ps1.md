@@ -5,7 +5,7 @@ updated: 2026-11-25
 game: "Quake (id Software, 1996)"
 platform: "PC"
 target: "ps1"
-authors: ["Bonnie Studios (EBonura / izzy88izzy)"]
+authors: [bonnie-studios]
 stage: released
 status: "v0.1.3"
 basedOn: "Original Rust recreation informed by GPL Quake source"

@@ -5,7 +5,7 @@ updated: 2026-09-08
 game: "Grand Theft Auto III"
 platform: "PC"
 target: "wii"
-authors: ["elmasas"]
+authors: [elmasas]
 stage: released
 status: "Release 3"
 basedOn: "re3 via GaryOderNichts' re3-wiiu"

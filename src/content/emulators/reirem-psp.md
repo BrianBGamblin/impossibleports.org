@@ -4,7 +4,7 @@ description: "Emulator for Irem arcade boards, from Moon Patrol to the M92 and M
 updated: 2026-10-30
 emulates: ["Arcade"]
 target: "psp"
-authors: ["Reyanon", "FinalBurn Neo team"]
+authors: [reyanon, finalburn-neo-team]
 stage: released
 status: "Released, early version"
 technique: "Dynarecs for NEC V30, V33, V35 and Z80, with sound or rendering on the Media Engine"

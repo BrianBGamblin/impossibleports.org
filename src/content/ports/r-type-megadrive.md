@@ -5,7 +5,7 @@ updated: 2023-12-26
 game: "R-Type"
 platform: "Arcade"
 target: "megadrive"
-authors: ["Andrea Baldiraghi (TheRoboZ)"]
+authors: [andrea-baldiraghi]
 stage: released
 status: "Demo v1.3 (full game finished, unreleased)"
 basedOn: "Homebrew rewrite using ripped arcade graphics"

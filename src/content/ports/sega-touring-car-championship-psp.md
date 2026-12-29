@@ -5,7 +5,7 @@ updated: 2026-12-23
 game: "Sega Touring Car Championship"
 platform: "Saturn"
 target: "psp"
-authors: ["fraaaaa4"]
+authors: [fraaaaa4]
 stage: released
 status: "v1.0"
 basedOn: "Supra by danisandoval (Ghidra decompilation hand-ported to C++)"

@@ -5,7 +5,7 @@ updated: 2026-12-21
 game: "Sewer Shark; Night Trap"
 platform: "3DO"
 target: saturn
-authors: ["Loren Vanderbilt III (powerwindows)"]
+authors: [loren-vanderbilt-iii]
 stage: "released"
 status: "Beta 1 for both games"
 basedOn: "New Saturn port built with libyaul"

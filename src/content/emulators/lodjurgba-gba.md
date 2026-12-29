@@ -4,7 +4,7 @@ description: "Atari Lynx emulator for Game Boy Advance; the author described the
 updated: 2026-08-11
 emulates: ["Atari Lynx"]
 target: "gba"
-authors: ["Fredrik Ahlström (FluBBa)"]
+authors: [fredrik-ahlstrom]
 stage: released
 status: "Released, early (v0.1.5)"
 basedOn: "Original code, with reference to Handy by Keith Wilkins"

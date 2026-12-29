@@ -5,7 +5,7 @@ updated: 2026-10-30
 game: "Animal Crossing (GameCube, 2001)"
 platform: "GameCube"
 target: "xbox"
-authors: ["TechProGabe"]
+authors: [techprogabe]
 stage: released
 status: "v1.2"
 basedOn: "Animal Crossing (ac-decomp) decompilation"

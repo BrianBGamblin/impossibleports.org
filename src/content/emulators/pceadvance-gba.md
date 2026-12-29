@@ -4,7 +4,10 @@ description: "PC Engine emulator for the Game Boy Advance that can also run some
 updated: 2022-06-05
 emulates: ["PC Engine / TurboGrafx-16", "PC Engine CD"]
 target: "gba"
-authors: ["Fredrik Ahlström (FluBBa)", "patters (EZ-Flash IV version)"]
+authors:
+  - fredrik-ahlstrom
+  - id: patters
+    role: "EZ-Flash IV version"
 stage: released
 status: "v7.5, with a 2022 EZ-Flash IV build"
 technique: "ARM assembly interpreter with optional use of flash cart RAM"

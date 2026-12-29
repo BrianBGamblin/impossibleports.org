@@ -5,7 +5,7 @@ updated: 2015-11-22
 game: "Star Castle"
 platform: "Arcade"
 target: "atari2600"
-authors: ["Chris Walton", "Thomas Jentzsch", "Nathan Strum"]
+authors: [chris-walton, thomas-jentzsch, nathan-strum]
 stage: released
 status: "Released (AtariAge 2015, Champ Games Presents reissue 2024)"
 basedOn: "New 6502 code"

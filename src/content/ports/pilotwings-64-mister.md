@@ -5,7 +5,11 @@ updated: 2026-12-23
 game: "Pilotwings 64"
 platform: "Nintendo 64"
 target: mister
-authors: ["Turbochop (MiSTer port)", "n64decomp pw64 contributors (decompilation)"]
+authors:
+  - id: turbochop
+    role: "MiSTer port"
+  - id: n64decomp-pw64-contributors
+    role: "Decompilation"
 stage: released
 status: "Released, version 0.1.2"
 basedOn: "n64decomp/pw64"

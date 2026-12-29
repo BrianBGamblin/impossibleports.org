@@ -4,7 +4,7 @@ description: "Open-source Neo Geo CD emulator with CPU cores written for the Dre
 updated: 2011-10-23
 emulates: ["Neo Geo CD"]
 target: "dreamcast"
-authors: ["Chui", "Fox68k"]
+authors: [chui, fox68k]
 stage: released
 status: "RC4, final release"
 technique: "FAME 68000 and FAZE Z80 cores by Fox68k, custom PowerVR2 renderer with tile caching"

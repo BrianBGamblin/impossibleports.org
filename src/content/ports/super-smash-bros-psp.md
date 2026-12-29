@@ -5,7 +5,7 @@ updated: 2026-08-26
 game: "Super Smash Bros."
 platform: "Nintendo 64"
 target: "psp"
-authors: ["ItsNoHax"]
+authors: [itsnohax]
 stage: released
 status: "WIP, build from source"
 basedOn: "ssb-decomp-re (SSB64 decompilation)"

@@ -5,7 +5,7 @@ updated: 2026-12-25
 game: "Teenage Mutant Ninja Turtles (Konami, 1989 arcade)"
 platform: "Arcade"
 target: "megadrive"
-authors: ["Gustavo Valenzuela (slash_bytes)", "SanSenpai", "Robson Ricardo", "Ray Castello"]
+authors: [gustavo-valenzuela, sansenpai, robson-ricardo, ray-castello]
 stage: released
 status: "v1.0.1"
 basedOn: "New SGDK engine with adapted arcade graphics"

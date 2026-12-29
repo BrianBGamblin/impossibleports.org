@@ -4,7 +4,10 @@ description: "Game Boy Advance emulator for GameCube and Wii, built on mGBA and 
 updated: 2025-11-24
 emulates: ["Game Boy Advance", "Game Boy", "Game Boy Color"]
 target: "gamecube"
-authors: ["Extrems", "endrift (mGBA)"]
+authors:
+  - extrems
+  - id: endrift
+    role: "Original mGBA"
 stage: released
 status: "Released, rolling builds (20251124)"
 basedOn: "mGBA and Game Boy Interface Standard Edition"

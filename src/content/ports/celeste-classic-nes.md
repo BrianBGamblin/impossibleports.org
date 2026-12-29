@@ -5,7 +5,7 @@ updated: 2026-01-11
 game: "Celeste Classic"
 platform: "PICO-8"
 target: "nes"
-authors: ["flipphone22 (Phillip May)"]
+authors: [flipphone22]
 stage: released
 status: "v0.7 (prototype)"
 basedOn: "C/llvm-mos rewrite"

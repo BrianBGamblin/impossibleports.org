@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Resident Evil Code: Veronica X"
 platform: "PlayStation 2"
 target: "psp"
-authors: ["Parruka"]
+authors: [parruka]
 stage: released
 status: "Beta 0.8"
 basedOn: "AshfordFamily/recvx-decomp"

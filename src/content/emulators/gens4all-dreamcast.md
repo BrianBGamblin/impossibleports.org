@@ -4,7 +4,7 @@ description: "Mega Drive emulator started by Chui and extended by TapamN in 2021
 updated: 2022-01-24
 emulates: ["Mega Drive / Genesis"]
 target: "dreamcast"
-authors: ["Chui", "Fox68k", "TapamN"]
+authors: [chui, fox68k, tapamn]
 stage: released
 status: "4.3 (2022)"
 technique: "FAME 68000 core for SH4, RAZE Z80 core, PowerVR rendering"

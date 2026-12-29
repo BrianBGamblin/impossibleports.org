@@ -4,7 +4,7 @@ description: "Two cores for Midway's late-1990s Zeus 3D arcade board."
 updated: 2026-10-03
 emulates: ["Arcade"]
 target: mister
-authors: ["blahm1d"]
+authors: [blahm1d]
 stage: released
 status: "Beta"
 technique: "FPGA recreation, one core per game. Lighting was calibrated by eye against original board captures"

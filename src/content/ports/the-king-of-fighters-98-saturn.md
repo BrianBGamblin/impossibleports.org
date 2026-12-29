@@ -5,7 +5,7 @@ updated: 2026-12-06
 game: "The King of Fighters '98 (1998)"
 platform: "Neo Geo"
 target: "saturn"
-authors: ["tanychu"]
+authors: [tanychu]
 stage: released
 status: "Released (Dec 2026)"
 ownFiles: false

@@ -5,7 +5,7 @@ updated: 2026-12-25
 game: "Undertale"
 platform: "PC"
 target: analoguepocket
-authors: ["zenibako", "Butterscotch contributors"]
+authors: [zenibako, butterscotch]
 stage: released
 status: "v0.8.1"
 basedOn: "Butterscotch"

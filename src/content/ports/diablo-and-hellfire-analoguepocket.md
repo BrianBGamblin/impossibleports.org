@@ -5,7 +5,7 @@ updated: 2026-12-28
 game: "Diablo and Hellfire"
 platform: "PC"
 target: analoguepocket
-authors: ["ThinkElastic"]
+authors: [thinkelastic]
 stage: released
 status: "v1.2.1"
 basedOn: "DevilutionX"

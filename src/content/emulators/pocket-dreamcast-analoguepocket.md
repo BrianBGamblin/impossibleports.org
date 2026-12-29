@@ -4,7 +4,7 @@ description: "An experimental proof-of-concept Dreamcast core for the Analogue P
 updated: 2026-12-20
 emulates: ["Dreamcast"]
 target: analoguepocket
-authors: ["tortugaveloz"]
+authors: [tortugaveloz]
 stage: released
 status: "v0.3.1 alpha"
 technique: "A single-issue SH-4 at 100 MHz in place of the console's dual-issue 200 MHz chip, with double-precision maths computed in single precision and no MMU"

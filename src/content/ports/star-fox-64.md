@@ -4,7 +4,7 @@ description: "All-range mode on the Dreamcast, with rumble and VMU saves."
 updated: 2025-12-05
 game: "Star Fox 64"
 platform: "Nintendo 64"
-authors: ["jnmartin84"]
+authors: [jnmartin84]
 stage: "released"
 status: "Released; made for real hardware, emulators are not supported"
 ownFiles: true

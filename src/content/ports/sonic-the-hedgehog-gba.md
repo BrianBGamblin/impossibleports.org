@@ -5,7 +5,7 @@ updated: 2008-09-20
 game: "Sonic the Hedgehog"
 platform: "Mega Drive / Genesis"
 target: "gba"
-authors: ["Simon 'Stealth' Thomley"]
+authors: [simon-thomley]
 stage: released
 status: "Proof-of-concept demo"
 basedOn: "Reverse-engineered reimplementation of the Mega Drive game"

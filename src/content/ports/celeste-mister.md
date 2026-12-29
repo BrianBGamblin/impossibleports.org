@@ -5,7 +5,13 @@ updated: 2026-12-27
 game: "Celeste"
 platform: "PC"
 target: mister
-authors: ["gmcnaught (MiSTer port)", "JohnnyonFlame (fnapatches)", "catallo (Pinedra GPU)"]
+authors:
+  - id: gmcnaught
+    role: "MiSTer port"
+  - id: johnnyonflame
+    role: "Fnapatches"
+  - id: catallo
+    role: "Pinedra GPU"
 stage: upcoming
 status: "Public build v0.2.0"
 basedOn: "The game's itch.io Linux build (C# on FNA) with JohnnyonFlame's fnapatches, Mono 6.12 and FNA3D 21.03"

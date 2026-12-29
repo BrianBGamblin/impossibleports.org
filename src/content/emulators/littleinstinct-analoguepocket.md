@@ -4,7 +4,7 @@ description: "The Killer Instinct arcade board running on the Analogue Pocket wi
 updated: 2026-12-19
 emulates: ["Arcade"]
 target: analoguepocket
-authors: ["DanimanX", "EmDav"]
+authors: [danimanx, emdav]
 stage: released
 status: "v1.2.8"
 basedOn: "Arcade-KillerInstinct_MiSTer by MiSTer-devel"

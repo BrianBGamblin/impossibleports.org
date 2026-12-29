@@ -4,7 +4,7 @@ description: "An experimental Philips CD-i emulator written in C++17, with build
 updated: 2026-08-03
 emulates: ["Philips CD-i"]
 target: "wii"
-authors: ["CatmanFan"]
+authors: [catmanfan]
 stage: released
 status: "Early public beta (v0.1-beta)"
 technique: "Interpreter (Musashi 4.10 core for the 68070)"

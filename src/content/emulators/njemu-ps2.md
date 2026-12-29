@@ -4,7 +4,7 @@ description: "A set of Capcom and Neo Geo arcade emulators brought from the PSP 
 updated: 2026-12-27
 emulates: ["Arcade", "Neo Geo", "Neo Geo CD"]
 target: "ps2"
-authors: ["Francisco Javier Trujillo Mata (fjtrujy)", "NJ", "phoe-nix"]
+authors: [francisco-javier-trujillo-mata, nj, phoe-nix]
 stage: released
 status: "Released, in active development (v3.2.0)"
 technique: "Storage-streamed graphics and sound caches with a native gsKit renderer; CPU emulation method not stated"

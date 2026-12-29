@@ -5,7 +5,7 @@ updated: 2026-10-28
 game: "Monster Hunter / Monster Hunter G"
 platform: "PlayStation 2"
 target: "xbox"
-authors: ["itsbigcforme67"]
+authors: [itsbigcforme67]
 stage: released
 status: "Tester builds (build from own disc)"
 basedOn: "Own matching decompilation of Monster Hunter (PS2)"

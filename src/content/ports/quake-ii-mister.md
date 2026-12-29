@@ -5,7 +5,13 @@ updated: 2026-11-08
 game: "Quake II"
 platform: "PC"
 target: mister
-authors: ["Pinedra Collection (GPU version)", "ItsDanik (software-rendered version)", "Yamagi Quake II team (engine)"]
+authors:
+  - id: pinedra-collection
+    role: "GPU version"
+  - id: itsdanik
+    role: "Software-rendered version"
+  - id: yamagi-quake-ii-team
+    role: "Engine"
 stage: released
 status: "Released"
 basedOn: "Yamagi Quake II"

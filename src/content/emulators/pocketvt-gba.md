@@ -4,7 +4,7 @@ description: "Runs games from enhanced NES-on-a-chip plug-and-play consoles on t
 updated: 2026-12-07
 emulates: ["Famiclones", "NES"]
 target: "gba"
-authors: ["GamingFanboy365"]
+authors: [gamingfanboy365]
 stage: released
 status: "in active development"
 technique: "ARM assembly interpreter; graphics mapped onto GBA tile hardware, high-level emulation of the VT369 sound CPU"

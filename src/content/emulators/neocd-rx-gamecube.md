@@ -4,7 +4,18 @@ description: "Neo Geo CD emulator for GameCube and Wii that continues NEO-CD RED
 updated: 2023-04-03
 emulates: ["Neo Geo CD"]
 target: "gamecube"
-authors: ["niuus", "SoftDev (NEO-CD REDUX)", "Infact (NeoGeo CD Redux)", "Wiimpathy and Jacobeian (NeoCD-Wii)", "megalomaniac (NeoCD Redux Unofficial)"]
+authors:
+  - niuus
+  - id: softdev
+    role: "NEO-CD REDUX"
+  - id: infact
+    role: "NeoGeo CD Redux"
+  - id: wiimpathy
+    role: "NeoCD-Wii"
+  - id: jacobeian
+    role: "NeoCD-Wii"
+  - id: megalomaniac
+    role: "NeoCD Redux Unofficial"
 stage: released
 status: "Released, no updates since April 2023"
 technique: "Interpreter (Musashi 68000 core and MAME Z80 core)"

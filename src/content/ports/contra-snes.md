@@ -5,7 +5,7 @@ updated: 2025-10-12
 game: "Contra (Konami, 1988, Famicom version)"
 platform: "NES"
 target: "snes"
-authors: ["infidelity"]
+authors: [infidelity]
 stage: released
 status: "Released"
 basedOn: "Original Famicom ROM code, hand-modified for SNES hardware"

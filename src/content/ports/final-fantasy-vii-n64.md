@@ -5,7 +5,7 @@ updated: 2026-12-25
 game: "Final Fantasy VII"
 platform: "PlayStation"
 target: "n64"
-authors: ["Luiz (pepasjc)"]
+authors: [luiz]
 stage: released
 status: "Demo 1.0 (Midgar)"
 ownFiles: true

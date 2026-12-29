@@ -5,7 +5,7 @@ updated: 2023-01-03
 game: "Virtual Boy Wario Land"
 platform: "Virtual Boy"
 target: "gba"
-authors: ["Platonic Reactor (pizzarollsroyce)"]
+authors: [platonic-reactor]
 stage: upcoming
 status: "In development (footage only)"
 basedOn: "Reimplemented game logic compiled to ARM"

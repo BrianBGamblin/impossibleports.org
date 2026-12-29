@@ -4,7 +4,7 @@ description: "Runs Philips CD-i homebrew and test programs on a PlayStation."
 updated: 2026-12-28
 emulates: ["Philips CD-i"]
 target: "ps1"
-authors: ["Rix (rixnobis)"]
+authors: [rix]
 stage: released
 status: "Early, v0.9.9; no commercial title known to run"
 technique: "68000 to MIPS dynamic recompilation with an interpreter fallback; high-level emulation of the CD-i's OS-9 system calls"

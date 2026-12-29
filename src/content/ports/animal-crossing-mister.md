@@ -5,7 +5,15 @@ updated: 2026-12-20
 game: "Animal Crossing"
 platform: "GameCube"
 target: mister
-authors: ["kimchiman52 (MiSTer port)", "FlyingMeta and Nookery contributors (native port)", "ACreTeam (decompilation)"]
+authors:
+  - id: kimchiman52
+    role: "MiSTer port"
+  - id: flyingmeta
+    role: "Native port"
+  - id: nookery-contributors
+    role: "Native port"
+  - id: acreteam
+    role: "Decompilation"
 stage: released
 status: "Released, version 0.1.0"
 basedOn: "Nookery (formerly ACGC-PC-Port), built on ACreTeam/ac-decomp"

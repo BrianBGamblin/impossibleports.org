@@ -5,7 +5,7 @@ updated: 2026-10-25
 game: "Quest 64"
 platform: "Nintendo 64"
 target: "dreamcast"
-authors: ["billymonks"]
+authors: [billy-monks]
 stage: released
 status: "Playable, build from source"
 ownFiles: true
