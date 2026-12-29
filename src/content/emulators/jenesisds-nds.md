@@ -19,4 +19,4 @@ imageCredit:
 
 jEnesisDS began as a C port of the author's Java emulator and was then largely rewritten around an assembly CPU core. It offers software and hardware renderers, and from 0.7.4 it plays each FM, PSG and DAC channel on its own DS sound channel. It needs a DLDI-compatible flashcart and per-game settings, and GameBrew says games of 3 MB and larger do not work.
 
-The author wrote in 2007 that playable frame rates were not quite possible with a C core, and that he was satisfied with the speed of his assembly one. The GBAtemp compatibility list reports many games playable, some only after changing settings to avoid slowdown.
+The author wrote in 2007 that playable frame rates were not quite possible with a C core, and that the speed of the assembly one was satisfying. The GBAtemp compatibility list reports many games playable, some only after changing settings to avoid slowdown.

@@ -24,4 +24,4 @@ imageCredit:
 
 The PS2 version replaces the PSP graphics layer with one written for the Graphics Synthesizer, and streams CPS-2 and Neo Geo data from storage because larger games do not fit in the console's 32 MB of memory. The user supplies the games, and Neo Geo and Neo Geo CD also need a BIOS file.
 
-The developer posted Final Fight and Cadillacs and Dinosaurs (CPS-1) as running at full speed on a PS2. His own October 2026 profiling of Metal Slug 3 on a real PS2 measured about 21-22 ms per frame in busy scenes, short of 60 fps, while a lighter scene kept its normal pace.
+The developer posted Final Fight and Cadillacs and Dinosaurs (CPS-1) as running at full speed on a PS2. The author's own October 2026 profiling of Metal Slug 3 on a real PS2 measured about 21-22 ms per frame in busy scenes, short of 60 fps, while a lighter scene kept its normal pace.

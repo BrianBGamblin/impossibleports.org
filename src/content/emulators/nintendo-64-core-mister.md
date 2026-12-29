@@ -23,4 +23,4 @@ imageCredit:
   url: "https://www.youtube.com/watch?v=i0eiG2J1ReE"
 ---
 
-Robert Peip's core recreates the Nintendo 64 in the FPGA of the DE10-Nano. He announced in December 2023 that every officially released game boots, and it later became an official MiSTer core. Other contributors added 64DD support in the July 2026 release.
+Robert Peip's core recreates the Nintendo 64 in the FPGA of the DE10-Nano. The author announced in December 2023 that every officially released game boots, and it later became an official MiSTer core. Other contributors added 64DD support in the July 2026 release.

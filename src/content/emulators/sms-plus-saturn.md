@@ -15,4 +15,4 @@ source: "https://github.com/vbt1/smsplus"
 
 The November 2007 beta switched to Fox68k's Z80 core, which vbt said gave full speed to games that had been slow. Later source changes moved sound updates to the Saturn's second SH-2 processor. Users add their own ROMs to the disc image.
 
-In 2007 vbt said the new Z80 core "gives speed for all previous 'slow' games". In 2011 he said moving sound to the second CPU saved around 2 fps with vsync disabled. In May 2026 he said later changes made for emulators run slower on a real console.
+In 2007 vbt said the new Z80 core "gives speed for all previous 'slow' games". In 2011 the author said moving sound to the second CPU saved around 2 fps with vsync disabled. In May 2026 the author said later changes made for emulators run slower on a real console.

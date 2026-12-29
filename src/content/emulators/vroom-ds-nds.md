@@ -20,4 +20,4 @@ imageCredit:
 
 Vroom-DS trades accuracy and video timing for CPU speed to keep up with the turbo R's R800 processor. It runs only in DSi mode, not on a DS or DS Lite. Users must supply two system files: the Panasonic FS-A1GT firmware and a kanji font ROM.
 
-The author says speed is not fully accurate: some games play fine and others slow down. He names Daraiayu Taikenban as a heavy case with glitches and poor PCM sound, and says of the turbo R that the emulator will 'get the job done. Barely.'
+The author says speed is not fully accurate: some games play fine and others slow down. The author names Daraiayu Taikenban as a heavy case with glitches and poor PCM sound, and says of the turbo R that the emulator will 'get the job done. Barely.'

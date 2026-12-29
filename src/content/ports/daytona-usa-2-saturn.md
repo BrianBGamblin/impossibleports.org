@@ -26,4 +26,4 @@ imageCredit:
   url: "https://www.youtube.com/watch?v=5LKGbeuaLBU"
 ---
 
-Ziimbiian is building a new Saturn renderer, written with Claude, from his Need for Speed Saturn work. The car and the Virtua City track were rebuilt in Blender, and the physics were adapted to a 32 Hz tick. The December 2026 update runs on a real NTSC Saturn at 30 fps without the RAM cart, on a track of about 23,000 faces. Some track objects are still missing. No build has been released.
+Ziimbiian is building a new Saturn renderer, written with Claude, from their Need for Speed Saturn work. The car and the Virtua City track were rebuilt in Blender, and the physics were adapted to a 32 Hz tick. The December 2026 update runs on a real NTSC Saturn at 30 fps without the RAM cart, on a track of about 23,000 faces. Some track objects are still missing. No build has been released.

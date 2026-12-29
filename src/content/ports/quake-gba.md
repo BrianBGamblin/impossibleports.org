@@ -23,4 +23,4 @@ imageCredit:
   url: "https://www.youtube.com/watch?v=Vy5XGrP6u_c"
 ---
 
-Randy Linden, who also made Doom for the SNES and bleem!, wrote his own polygonal 3D engine with dynamic lighting for the GBA in 2002 to pitch a Quake conversion. It was never finished or sold. Linden found the prototype on a flash card, and it was released through Forest of Illusion in 2022.
+Randy Linden, who also made Doom for the SNES and bleem!, wrote an original polygonal 3D engine with dynamic lighting for the GBA in 2002 to pitch a Quake conversion. It was never finished or sold. Linden found the prototype on a flash card, and it was released through Forest of Illusion in 2022.

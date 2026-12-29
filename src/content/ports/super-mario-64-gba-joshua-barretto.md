@@ -22,4 +22,4 @@ imageCredit:
   url: "https://www.youtube.com/@jsbarretto"
 ---
 
-Joshua Barretto wrote a clean-room reimplementation of Super Mario 64 in Rust, with its own software 3D renderer and simplified, remastered meshes based on SM64 and SM64 DS. Footage on real hardware shows Mario's movement, enemies, stars and Peach's Castle. The author has said he will not release a ROM because of the Nintendo assets.
+Joshua Barretto wrote a clean-room reimplementation of Super Mario 64 in Rust, with its own software 3D renderer and simplified, remastered meshes based on SM64 and SM64 DS. Footage on real hardware shows Mario's movement, enemies, stars and Peach's Castle. The author has ruled out releasing a ROM because of the Nintendo assets.
