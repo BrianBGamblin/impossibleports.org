@@ -63,7 +63,7 @@ const sides = [first, second];
   <section>
     <Heading level={2} text="Leaderboard" />
     <Ranking consoles={ranked} />
-    <p class="muted small">Same total: more ports wins. Emulated ports are those shown to run under an emulator listed for the console; pure FPGA cores rebuild the console itself, so they are taken to run every released port. {byLoader(loaders).map(({ name, console, via, url }) => <Fragment>{consoles[console]} releases also count for {name}, which can run them via <a href={url}>{via}</a>. They have not all been tried there. </Fragment>)}It only counts what is listed here, so a missing port is a missing point. <a href={LINKS.discord}>Tell us on Discord</a>, or <a href={LINKS.repo}>open a Pull Request</a>.</p>
+    <p class="muted small">Same total: more ports wins. Emulated ports are those shown to run under an emulator listed for the console; pure FPGA cores rebuild the console itself, so they are taken to run every released port. {byLoader(loaders).map(({ name, console, via, url }) => <Fragment>{consoles[console]} releases also count for {name}, which can run them via <a href={url}>{via}</a>. They have not all been tried there. </Fragment>)}Homebrew and independent releases are in the <a href="/catalogue/">catalogue</a>, but do not score: they were made for the console. It only counts what is listed here, so a missing port is a missing point. <a href={LINKS.discord}>Tell us on Discord</a>, or <a href={LINKS.repo}>open a Pull Request</a>.</p>
   </section>
 </Base>
 

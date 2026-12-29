@@ -1,5 +1,7 @@
 ---
 import Heading from './Heading.astro';
+import { KINDS } from '../kinds';
+import { amounts } from '../tally';
 import { getCommunities, getConsoles, getProfiles, getProjects, getRanking, hosts } from '../lib';
 
 /** A banner for one console, picked at random on every visit. All are on the page; one is shown. */
@@ -11,12 +13,13 @@ const count = (n: number, name: string) => `${n} ${name}${n === 1 ? '' : 's'}`;
 const consoles = (await getConsoles())
   .map(({ id, data }) => {
     const mine = projects.filter((project) => hosts(project).includes(id));
-    const ports = mine.filter(({ collection }) => collection === 'ports').length;
     const authors = profiles.filter(({ consoles }) => consoles.includes(id)).length;
     const community = communities.find(({ data }) => data.consoles.includes(id))?.data;
     const links = [
-      ports > 0 && [count(ports, 'port'), `/catalogue/?target=${id}&show=ports`],
-      mine.length > ports && [count(mine.length - ports, 'emulator'), `/catalogue/?target=${id}&show=emulators`],
+      ...KINDS.map(({ key }) => [
+        amounts(mine.map(({ collection }) => collection).filter((kind) => kind === key)),
+        `/catalogue/?target=${id}&show=${key}`,
+      ]).filter(([text]) => text),
       authors > 0 && [count(authors, 'author'), `/authors/?console=${id}`],
       community && [community.name, community.url],
     ].filter((link) => Array.isArray(link));
@@ -38,12 +41,12 @@ const consoles = (await getConsoles())
           <div>
             <strong>{name}</strong>
             <p>
-              Number {rank} on the <a href="/leaderboard/">leaderboard</a>. Latest:{' '}
+              {rank && <>Number {rank} on the <a href="/leaderboard/">leaderboard</a>. </>}Latest:{' '}
               <a href={`/${latest.collection}/${latest.id}/`}>{latest.data.title}</a>
             </p>
             <p class="links">
               {links.map(([text, href]) => <a href={href}>{text}</a>)}
-              {rival && <a href={`/leaderboard/?a=${id}&b=${rival.target}`}>vs {rival.name}</a>}
+              {rank && rival && <a href={`/leaderboard/?a=${id}&b=${rival.target}`}>vs {rival.name}</a>}
             </p>
           </div>
         </div>

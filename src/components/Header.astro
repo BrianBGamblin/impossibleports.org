@@ -1,5 +1,6 @@
 ---
 import Logo from './Logo.astro';
+import { KINDS } from '../kinds';
 const nav = [
   ['Home', '/'],
   ['News', '/news/'],
@@ -10,9 +11,9 @@ const nav = [
 ];
 const path = Astro.url.pathname;
 const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
-// Ports and emulators have their own pages, but are found through the catalogue.
+// Everything listed has its own page, but is found through the catalogue.
 const current = (href: string) =>
-  active(href) || (href === '/catalogue/' && /^\/(ports|emulators)\//.test(path));
+  active(href) || (href === '/catalogue/' && KINDS.some(({ key }) => path.startsWith(`/${key}/`)));
 ---
 
 <header>

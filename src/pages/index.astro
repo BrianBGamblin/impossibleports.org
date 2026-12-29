@@ -8,7 +8,8 @@ import ProjectCard from '../components/ProjectCard.astro';
 import Ranking from '../components/Ranking.astro';
 import { HOME_NEWS_COUNT, HOME_RANKING_COUNT, HOME_RELEASED_COUNT, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION, SITE_TAGLINE } from '../consts';
 import { getCommunities, getConsoles, getNews, getProjects, getRanking, hosts } from '../lib';
-import { tally } from '../tally';
+import { KINDS } from '../kinds';
+import { amounts } from '../tally';
 
 const news = (await getNews()).slice(0, HOME_NEWS_COUNT);
 const projects = await getProjects();
@@ -23,8 +24,9 @@ const groups = [
 const consoles = (await getConsoles())
   .map(({ id, data }) => ({ id, name: data.name, projects: projects.filter((project) => hosts(project).includes(id)) }))
   .filter(({ projects }) => projects.length > 0);
-const what = (some: typeof projects) =>
-  tally(some.map(({ collection }) => ({ kind: collection, hosts: [], platforms: [] }))).split(' across')[0];
+const parts = (some: typeof projects) =>
+  KINDS.map(({ key }) => ({ key, text: amounts(some.map(({ collection }) => collection).filter((kind) => kind === key)) }))
+    .filter(({ text }) => text);
 ---
 
 <Base header={false}>
@@ -52,7 +54,7 @@ const what = (some: typeof projects) =>
     groups.map(({ stage, title, count, projects }) => (
       <section>
         <Heading level={2} text={title} />
-        <p class="section-sub">Ports and emulators for every console, most recently updated first</p>
+        <p class="section-sub">Ports, emulators, homebrew and independent releases for every console, most recently updated first</p>
         <ul class="grid">
           {projects.slice(0, count).map((project) => (
             <ProjectCard project={project} />
@@ -76,10 +78,8 @@ const what = (some: typeof projects) =>
       {
         consoles.map(({ id, name, projects }) => (
           <li>
-            <a href={`/catalogue/?target=${id}`}>
-              <strong>{name}</strong>
-              <span>{what(projects)} &raquo;</span>
-            </a>
+            <a class="name" href={`/catalogue/?target=${id}`}>{name}</a>
+            {parts(projects).map(({ key, text }) => <a href={`/catalogue/?target=${id}&show=${key}`}>{text}</a>)}
           </li>
         ))
       }
@@ -94,7 +94,7 @@ const what = (some: typeof projects) =>
     <Heading level={2} text="Community Central" />
     <p class="section-sub">Where the people who make all this meet</p>
     <p>
-      The forums, wikis and chats where ports and emulators get made, shown and discussed:{' '}
+      The forums, wikis and chats where ports, emulators and homebrew get made, shown and discussed:{' '}
       {communities.map(({ data }, i) => <Fragment>{i > 0 && ', '}<a href={data.url}>{data.name}</a></Fragment>)}.
     </p>
     <p><a href="/central/">All {communities.length} communities, and what each is about &raquo;</a></p>
@@ -148,9 +148,7 @@ const what = (some: typeof projects) =>
     padding: 0;
     list-style: none;
   }
-  .consoles a {
-    box-sizing: border-box;
-    height: 100%;
+  .consoles li {
     padding: 0.8rem 1rem;
     display: flex;
     flex-direction: column;
@@ -158,14 +156,17 @@ const what = (some: typeof projects) =>
     background: var(--panel);
     border: 1px solid var(--panel-edge);
     font-size: 0.85rem;
+  }
+  .consoles a {
+    align-self: flex-start;
     text-decoration: none;
   }
-  .consoles strong {
+  .consoles .name {
     font: 1.1rem/1.2 var(--slab);
     color: var(--white);
   }
   .consoles a:hover {
-    border-color: var(--orange);
+    text-decoration: underline;
   }
   .all a:hover {
     background: var(--orange);

@@ -1,9 +1,10 @@
 ---
+import { KINDS, type Kind } from '../kinds';
 import Base from '../layouts/Base.astro';
 
-/** The page that used to list one kind. Sends visitors to the catalogue, and keeps their filters. */
+/** The address of one kind without a name after it. Sends visitors to the catalogue, and keeps their filters. */
 interface Props {
-  kind: 'ports' | 'emulators';
+  kind: Kind;
 }
 const { kind } = Astro.props;
 const to = `/catalogue/?show=${kind}`;
@@ -20,5 +21,5 @@ const to = `/catalogue/?show=${kind}`;
     </script>
     <noscript><meta http-equiv="refresh" content={`0;url=${to}`} /></noscript>
   </Fragment>
-  <p>The {kind} are now in the <a href={to}>catalogue</a>.</p>
+  <p>All {KINDS.find(({ key }) => key === kind)!.many} are in the <a href={to}>catalogue</a>.</p>
 </Base>

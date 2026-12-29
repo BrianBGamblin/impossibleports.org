@@ -1,10 +1,11 @@
 ---
 import ProjectCard from './ProjectCard.astro';
 import { entryOf, getConsoleNames, getProfiles, getProjects, hosts, origins, type Project } from '../lib';
+import { KINDS } from '../kinds';
 import { buildIndex } from '../search';
 import { tally } from '../tally';
 
-/** Every port and emulator, searchable and filterable. */
+/** The whole catalogue, searchable and filterable. */
 const projects = await getProjects();
 const consoles = await getConsoleNames();
 const profiles = await getProfiles();
@@ -12,13 +13,12 @@ const shows = [
   ['', 'All'],
   ['released', 'All released'],
   ['upcoming', 'All upcoming'],
-  ['emulators', 'All emulators'],
-  ['released-emulators', 'Released emulators'],
-  ['upcoming-emulators', 'Upcoming emulators'],
-  ['ports', 'All ports'],
-  ['released-ports', 'Released ports'],
-  ['upcoming-ports', 'Upcoming ports'],
-];
+  ...KINDS.flatMap(({ key, many }) => [
+    [key, `All ${many}`],
+    [`released-${key}`, `Released ${many}`],
+    [`upcoming-${key}`, `Upcoming ${many}`],
+  ]),
+].filter(([show]) => projects.some(({ collection, data }) => show.split('-').every((part) => !part || part === collection || part === data.stage)));
 const index = (project: Project) => {
   const { data, body } = project;
   return JSON.stringify(
@@ -29,6 +29,7 @@ const index = (project: Project) => {
         data.status,
         data.basedOn ?? '',
         ('technique' in data && data.technique) || '',
+        ...('type' in data ? [data.type, data.genre ?? '', data.sdk ?? ''] : []),
         ...data.authors.flatMap(({ id, role }) => {
           const { name, aliases } = profiles.get(id)!.author.data;
           return [name, ...aliases, role ?? ''];
@@ -55,7 +56,7 @@ const index = (project: Project) => {
     <span id="to-label"></span>
     <select name="target"></select>
   </label>
-  <label>
+  <label id="from">
     <span id="from-label"></span>
     <select name="platform"></select>
   </label>
@@ -90,6 +91,7 @@ const index = (project: Project) => {
 </ul>
 
 <script>
+  import { KINDS } from '../kinds';
   import { matches, type Index } from '../search';
   import { tally } from '../tally';
 
@@ -104,6 +106,8 @@ const index = (project: Project) => {
   const words: Record<string, [to: string, from: string, anyFrom: string]> = {
     ports: ['Ported to', 'Ported from', 'Any platform'],
     emulators: ['Runs on', 'Emulates', 'Any system'],
+    homebrew: ['Runs on', 'Comes from', 'Any system'],
+    independent: ['Runs on', 'Comes from', 'Any system'],
     '': ['Runs on', 'Comes from', 'Any system'],
   };
 
@@ -128,7 +132,7 @@ const index = (project: Project) => {
   const split = (show: string) => {
     const parts = show.split('-');
     const find = (...options: string[]) => options.find((option) => parts.includes(option)) ?? '';
-    return { kind: find('ports', 'emulators'), stage: find('released', 'upcoming') };
+    return { kind: find(...KINDS.map(({ key }) => key)), stage: find('released', 'upcoming') };
   };
 
   /** Offers only the consoles and systems that the shown kind has. */
@@ -146,6 +150,8 @@ const index = (project: Project) => {
     };
     fill('target', 'Any console', Object.entries(consoles).filter(([key]) => some.some(({ hosts }) => hosts.includes(key))));
     fill('platform', anyFrom, [...new Set(some.flatMap(({ platforms }) => platforms))].sort().map((name) => [name, name]));
+    // Homebrew was made for the console, so there is nothing to choose from.
+    document.querySelector<HTMLElement>('#from')!.hidden = !some.some(({ platforms }) => platforms.length);
   }
 
   function update() {
@@ -162,7 +168,7 @@ const index = (project: Project) => {
     }
     list.append(...[...cards].sort(orders[sort]).map((card) => card.element));
     const shown = cards.filter((card) => !card.element.hidden);
-    count.textContent = tally(shown, platform) || `No ${kind || 'ports or emulators'} match.`;
+    count.textContent = tally(shown, platform) || `${KINDS.find(({ key }) => key === kind)?.many.replace(/^/, 'No ') ?? 'Nothing'} match${kind ? '' : 'es'}.`;
     open(shown.length === 1 ? shown[0].element : undefined);
   }
 

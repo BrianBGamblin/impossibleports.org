@@ -1,14 +1,18 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { KINDS } from './kinds';
 import { rank, score } from './leaderboard';
 
-/** Anything listed by console: a port or an emulator. */
-export type Project = CollectionEntry<'ports' | 'emulators'>;
+/** Anything in the catalogue. */
+export type Project = CollectionEntry<'ports' | 'emulators' | 'homebrew' | 'independent'>;
+
+/** Homebrew and independent releases: made for the console, so they come from nowhere else. */
+export type Original = CollectionEntry<'homebrew' | 'independent'>;
 
 /** What it brings to the console: the platform a port comes from, or the systems an emulator runs. */
 export const origins = (project: Project): string[] =>
   project.collection === 'emulators'
     ? project.data.emulates
-    : project.data.platform
+    : 'platform' in project.data && project.data.platform
       ? [project.data.platform]
       : [];
 
@@ -25,7 +29,9 @@ export const loadedOn = (project: Project) =>
   loaders.filter(
     ({ key, console, except }) =>
       project.data.stage === 'released' &&
-      project.data.target === console &&
+      // Tools often need the hardware of the console itself.
+      !('type' in project.data && project.data.type === 'utility') &&
+      madeFor(project).includes(console) &&
       !except.includes(project.id) &&
       !madeFor(project).includes(key),
   );
@@ -77,9 +83,9 @@ export const getPorts = async () => (await getCollection('ports')).sort(byUpdate
 
 export const getEmulators = async () => (await getCollection('emulators')).sort(byUpdated);
 
-/** Ports and emulators together. */
+/** The whole catalogue. */
 export const getProjects = async (): Promise<Project[]> =>
-  [...(await getPorts()), ...(await getEmulators())].sort(byUpdated);
+  (await Promise.all(KINDS.map(({ key }) => getCollection(key)))).flat().sort(byUpdated);
 
 export const getConsoles = async () =>
   (await getCollection('consoles')).sort((a, b) => a.data.order - b.data.order);
@@ -180,8 +186,9 @@ export const entryOf = (project: Project) => ({
   platforms: origins(project),
 });
 
-/** The consoles by how much they run, best first. */
+/** The consoles by how many ports and emulators they run, best first. The rest was made for them anyway. */
 export const getRanking = async () => {
   const names = await getConsoleNames();
-  return rank(score(await getProjects(), await getEmulations(), hosts)).map((r) => ({ ...r, name: names[r.target] }));
+  const scoring = [...(await getPorts()), ...(await getEmulators())];
+  return rank(score(scoring, await getEmulations(), hosts)).map((r) => ({ ...r, name: names[r.target] }));
 };
