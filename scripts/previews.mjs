@@ -1,7 +1,7 @@
 // Renders the top of every built page to dist/og/, for link previews on social media.
 // Uses the installed Google Chrome, or the browser in CHROME_PATH.
 import { createReadStream, existsSync } from 'node:fs';
-import { mkdir, readdir } from 'node:fs/promises';
+import { mkdir, readdir, readFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { dirname, extname, join, normalize } from 'node:path';
 import { chromium } from 'playwright-core';
@@ -24,8 +24,14 @@ const server = createServer((request, response) => {
 await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
 const origin = `http://127.0.0.1:${server.address().port}`;
 
-const pages = (await readdir(DIST, { recursive: true }))
-  .filter((file) => file === 'index.html' || file.endsWith('/index.html'))
+const files = (await readdir(DIST, { recursive: true }))
+  .filter((file) => file === 'index.html' || file.endsWith('/index.html'));
+// Pages that only forward to another one use its preview.
+const forwards = await Promise.all(
+  files.map(async (file) => (await readFile(join(DIST, file), 'utf8')).includes('http-equiv="refresh"')),
+);
+const pages = files
+  .filter((_, i) => !forwards[i])
   .map((file) => `/${file.slice(0, -'index.html'.length)}`);
 const total = pages.length;
 

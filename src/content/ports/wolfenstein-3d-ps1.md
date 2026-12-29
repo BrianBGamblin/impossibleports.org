@@ -3,7 +3,7 @@ title: "Wolfenstein 3D"
 description: "Wolfenstein 3D on the PlayStation, via the homebrew 32X version."
 updated: 2025-07-15
 game: "Wolfenstein 3D (1992)"
-platform: "Sega 32X"
+platform: "32X"
 target: "ps1"
 authors: ["Old Pirate (old_pirate)"]
 stage: released

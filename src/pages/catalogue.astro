@@ -1,0 +1,16 @@
+---
+import Heading from '../components/Heading.astro';
+import ProjectList from '../components/ProjectList.astro';
+import Base from '../layouts/Base.astro';
+import { LINKS } from '../consts';
+---
+
+<Base title="Catalogue" description="Impossible homebrew ports and emulators for retro consoles, released and upcoming.">
+  <Heading level={1} text="Catalogue" />
+  <p class="section-sub">Every port and emulator we know of</p>
+  <ProjectList />
+  <p>
+    Everything listed belongs to its own authors; being listed here does not make it an Impossible
+    Ports Inc project. Missing one, or is something wrong? <a href={LINKS.discord}>Tell us on Discord</a>.
+  </p>
+</Base>

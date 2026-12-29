@@ -1,23 +1,5 @@
 ---
-import Heading from '../../components/Heading.astro';
-import Base from '../../layouts/Base.astro';
-import ProjectList from '../../components/ProjectList.astro';
-import { LINKS } from '../../consts';
-import { getPorts } from '../../lib';
+import Forward from '../../components/Forward.astro';
 ---
 
-<Base title="Ports" description="Impossible homebrew ports to retro consoles, released and upcoming.">
-  <Heading level={1} text="Ports" />
-  <ProjectList
-    projects={await getPorts()}
-    noun="port"
-    hint="Name, text or initials, like gta"
-    toLabel="Ported to"
-    fromLabel="Ported from"
-    anyFrom="Any platform"
-  />
-  <p>
-    Listed ports belong to their own authors; being listed here does not make them Impossible Ports
-    Inc projects. Missing one, or is something wrong? <a href={LINKS.discord}>Tell us on Discord</a>.
-  </p>
-</Base>
+<Forward kind="ports" />

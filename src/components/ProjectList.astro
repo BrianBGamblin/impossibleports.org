@@ -1,21 +1,20 @@
 ---
 import ProjectCard from './ProjectCard.astro';
 import { TARGETS } from '../consts';
-import { origins, type Project } from '../lib';
+import { getProjects, origins, type Project } from '../lib';
 import { buildIndex } from '../search';
 
-/** Searchable, filterable list of ports or emulators. */
-interface Props {
-  projects: Project[];
-  noun: string;
-  hint: string;
-  toLabel: string;
-  fromLabel: string;
-  anyFrom: string;
-}
-const { projects, noun, hint, toLabel, fromLabel, anyFrom } = Astro.props;
-const froms = [...new Set(projects.flatMap(origins))].sort();
-const targets = Object.entries(TARGETS).filter(([key]) => projects.some((p) => p.data.target === key));
+/** Every port and emulator, searchable and filterable. */
+const projects = await getProjects();
+const shows = [
+  ['', 'All'],
+  ['emulators', 'All emulators'],
+  ['released-emulators', 'Released emulators'],
+  ['upcoming-emulators', 'Upcoming emulators'],
+  ['ports', 'All ports'],
+  ['released-ports', 'Released ports'],
+  ['upcoming-ports', 'Upcoming ports'],
+];
 const index = (project: Project) => {
   const { data, body } = project;
   return JSON.stringify(
@@ -37,29 +36,21 @@ const index = (project: Project) => {
 <form id="filters" role="search" hidden>
   <label class="wide">
     Search
-    <input type="search" name="q" placeholder={hint} autocomplete="off" />
+    <input type="search" name="q" placeholder="Name, system, text or initials, like gta" autocomplete="off" />
   </label>
   <label>
     Show
-    <select name="stage">
-      <option value="">All {noun}s</option>
-      <option value="released">Released</option>
-      <option value="upcoming">Upcoming</option>
+    <select name="show">
+      {shows.map(([value, name]) => <option value={value}>{name}</option>)}
     </select>
   </label>
   <label>
-    {toLabel}
-    <select name="target">
-      <option value="">Any console</option>
-      {targets.map(([value, name]) => <option value={value}>{name}</option>)}
-    </select>
+    <span id="to-label"></span>
+    <select name="target"></select>
   </label>
   <label>
-    {fromLabel}
-    <select name="platform">
-      <option value="">{anyFrom}</option>
-      {froms.map((from) => <option>{from}</option>)}
-    </select>
+    <span id="from-label"></span>
+    <select name="platform"></select>
   </label>
   <label>
     Sort by
@@ -70,13 +61,14 @@ const index = (project: Project) => {
     </select>
   </label>
 </form>
-<p class="muted" id="count" data-noun={noun} role="status">{projects.length} {projects.length === 1 ? noun : `${noun}s`}</p>
-<ul class="grid" id="projects">
+<p class="muted" id="count" role="status">{projects.length} ports and emulators</p>
+<ul class="grid" id="projects" data-consoles={JSON.stringify(TARGETS)}>
   {
     projects.map((project) => (
       <ProjectCard
         project={project}
         showStage
+        data-kind={project.collection}
         data-name={project.data.title}
         data-stage={project.data.stage}
         data-target={project.data.target}
@@ -93,15 +85,24 @@ const index = (project: Project) => {
   const form = document.querySelector<HTMLFormElement>('#filters')!;
   const list = document.querySelector<HTMLUListElement>('#projects')!;
   const count = document.querySelector<HTMLElement>('#count')!;
-  const { noun } = count.dataset;
-  const fields = ['q', 'stage', 'target', 'platform', 'sort'] as const;
+  const consoles: Record<string, string> = JSON.parse(list.dataset.consoles!);
+  const fields = ['q', 'show', 'target', 'platform', 'sort'] as const;
   const field = (name: string) =>
     form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
+  const words: Record<string, [to: string, from: string, anyFrom: string]> = {
+    ports: ['Ported to', 'Ported from', 'Any platform'],
+    emulators: ['Runs on', 'Emulates', 'Any system'],
+    '': ['Runs on', 'Comes from', 'Any system'],
+  };
 
   // The page is built with the most recently updated one first.
   const cards = [...list.children].map((element, position) => {
-    const { name = '', stage, target, platform, index } = (element as HTMLElement).dataset;
-    return { element: element as HTMLElement, position, name, stage, target, platform, index: JSON.parse(index!) as Index };
+    const { name = '', kind = '', stage, target = '', platform, index } = (element as HTMLElement).dataset;
+    return {
+      element: element as HTMLElement, position, name, kind, stage, target,
+      platforms: platform ? platform.split('|') : [],
+      index: JSON.parse(index!) as Index,
+    };
   });
 
   const orders: Record<string, (a: (typeof cards)[number], b: (typeof cards)[number]) => number> = {
@@ -110,20 +111,48 @@ const index = (project: Project) => {
     name: (a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }),
   };
 
+  // "released-ports" is a stage and a kind, "ports" only a kind, and "" (all) neither.
+  const split = (show: string) => {
+    const [kind, stage] = show.split('-').reverse();
+    return { kind, stage };
+  };
+
+  /** Offers only the consoles and systems that the shown kind has. */
+  function offer() {
+    const { kind } = split(field('show').value);
+    const [to, from, anyFrom] = words[kind];
+    document.querySelector('#to-label')!.textContent = to;
+    document.querySelector('#from-label')!.textContent = from;
+    const some = cards.filter((card) => !kind || card.kind === kind);
+    const fill = (name: string, any: string, options: [value: string, text: string][]) => {
+      const select = field(name) as HTMLSelectElement;
+      const { value } = select;
+      select.replaceChildren(new Option(any, ''), ...options.map(([value, text]) => new Option(text, value)));
+      select.value = options.some((option) => option[0] === value) ? value : '';
+    };
+    fill('target', 'Any console', Object.entries(consoles).filter(([key]) => some.some(({ target }) => target === key)));
+    fill('platform', anyFrom, [...new Set(some.flatMap(({ platforms }) => platforms))].sort().map((name) => [name, name]));
+  }
+
   function update() {
-    const [q, stage, target, platform, sort] = fields.map((name) => field(name).value);
-    let shown = 0;
+    const [q, show, target, platform, sort] = fields.map((name) => field(name).value);
+    const { kind, stage } = split(show);
+    const shown: Record<string, number> = { ports: 0, emulators: 0 };
     for (const card of cards) {
       const visible =
+        (!kind || card.kind === kind) &&
         (!stage || card.stage === stage) &&
         (!target || card.target === target) &&
-        (!platform || card.platform?.split('|').includes(platform)) &&
+        (!platform || card.platforms.includes(platform)) &&
         matches(q, card.index);
       card.element.hidden = !visible;
-      if (visible) shown++;
+      if (visible) shown[card.kind]++;
     }
     list.append(...[...cards].sort(orders[sort]).map((card) => card.element));
-    count.textContent = shown ? `${shown} ${noun}${shown === 1 ? '' : 's'}` : `No ${noun}s match.`;
+    const counts = Object.entries(shown)
+      .filter(([, n]) => n > 0)
+      .map(([name, n]) => `${n} ${n === 1 ? name.slice(0, -1) : name}`);
+    count.textContent = counts.join(' and ') || `No ${kind || 'ports or emulators'} match.`;
   }
 
   // Filters live in the address, so a filtered list can be linked to.
@@ -135,12 +164,16 @@ const index = (project: Project) => {
   }
 
   const params = new URLSearchParams(location.search);
-  for (const name of fields) {
+  const restore = (name: string) => {
     const input = field(name);
     input.value = params.get(name) ?? '';
     if (input instanceof HTMLSelectElement && input.selectedIndex < 0) input.value = '';
-  }
-  form.addEventListener('input', () => {
+  };
+  restore('show');
+  offer();
+  for (const name of ['q', 'target', 'platform', 'sort']) restore(name);
+  form.addEventListener('input', (event) => {
+    if (event.target === field('show')) offer();
     update();
     save();
   });

@@ -56,7 +56,7 @@ const others = (Object.keys(TARGETS) as Target[])
             <ProjectCard project={port} />
           ))}
           <li class="all">
-            <a href={`/ports/?target=${group.target}&stage=${group.stage}`}>
+            <a href={`/catalogue/?target=${group.target}&show=${group.stage}-ports`}>
               <strong>Show all</strong>
               <span>
                 {group.ports.length} {group.stage} &raquo;
@@ -75,7 +75,7 @@ const others = (Object.keys(TARGETS) as Target[])
         <ul class="consoles">
           {others.map(({ target, count }) => (
             <li>
-              <a href={`/ports/?target=${target}`}>
+              <a href={`/catalogue/?target=${target}&show=ports`}>
                 <strong>{TARGETS[target]}</strong>
                 <span>
                   {count} {count === 1 ? 'port' : 'ports'} &raquo;
@@ -97,7 +97,7 @@ const others = (Object.keys(TARGETS) as Target[])
             <ProjectCard project={emulator} showStage />
           ))}
           <li class="all">
-            <a href="/emulators/">
+            <a href="/catalogue/?show=emulators">
               <strong>Show all</strong>
               <span>
                 {emulators.length} {emulators.length === 1 ? 'emulator' : 'emulators'} &raquo;

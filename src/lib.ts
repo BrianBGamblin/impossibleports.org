@@ -22,3 +22,7 @@ export const getNews = async () =>
 export const getPorts = async () => (await getCollection('ports')).sort(byUpdated);
 
 export const getEmulators = async () => (await getCollection('emulators')).sort(byUpdated);
+
+/** Ports and emulators together. */
+export const getProjects = async (): Promise<Project[]> =>
+  [...(await getPorts()), ...(await getEmulators())].sort(byUpdated);

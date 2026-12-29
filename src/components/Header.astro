@@ -3,11 +3,13 @@ import Logo from './Logo.astro';
 const nav = [
   ['Home', '/'],
   ['News', '/news/'],
-  ['Ports', '/ports/'],
-  ['Emulators', '/emulators/'],
+  ['Catalogue', '/catalogue/'],
 ];
 const path = Astro.url.pathname;
 const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+// Ports and emulators have their own pages, but are found through the catalogue.
+const current = (href: string) =>
+  active(href) || (href === '/catalogue/' && /^\/(ports|emulators)\//.test(path));
 ---
 
 <header>
@@ -19,7 +21,7 @@ const active = (href: string) => (href === '/' ? path === '/' : path.startsWith(
     <div class="links">
       {
         nav.map(([label, href]) => (
-          <a href={href} aria-current={active(href) ? 'page' : undefined}>
+          <a href={href} aria-current={current(href) ? 'page' : undefined}>
             {label}
           </a>
         ))
