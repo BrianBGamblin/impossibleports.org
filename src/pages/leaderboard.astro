@@ -1,6 +1,7 @@
 ---
 import Heading from '../components/Heading.astro';
 import Base from '../layouts/Base.astro';
+import { COMMUNITIES } from '../communities';
 import { LINKS, TARGETS, type Target } from '../consts';
 import { rank, score } from '../leaderboard';
 import { getEmulators, getPorts } from '../lib';
@@ -25,7 +26,7 @@ const sides = [first, second];
 
 <Base
   title="Console vs Console"
-  description="Which console has the most impossible ports and emulators? The leaderboard, and a head to head."
+  description="Which console has the most impossible ports and emulators? The leaderboard, a head to head, and where each community meets."
 >
   <Heading level={1} text="Console vs Console" />
   <p class="section-sub">Every port and emulator listed here is a point for the console it runs on</p>
@@ -98,6 +99,26 @@ const sides = [first, second];
       </tbody>
     </table>
     <p class="muted small">Same total: more ports wins. It only counts what is listed here, so a missing port is a missing point. <a href={LINKS.discord}>Tell us on Discord</a>, or <a href={LINKS.repo}>open a Pull Request</a>.</p>
+  </section>
+
+  <section>
+    <Heading level={2} text="Community central" />
+    <p class="section-sub">Where the people who make all this meet</p>
+    <ul class="grid">
+      {
+        COMMUNITIES.map(({ name, url, note, consoles }) => (
+          <li class="community">
+            <Heading level={3} text={name} href={url}><a href={url}>{name}</a></Heading>
+            <p class="muted">{consoles.map((target) => TARGETS[target]).join(', ')}</p>
+            <p>{note}</p>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="muted small">
+      These communities are independent, and not run by Impossible Ports Inc. Is there a better home for a console?{' '}
+      <a href={LINKS.discord}>Tell us on Discord</a>, or <a href={LINKS.repo}>open a Pull Request</a>.
+    </p>
   </section>
 </Base>
 
@@ -231,6 +252,15 @@ const sides = [first, second];
   }
   .key.emulators {
     margin-left: 0.75rem;
+  }
+  .community {
+    padding: 0.8rem 1rem 1rem;
+    background: var(--panel);
+    border: 1px solid var(--panel-edge);
+    font-size: 0.85rem;
+  }
+  .community p {
+    margin: 0.25rem 0 0;
   }
   .small {
     font-size: 0.85rem;

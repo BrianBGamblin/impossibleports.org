@@ -56,7 +56,7 @@ technique: Dynamic recompiler # optional
 bios: required             # optional; required, optional or none
 ```
 
-The leaderboard counts by itself.
+The leaderboard counts by itself. The community of each console, shown there and on every port and emulator page, is in `src/communities.ts`.
 
 For `image`, use a screenshot of the port itself, not the original game or its box art, at most 800 pixels wide, and credit it.
 
