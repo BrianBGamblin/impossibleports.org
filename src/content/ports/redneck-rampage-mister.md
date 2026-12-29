@@ -1,0 +1,18 @@
+---
+title: "Redneck Rampage"
+description: "Redneck Rampage and Rides Again through NBlood on the MiSTer."
+updated: 2026-11-02
+game: "Redneck Rampage"
+platform: "PC"
+target: "mister"
+authors:
+  - id: "itsdanik"
+    role: "MiSTer port"
+stage: released
+status: "Beta"
+basedOn: "NBlood"
+ownFiles: true
+source: "https://github.com/ItsDanik/NBlood_MiSTer"
+---
+
+NBlood runs on the ARM processor, while a small FPGA core provides 15 kHz video, sound and input. It uses the software renderer and needs your own full game.
