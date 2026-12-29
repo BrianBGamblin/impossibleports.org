@@ -1,0 +1,4 @@
+---
+name: "Gamefairy"
+kind: team
+---
