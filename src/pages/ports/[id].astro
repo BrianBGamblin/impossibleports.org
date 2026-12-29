@@ -1,7 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import ProjectPage from '../../components/ProjectPage.astro';
-import { getConsoleNames, getPorts } from '../../lib';
+import { getConsoleNames, getPorts, hosts } from '../../lib';
 
 export const getStaticPaths = async () =>
   (await getPorts()).map((port) => ({ params: { id: port.id }, props: { port } }));
@@ -21,7 +21,7 @@ const consoles = await getConsoleNames();
     <dd>{p.game}</dd>
     {p.platform && <><dt>Ported from</dt><dd>{p.platform}</dd></>}
     <dt>Ported to</dt>
-    <dd>{consoles[p.target]}</dd>
+    <dd>{hosts(port).map((key) => consoles[key]).join(', ')}</dd>
   </Fragment>
   <Fragment slot="needs">
     {p.ownFiles !== undefined && (

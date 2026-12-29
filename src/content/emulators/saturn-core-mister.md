@@ -3,6 +3,8 @@ title: "Saturn Core"
 description: "A Sega Saturn core that nearly fills the MiSTer's FPGA."
 updated: 2025-10-03
 emulates: ["Saturn", "Arcade"]
+plays: all
+playsNot: [sonic-cd-saturn, tomb-raider-saturn]
 target: mister
 authors: [sergiy-dvodnenko]
 stage: released

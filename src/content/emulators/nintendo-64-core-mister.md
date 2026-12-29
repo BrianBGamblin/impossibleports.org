@@ -3,6 +3,7 @@ title: "Nintendo 64 Core"
 description: "A Nintendo 64 core for MiSTer, on a board many thought too small for it."
 updated: 2026-07-26
 emulates: ["Nintendo 64", "Nintendo 64DD"]
+plays: all
 target: mister
 authors: [robert-peip]
 stage: released

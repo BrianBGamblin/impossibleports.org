@@ -5,6 +5,7 @@ updated: 2026-12-15
 game: "OutRunners"
 platform: "Arcade"
 authors: [misterpezz82]
+alsoOn: [naomi2]
 stage: "released"
 status: "Version 0.5.2; no FM sound or network mode yet"
 ownFiles: true
@@ -24,3 +25,5 @@ imageCredit:
 ---
 
 Runs the decompiled game logic natively, with its own PowerVR renderer and AICA sound. It adds a side-by-side two-player mode, and time-attack ghosts saved to the VMU.
+
+0skarzer0's [NAOMI fork](https://github.com/0skarzer0/OutRunners-Dreamcast/tree/naomi/ports/naomi) runs on a NAOMI 2 arcade board, at around 60 fps.

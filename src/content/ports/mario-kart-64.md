@@ -5,6 +5,7 @@ updated: 2025-08-07
 game: "Mario Kart 64"
 platform: "Nintendo 64"
 authors: [jnmartin84]
+alsoOn: [naomi2]
 stage: "released"
 status: "Released; tested on real hardware, with known issues in emulators"
 ownFiles: true
@@ -28,3 +29,5 @@ imageCredit:
 ---
 
 The current version has hardware-mixed audio, a direct PowerVR renderer, and four-player racing at 30 fps with music.
+
+0skarzer0's [NAOMI build](https://github.com/0skarzer0/dc2naomi/tree/main/homebrew/mk64) runs on a NAOMI 2 arcade board.

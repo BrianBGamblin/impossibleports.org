@@ -1,6 +1,6 @@
 ---
 import ProjectCard from './ProjectCard.astro';
-import { entryOf, getConsoleNames, getProfiles, getProjects, origins, type Project } from '../lib';
+import { entryOf, getConsoleNames, getProfiles, getProjects, hosts, origins, type Project } from '../lib';
 import { buildIndex } from '../search';
 import { tally } from '../tally';
 
@@ -21,7 +21,7 @@ const index = (project: Project) => {
   const { data, body } = project;
   return JSON.stringify(
     buildIndex(
-      [data.title, 'game' in data ? data.game : '', ...origins(project), consoles[data.target]],
+      [data.title, 'game' in data ? data.game : '', ...origins(project), ...hosts(project).map((key) => consoles[key])],
       [
         data.description,
         data.status,
@@ -79,7 +79,7 @@ const index = (project: Project) => {
         data-kind={project.collection}
         data-name={project.data.title}
         data-stage={project.data.stage}
-        data-target={project.data.target}
+        data-hosts={hosts(project).join(' ')}
         data-platform={origins(project).join('|')}
         data-index={index(project)}
       />
@@ -107,9 +107,10 @@ const index = (project: Project) => {
 
   // The page is built with the most recently updated one first.
   const cards = [...list.children].map((element, position) => {
-    const { name = '', kind = '', stage, target = '', platform, index } = (element as HTMLElement).dataset;
+    const { name = '', kind = '', stage, hosts = '', platform, index } = (element as HTMLElement).dataset;
     return {
-      element: element as HTMLElement, position, name, kind, stage, target,
+      element: element as HTMLElement, position, name, kind, stage,
+      hosts: hosts.split(' '),
       platforms: platform ? platform.split('|') : [],
       index: JSON.parse(index!) as Index,
     };
@@ -140,7 +141,7 @@ const index = (project: Project) => {
       select.replaceChildren(new Option(any, ''), ...options.map(([value, text]) => new Option(text, value)));
       select.value = options.some((option) => option[0] === value) ? value : '';
     };
-    fill('target', 'Any console', Object.entries(consoles).filter(([key]) => some.some(({ target }) => target === key)));
+    fill('target', 'Any console', Object.entries(consoles).filter(([key]) => some.some(({ hosts }) => hosts.includes(key))));
     fill('platform', anyFrom, [...new Set(some.flatMap(({ platforms }) => platforms))].sort().map((name) => [name, name]));
   }
 
@@ -151,7 +152,7 @@ const index = (project: Project) => {
       const visible =
         (!kind || card.kind === kind) &&
         (!stage || card.stage === stage) &&
-        (!target || card.target === target) &&
+        (!target || card.hosts.includes(target)) &&
         (!platform || card.platforms.includes(platform)) &&
         matches(q, card.index);
       card.element.hidden = !visible;

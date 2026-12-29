@@ -4,6 +4,8 @@ export interface Score {
   released: number;
   upcoming: number;
   emulators: number;
+  /** Ports for other consoles that run under its emulators. */
+  emulated: number;
 }
 export interface Ranked extends Score {
   rank: number;
@@ -11,18 +13,38 @@ export interface Ranked extends Score {
   total: number;
 }
 
-/** Counts ports and emulators for each console. Consoles with neither are left out. */
+interface Counted {
+  id: string;
+  collection: string;
+  data: { target: string; alsoOn: string[]; stage: string };
+}
+const on = ({ data }: Counted) => new Set([data.target, ...data.alsoOn]);
+
+/** Counts ports and emulators for each console they run on. Consoles with neither are left out. */
 export function score(
-  projects: { collection: string; data: { target: string; stage: string } }[],
+  projects: Counted[],
+  emulations: { port: Counted; emulator: Counted }[] = [],
 ): Score[] {
   const scores = new Map<string, Score>();
-  for (const { collection, data } of projects) {
-    const { target, stage } = data;
-    const entry = scores.get(target) ?? { target, released: 0, upcoming: 0, emulators: 0 };
-    if (collection === 'emulators') entry.emulators++;
-    else if (stage === 'upcoming') entry.upcoming++;
-    else entry.released++;
-    scores.set(target, entry);
+  for (const project of projects) {
+    const { collection, data } = project;
+    for (const target of on(project)) {
+      const entry = scores.get(target) ?? { target, released: 0, upcoming: 0, emulators: 0, emulated: 0 };
+      if (collection === 'emulators') entry.emulators++;
+      else if (data.stage === 'upcoming') entry.upcoming++;
+      else entry.released++;
+      scores.set(target, entry);
+    }
+  }
+  // A port counts once for a console, natively or under however many emulators.
+  const seen = new Set<string>();
+  for (const { port, emulator } of emulations) {
+    for (const target of on(emulator)) {
+      const key = `${target}/${port.id}`;
+      if (on(port).has(target) || seen.has(key)) continue;
+      seen.add(key);
+      scores.get(target)!.emulated++;
+    }
   }
   return [...scores.values()];
 }
@@ -30,7 +52,7 @@ export function score(
 /** Most ports and emulators first. More ports breaks a tie; a full tie shares the rank. */
 export function rank(scores: Score[]): Ranked[] {
   const sorted = scores
-    .map((s) => ({ ...s, ports: s.released + s.upcoming, total: s.released + s.upcoming + s.emulators }))
+    .map((s) => ({ ...s, ports: s.released + s.upcoming, total: s.released + s.upcoming + s.emulators + s.emulated }))
     .sort((a, b) => b.total - a.total || b.ports - a.ports || a.target.localeCompare(b.target));
   let place = 0;
   return sorted.map((s, i) => {

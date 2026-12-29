@@ -25,6 +25,7 @@ description: One sentence for the card.
 updated: 2026-12-21        # latest release, not last commit; sets the order
 game: The Original Game
 platform: Nintendo 64      # optional, platform of the version it is ported from
+alsoOn: [naomi]            # optional, others that it, or a build of it, has been shown to run on; each gets a point on the leaderboard
 target: saturn             # optional, the console it runs on; dreamcast if left out. A file name from src/content/consoles/
 authors: [someone]         # file names from src/content/authors/, see below
 stage: released            # or upcoming: announced, or still early in development
@@ -54,6 +55,8 @@ emulates: [Saturn]         # the systems it runs
 target: dreamcast          # the console it runs on
 technique: Dynamic recompiler # optional
 bios: required             # optional; required, optional or none
+plays: [some-port]         # optional, listed ports it has been shown to run; "all" for a complete, pure FPGA core
+playsNot: [other-port]     # optional, exceptions to "all"
 ```
 
 ## Add an author
@@ -107,7 +110,7 @@ consoles: [megadrive, segacd, '32x']
 What people find there.
 ```
 
-The leaderboard counts by itself.
+The leaderboard counts by itself. A console gets a point for each port and emulator that runs on it, and for each port that its emulators play.
 
 ## Images
 

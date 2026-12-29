@@ -11,6 +11,38 @@ export const origins = (project: Project): string[] =>
       ? [project.data.platform]
       : [];
 
+/** Every console and arcade board it runs on, the main one first. */
+export const hosts = ({ data }: Project): string[] => [...new Set([data.target, ...data.alsoOn])];
+
+export interface Emulation {
+  port: CollectionEntry<'ports'>;
+  emulator: CollectionEntry<'emulators'>;
+}
+
+let emulations: Promise<Emulation[]> | undefined;
+
+/** Which port runs under which emulator, from what the emulators say they play. */
+export const getEmulations = () => (emulations ??= emulate());
+
+async function emulate() {
+  const keys = new Map((await getConsoles()).flatMap(({ id, data }) => [data.name, ...data.aka].map((name) => [name, id])));
+  const ports = await getPorts();
+  return (await getEmulators()).flatMap((emulator) => {
+    const { emulates, plays, playsNot } = emulator.data;
+    const systems = emulates.map((name) => keys.get(name));
+    const fits = (port: Project) => hosts(port).some((key) => systems.includes(key));
+    const wrong = plays !== 'all' && ports.find((port) => plays.includes(port.id) && !fits(port));
+    if (wrong) throw new Error(`emulators/${emulator.id}.md: ${wrong.id} is not for a system it emulates.`);
+    return ports
+      .filter((port) =>
+        plays === 'all'
+          ? fits(port) && port.data.stage === 'released' && !playsNot.includes(port.id)
+          : plays.includes(port.id),
+      )
+      .map((port) => ({ port, emulator }));
+  });
+}
+
 const byUpdated = (a: Project, b: Project) =>
   b.data.updated.valueOf() - a.data.updated.valueOf() || a.id.localeCompare(b.id);
 
@@ -99,7 +131,7 @@ async function relate() {
       const own = works.get(author.id)!;
       const members = authors.filter(({ data }) => data.teams.includes(author.id));
       const theirs = new Set(members.flatMap(({ id }) => works.get(id)!));
-      const targets = new Set(own.map(({ data }) => data.target));
+      const targets = new Set(own.flatMap(hosts));
       return [
         author.id,
         {
@@ -122,6 +154,6 @@ async function relate() {
 /** For counting guests, hosts and pairings. */
 export const entryOf = (project: Project) => ({
   kind: project.collection,
-  target: project.data.target,
+  hosts: hosts(project),
   platforms: origins(project),
 });

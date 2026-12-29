@@ -3,6 +3,7 @@ title: "DreamSTer"
 description: "A hybrid Dreamcast emulator for MiSTer that recompiles the console's code on the ARM chip and draws its graphics in the FPGA."
 updated: 2026-10-24
 emulates: ["Dreamcast"]
+plays: [dca3-liberty, dca3-miami]
 target: "mister"
 authors: [skmp]
 stage: released

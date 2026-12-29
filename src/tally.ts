@@ -1,8 +1,8 @@
 /** Sums up a list of ports and emulators. Kept free of Astro and DOM code so it can be tested alone. */
 export interface Entry {
   kind: string;
-  /** The console it runs on: the host. */
-  target: string;
+  /** The consoles and arcade boards it runs on. */
+  hosts: string[];
   /** The systems it comes from: the guests. */
   platforms: string[];
 }
@@ -17,12 +17,12 @@ export function tally(entries: Entry[], guest = ''): string {
   const guests = new Set<string>();
   const hosts = new Set<string>();
   const pairings = new Set<string>();
-  for (const { target, platforms } of entries) {
-    hosts.add(target);
+  for (const { hosts: on, platforms } of entries) {
+    for (const host of on) hosts.add(host);
     for (const platform of platforms) {
       if (guest && platform !== guest) continue;
       guests.add(platform);
-      pairings.add(`${platform}|${target}`);
+      for (const host of on) pairings.add(`${platform}|${host}`);
     }
   }
   const what = ['port', 'emulator']

@@ -3,6 +3,7 @@ title: "Sega CD Core"
 description: "Sega CD and Mega Drive hardware combined in one Analogue Pocket core."
 updated: 2026-11-05
 emulates: ["Sega CD", "Mega Drive / Genesis"]
+plays: all
 target: analoguepocket
 authors: [neutralinsomniac, ericlewis, megacd-mister-contributors]
 stage: released
