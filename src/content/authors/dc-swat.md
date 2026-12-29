@@ -1,5 +1,6 @@
 ---
 name: "DC-SWAT"
-website: "http://www.dc-swat.ru/page/dreamshell/"
+website: "http://www.dc-swat.ru/"
 github: "DC-SWAT"
+communities: [dc-swat]
 ---

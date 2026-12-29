@@ -28,4 +28,4 @@ Which console does the impossible best? The new [leaderboard](/leaderboard/) kee
 
 None of this happens without the people who gather around each console. [Community central](/central/) links to where they meet, and every port and emulator page now links to the community of its console.
 
-Is your favourite port missing? [Tell us on Discord](https://discord.gg/q4VMkcNJ39), or [open a Pull Request](https://github.com/Impossible-Ports-Inc/impossible-ports-inc.github.io).
+Is your favourite port missing? [Tell us on Discord](https://discord.gg/q4VMkcNJ39), or [open a Pull Request](https://github.com/Impossible-Ports-Inc/impossibleports.org).

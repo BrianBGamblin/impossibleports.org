@@ -12,6 +12,8 @@ status: "Released"
 sdk: "KallistiOS"
 free: true
 source: "https://github.com/DC-SWAT/DreamShell"
+website: "http://www.dc-swat.ru/"
+community: dc-swat
 image: /images/homebrew/dreamshell-dreamcast.jpg
 imageCredit:
   name: "DreamShell"
