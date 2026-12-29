@@ -1,20 +1,16 @@
 ---
 import { render } from 'astro:content';
 import Heading from '../components/Heading.astro';
+import Ranking from '../components/Ranking.astro';
 import Base from '../layouts/Base.astro';
 import { LINKS } from '../consts';
-import { rank, score } from '../leaderboard';
-import { getCommunities, getConsoleNames, getEmulations, getEmulators, getPorts } from '../lib';
+import { getCommunities, getConsoleNames, getRanking } from '../lib';
 
 const consoles = await getConsoleNames();
 const communities = await Promise.all(
   (await getCommunities()).map(async (community) => ({ ...community.data, Note: (await render(community)).Content })),
 );
-const ranked = rank(score([...(await getPorts()), ...(await getEmulators())], await getEmulations())).map((r) => ({
-  ...r,
-  name: consoles[r.target],
-}));
-const most = ranked[0]?.total ?? 1;
+const ranked = await getRanking();
 const byName = [...ranked].sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
 const rows = [
   ['ports', 'Ports'],
@@ -69,43 +65,7 @@ const sides = [first, second];
 
   <section>
     <Heading level={2} text="Leaderboard" />
-    <p class="section-sub">
-      <span class="key ports"></span> Ports <span class="key emulators"></span> Emulators and cores
-      <span class="key emulated"></span> Ports under emulation
-    </p>
-    <table class="board">
-      <thead>
-        <tr>
-          <th scope="col">#</th>
-          <th scope="col">Console</th>
-          <th scope="col" class="number">Ports</th>
-          <th scope="col" class="number">Emulators</th>
-          <th scope="col" class="number">Emulated</th>
-          <th scope="col" class="number">Total</th>
-        </tr>
-      </thead>
-      <tbody>
-        {
-          ranked.map(({ rank, target, name, ports, emulators, emulated, total }) => (
-            <tr>
-              <td class="rank">{rank}</td>
-              <th scope="row">
-                {name}
-                <span class="bars" style={`width: ${(100 * total) / most}%`}>
-                  <span class="ports" style={`flex: ${ports}`} />
-                  <span class="emulators" style={`flex: ${emulators}`} />
-                  <span class="emulated" style={`flex: ${emulated}`} />
-                </span>
-              </th>
-              <td class="number">{ports ? <a href={`/catalogue/?target=${target}&show=ports`}>{ports}</a> : 0}</td>
-              <td class="number">{emulators ? <a href={`/catalogue/?target=${target}&show=emulators`}>{emulators}</a> : 0}</td>
-              <td class="number">{emulated}</td>
-              <td class="number">{total}</td>
-            </tr>
-          ))
-        }
-      </tbody>
-    </table>
+    <Ranking consoles={ranked} />
     <p class="muted small">Same total: more ports wins. Emulated ports are those shown to run under an emulator listed for the console; pure FPGA cores rebuild the console itself, so they are taken to run every released port. It only counts what is listed here, so a missing port is a missing point. <a href={LINKS.discord}>Tell us on Discord</a>, or <a href={LINKS.repo}>open a Pull Request</a>.</p>
   </section>
 
@@ -218,53 +178,6 @@ const sides = [first, second];
   .duel .wins {
     color: var(--orange);
   }
-  .board thead th {
-    color: var(--orange);
-    font-size: 0.8rem;
-    font-weight: bold;
-  }
-  .board tr > * {
-    padding: 0.5rem;
-    border-bottom: 1px solid var(--panel-edge);
-    vertical-align: top;
-  }
-  .board tbody th {
-    width: 60%;
-    font: 1.05rem/1.3 var(--slab);
-  }
-  .board .number {
-    text-align: right;
-    font-variant-numeric: tabular-nums;
-  }
-  .rank {
-    color: var(--peach);
-  }
-  .bars {
-    display: flex;
-    height: 8px;
-    margin-top: 0.4rem;
-  }
-  .bars > * {
-    flex-basis: 0;
-  }
-  .ports {
-    background: var(--orange);
-  }
-  .emulators {
-    background: var(--blue);
-  }
-  .emulated {
-    background: var(--peach);
-  }
-  .key {
-    display: inline-block;
-    width: 0.8em;
-    height: 0.8em;
-  }
-  .key.emulators,
-  .key.emulated {
-    margin-left: 0.75rem;
-  }
   .community {
     padding: 0.8rem 1rem 1rem;
     background: var(--panel);
@@ -276,18 +189,6 @@ const sides = [first, second];
   }
   .small {
     font-size: 0.85rem;
-  }
-  @media (max-width: 480px) {
-    .board tr > * {
-      padding: 0.5rem 0.2rem;
-    }
-    .board thead th {
-      font-size: 0.65rem;
-    }
-    .board tbody th {
-      width: auto;
-      font-size: 0.95rem;
-    }
   }
   .visually-hidden {
     position: absolute;

@@ -1,32 +1,29 @@
 ---
+import ConsoleOfTheMoment from '../components/ConsoleOfTheMoment.astro';
 import Heading from '../components/Heading.astro';
 import Base from '../layouts/Base.astro';
 import Logo from '../components/Logo.astro';
 import NewsCard from '../components/NewsCard.astro';
 import ProjectCard from '../components/ProjectCard.astro';
-import { HOME_EMULATORS_COUNT, HOME_NEWS_COUNT, HOME_RELEASED_COUNT, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION, SITE_TAGLINE } from '../consts';
-import { getConsoles, getEmulators, getNews, getPorts, hosts } from '../lib';
+import Ranking from '../components/Ranking.astro';
+import { HOME_NEWS_COUNT, HOME_RANKING_COUNT, HOME_RELEASED_COUNT, HOME_UPCOMING_COUNT, LINKS, SITE_DESCRIPTION, SITE_TAGLINE } from '../consts';
+import { getConsoles, getNews, getProjects, getRanking, hosts } from '../lib';
+import { tally } from '../tally';
 
 const news = (await getNews()).slice(0, HOME_NEWS_COUNT);
-const ports = await getPorts();
-const emulators = await getEmulators();
-// One section per console and stage, like "Dreamcast" then "Upcoming Dreamcast". Empty ones are left out.
-const consoles = (await getConsoles()).map(({ id, data }) => ({ target: id, ...data }));
-const groups = consoles
-  .filter(({ home }) => home)
-  .flatMap(({ target, name }) => [
-    { target, stage: 'released', title: name, count: HOME_RELEASED_COUNT },
-    { target, stage: 'upcoming', title: `Upcoming ${name}`, count: HOME_UPCOMING_COUNT },
-  ])
-  .map((group) => ({
-    ...group,
-    ports: ports.filter((p) => hosts(p).includes(group.target) && p.data.stage === group.stage),
-  }))
-  .filter((group) => group.ports.length > 0);
-const others = consoles
-  .filter(({ home }) => !home)
-  .map(({ target, name }) => ({ target, name, count: ports.filter((p) => hosts(p).includes(target)).length }))
-  .filter(({ count }) => count > 0);
+const projects = await getProjects();
+const ranking = await getRanking();
+const groups = [
+  { stage: 'released', title: 'Released', count: HOME_RELEASED_COUNT },
+  { stage: 'upcoming', title: 'Upcoming', count: HOME_UPCOMING_COUNT },
+]
+  .map((group) => ({ ...group, projects: projects.filter(({ data }) => data.stage === group.stage) }))
+  .filter((group) => group.projects.length > 0);
+const consoles = (await getConsoles())
+  .map(({ id, data }) => ({ id, name: data.name, projects: projects.filter((project) => hosts(project).includes(id)) }))
+  .filter(({ projects }) => projects.length > 0);
+const what = (some: typeof projects) =>
+  tally(some.map(({ collection }) => ({ kind: collection, hosts: [], platforms: [] }))).split(' across')[0];
 ---
 
 <Base header={false}>
@@ -40,6 +37,8 @@ const others = consoles
     </p>
   </section>
 
+  <ConsoleOfTheMoment />
+
   <section>
     <Heading level={2} text="News" />
     <p class="section-sub">What the community has been up to</p>
@@ -49,19 +48,19 @@ const others = consoles
   </section>
 
   {
-    groups.map((group) => (
+    groups.map(({ stage, title, count, projects }) => (
       <section>
-        <Heading level={2} text={group.title} />
-        <p class="section-sub">Most recently updated first</p>
+        <Heading level={2} text={title} />
+        <p class="section-sub">Ports and emulators for every console, most recently updated first</p>
         <ul class="grid">
-          {group.ports.slice(0, group.count).map((port) => (
-            <ProjectCard project={port} />
+          {projects.slice(0, count).map((project) => (
+            <ProjectCard project={project} />
           ))}
           <li class="all">
-            <a href={`/catalogue/?target=${group.target}&show=${group.stage}-ports`}>
+            <a href={`/catalogue/?show=${stage}`}>
               <strong>Show all</strong>
               <span>
-                {group.ports.length} {group.stage} &raquo;
+                {projects.length} {stage} &raquo;
               </span>
             </a>
           </li>
@@ -69,48 +68,27 @@ const others = consoles
       </section>
     ))
   }
-  {
-    others.length > 0 && (
-      <section>
-        <Heading level={2} text="More consoles" />
-        <p class="section-sub">Impossible ports to everything else</p>
-        <ul class="consoles">
-          {others.map(({ target, name, count }) => (
-            <li>
-              <a href={`/catalogue/?target=${target}&show=ports`}>
-                <strong>{name}</strong>
-                <span>
-                  {count} {count === 1 ? 'port' : 'ports'} &raquo;
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
-        <p><a href="/leaderboard/">Console vs console: the leaderboard &raquo;</a></p>
-      </section>
-    )
-  }
-  {
-    emulators.length > 0 && (
-      <section>
-        <Heading level={2} text="Emulators" />
-        <p class="section-sub">Consoles running other consoles, most recently updated first</p>
-        <ul class="grid">
-          {emulators.slice(0, HOME_EMULATORS_COUNT).map((emulator) => (
-            <ProjectCard project={emulator} showStage />
-          ))}
-          <li class="all">
-            <a href="/catalogue/?show=emulators">
-              <strong>Show all</strong>
-              <span>
-                {emulators.length} {emulators.length === 1 ? 'emulator' : 'emulators'} &raquo;
-              </span>
+  <section>
+    <Heading level={2} text="Consoles" />
+    <p class="section-sub">What runs on each of them</p>
+    <ul class="consoles">
+      {
+        consoles.map(({ id, name, projects }) => (
+          <li>
+            <a href={`/catalogue/?target=${id}`}>
+              <strong>{name}</strong>
+              <span>{what(projects)} &raquo;</span>
             </a>
           </li>
-        </ul>
-      </section>
-    )
-  }
+        ))
+      }
+    </ul>
+  </section>
+  <section>
+    <Heading level={2} text="Leaderboard" />
+    <Ranking consoles={ranking.slice(0, HOME_RANKING_COUNT)} />
+    <p><a href="/leaderboard/">All {ranking.length} consoles, and head to head &raquo;</a></p>
+  </section>
 </Base>
 
 <style>
